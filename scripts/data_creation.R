@@ -48,7 +48,7 @@ fs::dir_ls(file.path("data_import", "census_tables"), glob = "*.csv") |>
       
       
       existing_lines <- tryCatch({
-        data.table::fread(cmd = glue::glue("grep ^\"S01 '{filename}'"))
+        data.table::fread(cmd = glue::glue("grep ^\"S01 '{fixed(filename)}'"))
       }, error = {
         \(e) data.table::fread(filename)
       })
@@ -57,11 +57,7 @@ fs::dir_ls(file.path("data_import", "census_tables"), glob = "*.csv") |>
       
       existing_lines[,n := as.integer(n)]
       
-      # existing_lines <- read_lines(filename) |>
-      #   grep("^\"S01", x = _, value = TRUE)
-      
       arrow::write_parquet(existing_lines, here::here("data_import", "census_tables", "amended", new_filename))
-      
       
       new_filename
     })
@@ -72,20 +68,23 @@ fs::dir_ls(file.path("data_import", "census_tables"), glob = "*.csv") |>
   str_subset("by (age|sex)", negate = FALSE) |>
     walk(\(filename) {
       
-      existing_lines <- read_lines(filename) |>
-        grep("^\"S01", x = _, value = TRUE)
-      
       var_name <- str_extract(filename, "(?<= - ).*(?=\\.csv)")
-      new_filename <- paste0(var_name, ".csv")
-      subg_name <- str_extract_all(var_name, "(?<=by )(sex|age)")
+      new_filename <- paste0(var_name, ".parquet")
       
-      subgroups <- subg_name[[1]] |> paste(collapse = ",")
       
-      existing_lines <- read_lines(filename) |>
-        grep("^\"S01", x = _, value = TRUE)
+      existing_lines <- tryCatch({
+        data.table::fread(cmd = glue::glue("grep ^\"S01 '{fixed(filename)}'"))
+      }, error = {
+        \(e) data.table::fread(filename)
+      })
       
-      c(glue::glue("dzcode, {subgroups}, value, n"), paste(existing_lines, sep = ",")) |>
-        write_lines(here::here("data_import", "census_tables", "amended", new_filename))
+      subg_name <- str_extract_all(var_name, "(?<=by )(sex|age)")[[1]]
+      
+      colnames(existing_lines) <- c("dzcode", subg_name, "value", "n")
+      
+      existing_lines[,n := as.integer(n)]
+      
+      arrow::write_parquet(existing_lines, here::here("data_import", "census_tables", "amended", new_filename))
       
       new_filename
       

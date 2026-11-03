@@ -17,7 +17,7 @@ tar_option_set(
 # Run the R scripts in the R/ folder with your custom functions:
 tar_source()
 
-census_lookup <- fs::dir_ls("data_import/census_tables/amended", glob = "*.csv") |>
+census_lookup <- fs::dir_ls("data_import/census_tables/amended", glob = "*.parquet") |>
   tibble::tibble(path = _) |>
   dplyr::mutate(
     name = path |>
@@ -53,22 +53,14 @@ list(
     values = census_lookup,
     names = name,
     targets::tar_target(census_file, path, format = "file"),
-    targets::tar_target(census, vroom::vroom(census_file, col_types = "ccci"))
+    targets::tar_target(census, arrow::read_parquet(census_file) |> collect())
+    # targets::tar_target(census, vroom::vroom(census_file, delim = ",") |> 
+    #                       mutate(n = as.integer(n)))
   ),  
   ### Demographics ----------------------------------------------------------
   tar_target(
     population_file,
     "data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx",
-    format = "file"
-  ),
-  tar_target(
-    census_age_file,
-    "data_import/census_tables/amended/Age (20) by sex.csv",
-    format = "file"
-  ),
-  tar_target(
-    census_ethnicity_file,
-    "data_import/census_tables/amended/Ethnic group.csv",
     format = "file"
   ),
   tar_target(
@@ -111,26 +103,6 @@ list(
   tar_target(
     population_data,
     readxl::read_xlsx(population_file, sheet = "EW", skip = 2)
-  ),
-  
-  tar_target(
-    census_age_data,
-    vroom::vroom(
-      census_age_file,
-      delim = ",", col_names = c("var", "dzcode", "age", "sex", "n"), skip = 1, col_types = c("cccci")
-    ) |> 
-      filter(!is.na(n))
-  ),
-  
-  tar_target(
-    census_ethnicity_data,
-    vroom::vroom(
-      census_ethnicity_file,
-      delim = ",",
-      col_names = c("dzcode", "ethn_group", "n"),
-      col_types = "cci"
-    ) |> 
-      filter(!is.na(n))
   ),
   tar_target(
     child_poverty_data,
