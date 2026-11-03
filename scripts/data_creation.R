@@ -37,20 +37,87 @@ ethn_counts <- vroom::vroom(
   mutate(n = as.integer(n)) |> 
   replace_na(list(n = 0))
 
-# files_read_in <- dir(here::here("data_import", "census_tables"), pattern = "csv", full.names = TRUE, recursive = FALSE) |> 
-#   str_subset("by age", negate = TRUE) |> 
-#   map(\(filename) {
-#     
-#     var_name <- str_extract(filename, "(?<= - ).*(?=\\.csv)")
-#     new_filename <- paste0(var_name, ".csv")
-#     
-#     existing_lines <- read_lines(filename) |> 
-#       grep("^\"S01", x = _, value = TRUE)
-#     
-#     c("var, dzcode, value, n", paste(var_name, existing_lines, sep = ",")) |> 
-#       write_lines(here::here("data_import", "census_tables", "amended", new_filename))
-#     
-#   })
+fs::dir_ls(file.path("data_import", "census_tables"), glob = "*.csv") |> 
+  str_subset("by (age|sex)", negate = TRUE) |>
+    walk(\(filename) {
+      
+      
+      var_name <- str_extract(filename, "(?<= - ).*(?=\\.csv)")
+      new_filename <- paste0(var_name, ".parquet")
+      
+      
+      
+      existing_lines <- tryCatch({
+        data.table::fread(cmd = glue::glue("grep ^\"S01 '{filename}'"))
+      }, error = {
+        \(e) data.table::fread(filename)
+      })
+      
+      colnames(existing_lines) <- c("dzcode", "value", "n")
+      
+      existing_lines[,n := as.integer(n)]
+      
+      # existing_lines <- read_lines(filename) |>
+      #   grep("^\"S01", x = _, value = TRUE)
+      
+      arrow::write_parquet(existing_lines, here::here("data_import", "census_tables", "amended", new_filename))
+      
+      
+      new_filename
+    })
+
+
+
+fs::dir_ls(file.path("data_import", "census_tables"), glob = "*.csv") |> 
+  str_subset("by (age|sex)", negate = FALSE) |>
+    walk(\(filename) {
+      
+      existing_lines <- read_lines(filename) |>
+        grep("^\"S01", x = _, value = TRUE)
+      
+      var_name <- str_extract(filename, "(?<= - ).*(?=\\.csv)")
+      new_filename <- paste0(var_name, ".csv")
+      subg_name <- str_extract_all(var_name, "(?<=by )(sex|age)")
+      
+      subgroups <- subg_name[[1]] |> paste(collapse = ",")
+      
+      existing_lines <- read_lines(filename) |>
+        grep("^\"S01", x = _, value = TRUE)
+      
+      c(glue::glue("dzcode, {subgroups}, value, n"), paste(existing_lines, sep = ",")) |>
+        write_lines(here::here("data_import", "census_tables", "amended", new_filename))
+      
+      new_filename
+      
+    })
+
+
+census_con <- function(parquet_dir = "data_import/census_tables/amended") {
+  con <- DBI::dbConnect(duckdb::duckdb())
+  fs::dir_ls(parquet_dir, glob = "*.parquet") |>
+    rlang::set_names(\(p) fs::path_ext_remove(fs::path_file(p))) |>
+    purrr::iwalk(\(path, name) {
+      DBI::dbExecute(
+        con,
+        glue::glue_sql("CREATE VIEW {`name`} AS SELECT * FROM read_parquet({path})", .con = con)
+      )
+    })
+  con
+}
+
+con <- census_con()
+
+tables_read_in <- DBI::dbListTables(con) |> 
+  map(
+    \(table) {
+      tbl(con, table)
+    }
+  )
+
+tbl(con, "Highest level of qualification")
+
+
+
 
 imported_tables <- dir(here::here("data_import", "census_tables", "amended"), full.names = TRUE) |> 
   str_subset("by sex", negate = TRUE) |> 
