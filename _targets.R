@@ -17,6 +17,16 @@ tar_option_set(
 # Run the R scripts in the R/ folder with your custom functions:
 tar_source()
 
+census_lookup <- fs::dir_ls("data_import/census_tables/amended", glob = "*.csv") |>
+  tibble::tibble(path = _) |>
+  dplyr::mutate(
+    name = path |>
+      fs::path_file() |>
+      fs::path_ext_remove() |>
+      janitor::make_clean_names()
+  )
+
+
 # Replace the target list below with your own:
 list(
 
@@ -38,16 +48,13 @@ list(
     format = "file"
     ),
   
-  tar_target(
-    census_files,
-    dir("data_import/census_tables/amended")
-  ),
-  tar_target(
-    census_file_names,
-    stringr::str_extract(census_files, ".*(?=\\.csv)") |> stringr::str_to_snake(),
-    map(census_files)
-  )
-  
+  # makes `census_[dataset name]` targets for all census files
+  tarchetypes::tar_map(
+    values = census_lookup,
+    names = name,
+    targets::tar_target(census_file, path, format = "file"),
+    targets::tar_target(census, vroom::vroom(census_file, col_types = "ccci"))
+  ),  
   ### Demographics ----------------------------------------------------------
   tar_target(
     population_file,
@@ -68,13 +75,6 @@ list(
     child_poverty_file,
     "data_import/Priority Family Groups Dataset_Jan2026_Glasgow.xlsx",
     format = "file"
-  ),
-  
-  tar_target(
-    census_data,
-    vroom::vroom(paste0("data_import/census_tables/amended/", census_files)),
-    map(census_files),
-    iteration = "list"
   ),
   
   
