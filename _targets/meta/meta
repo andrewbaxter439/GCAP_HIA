@@ -1,0 +1,20 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+data_zone_boundaries_file|stem|bec79df4e44bdc41|869dee23d880956a|2c530c1562a7fbd1|-1459079633|data_import/SG_DataZoneBdry_2022/SG_DataZone_Bdry_2022.shp|t20635.6650686974s|s59696744b|59696744|file|local|vector|||4.97||
+data_zone_lookup_file|stem|14808d652425f5f8|09ca80a6c7f9aad3|2c530c1562a7fbd1|-1819773715|data_import/DataZone2022lookup_2026-05-07.csv|t20635.6672037253s|s3333484b|3333484|file|local|vector|||0||
+intermediate_zone_boundaries_file|stem|14de95fca49fbcfa|4a29f61fefccc4fb|2c530c1562a7fbd1|-1294869397|data_import/SG_IntermediateZoneBdry_2022/SG_IntermediateZoneBdry_2022_EoR.shp|t20635.6674158735s|s47134580b|47134580|file|local|vector|||0||
+data_zone_boundaries_data|stem|9220950aa7709f38|95ed84deb9413133|1b07c77c4d36dd93|127189227||t20754.5310985567s|s26314606b|26314606|qs|local|vector|||0.83||
+intermediate_zone_boundaries_data|stem|58a7f4963547268f|2f456411959578a3|015fb654c080a3e8|-863788013||t20754.5311255922s|s24209077b|24209077|qs|local|vector|||0.31||
+.rs.Env|object|9e70935db66f1b6b
+census_age_file|stem|6f15c5c247fe0a92|a8d394fb735e82bb|2c530c1562a7fbd1|1487220196|data_import/census_tables/amended/Age (20) by sex.csv|t20635.7517449371s|s23484107b|23484107|file|local|vector|||8.5||
+population_file|stem|1c6faa16c043a68d|781903ae9695a980|2c530c1562a7fbd1|1242443015|data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx|t20760.4046857717s|s6948335b|6948335|file|local|vector|||8.656||
+census_ethnicity_file|stem|06015136c3e56334|24b71d2ce30d4676|2c530c1562a7fbd1|-1614373092|data_import/census_tables/amended/Ethnic group.csv|t20635.7519315088s|s13196348b|13196348|file|local|vector|||9.25||
+access_healthy_hazards_index_file|stem|7410cf1227b2c4da|2336c90b65edc07d|2c530c1562a7fbd1|1111989468|data_import/ahah_v5_1.csv|t20760.4316597715s|s23768558b|23768558|file|local|vector|||8.594||
+vacant_derelict_land_file|stem|2d6f6e8df6d51d48|e09b9378935eb7a4|2c530c1562a7fbd1|-1489360043|data_import/Vacant_Derelict_Land/Vacant_Derelict_Land.shp|t20676.6643055556s|s399976b|399976|file|local|vector|||8.297||
+child_poverty_file|stem|0d2ac116f7f50504|6280f170fcb6307a|2c530c1562a7fbd1|-1343194879|data_import/Priority Family Groups Dataset_Jan2026_Glasgow.xlsx|t20754.6781325628s|s63222b|63222|file|local|vector|||8.281||
+child_poverty_data|stem|580ffd0d7c11386f|182fba6fbee5167b|af57017ac7dbf21e|-1846217910||t20760.458612398s|s3246b|3246|qs|local|vector|||2.093||
+census_ethnicity_data|stem|a4dc086b22e8ef4e|b2e03b8fa8b52877|c2e722365e78950a|-112761216||t20760.4586123864s|s357b|357|qs|local|vector|||3.375|There was 1 warning in `filter()`. ℹ In argument: `!is.na(n)`. Caused by warning: ! One or more parsing issues, call `problems()` on your data frame for details, e.g.:   dat <- vroom(...)   problems(dat)|
+data_zone_lookup|stem|685c300403a28e5a|d1e0415245f2177d|7b90d691f9bb5362|-522189339||t20760.4586156349s|s92748b|92748|qs|local|vector|||4||
+access_healthy_hazards_index_data|stem|35201e59e00b2005|5b40f5787cdf5176|221b58db432f4aef|-12036077||t20760.4586323628s|s8418179b|8418179|qs|local|vector|||3.156||
+census_age_data|stem|68eee9a327baadc3|3c16908748b0f9cb|56400f2cb7c8ed91|579348208||t20760.4586445874s|s404368b|404368|qs|local|vector|||0.531||
+population_data|stem|a1c114b1a953593a|dec216efb023fe7d|74b11b9b2ddc6f25|-1653547989||t20760.4589070562s|s600748b|600748|qs|local|vector|||24.406||
+vacant_derelict_land_data|stem|d24dae1b1f39a468|4c1e214b2f98b58e|2531f0a94a8d36fa|1213014149||t20760.4780266232s|s247079b|247079|qs|local|vector|||0.156||
