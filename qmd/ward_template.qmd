@@ -2,7 +2,7 @@
 format: 
   docx:
     reference-doc:
-      ../docs/templates.docx
+      templates.docx
 params:
   ward_name: "Calton"
 execute:
@@ -13,6 +13,7 @@ execute:
 
 ```{r}
 library(targets)
+library(flextable)
 
 ward <- tar_read(ward)
 idx <- match(params$ward_name, ward)
@@ -20,11 +21,17 @@ dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
 ```
 
 
-# Climate change vulnerabilty and Climate Action Plan Community Profile: `params$ward_name`
+# Climate change vulnerability and Climate Action Plan Community Profile: `r print(params$ward_name)`
+
+## Demographics
+
+Table 1 shows demographic characteristics and ranks within the 23 Glasgow wards (higher ranks)
+correspond to greater vulnerability).
 
 ```{r}
+# label: tbl-dem
+# tbl-cap: "Ward demographics"
 
 dem_table
-
 
 ```
