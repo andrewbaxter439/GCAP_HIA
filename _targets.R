@@ -26,10 +26,35 @@ census_lookup <- fs::dir_ls("data_import/census_tables/amended", glob = "*.parqu
       janitor::make_clean_names()
   )
 
-
+glasgow_wards_and_codes <- tibble::tribble(
+                  ~MMWard_Name, ~MMWard_Code,
+              "Greater Pollok",  "S13002969",
+           "Newlands/Auldburn",  "S13002968",
+                   "Cardonald",  "S13002970",
+                       "Govan",  "S13002971",
+               "Pollokshields",  "S13002972",
+           "Southside Central",  "S13002974",
+                    "Langside",  "S13002973",
+                        "Linn",  "S13002967",
+                      "Calton",  "S13002975",
+                 "Shettleston",  "S13002985",
+                 "Baillieston",  "S13002986",
+                  "North East",  "S13003133",
+                 "East Centre",  "S13002984",
+       "Springburn/Robroyston",  "S13002983",
+                       "Canal",  "S13002982",
+                  "Dennistoun",  "S13002988",
+     "Anderston/City/Yorkhill",  "S13002976",
+                    "Hillhead",  "S13002977",
+                    "Maryhill",  "S13002981",
+     "Partick East/Kelvindale",  "S13002989",
+               "Victoria Park",  "S13002978",
+    "Garscadden/Scotstounhill",  "S13002979",
+       "Drumchapel/Anniesland",  "S13002980"
+)
 # Replace the target list below with your own:
 list(
-
+  
   # Read in data ------------------------------------------------------------
   ## Files ------------------------------------------------------------------
   tar_target(
@@ -59,8 +84,13 @@ list(
   ),  
   ### Demographics ----------------------------------------------------------
   tar_target(
-    population_file,
+    ward_population_file,
     "data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx",
+    format = "file"
+  ),
+  tar_target(
+    datazone_population_file,
+    "data_import/sape-2022-11dz-corrected.xlsx",
     format = "file"
   ),
   tar_target(
@@ -97,12 +127,17 @@ list(
   ),
   tar_target(
     data_zone_lookup,
-    vroom::vroom(data_zone_lookup_file)
+    vroom::vroom(data_zone_lookup_file) |> 
+      filter(MMWard_Code %in% glasgow_wards_and_codes$MMWard_Code)
   ),
   ### Demographics ----------------------------------------------------------
   tar_target(
-    population_data,
-    readxl::read_xlsx(population_file, sheet = "EW", skip = 2)
+    ward_population_data,
+    readxl::read_xlsx(ward_population_file, sheet = "EW", skip = 3)
+  ),
+  tar_target(
+    datazone_population_data,
+    readxl::read_xlsx(datazone_population_file, sheet = "Table 1", skip = 3)
   ),
   tar_target(
     child_poverty_data,
@@ -112,6 +147,88 @@ list(
     )
   ),
   
+  
+  tar_target(
+    ward_level_populations,
+    ward_population_data |>
+      filter(
+        `Electoral Ward 2022 Code` %in% glasgow_wards_and_codes$MMWard_Code,
+        Year == 2024,
+        Sex == "Persons"
+      ) |>
+      select(
+        ward = `Electoral Ward 2022 Code`,
+        code = `Electoral Ward 2022 Code`,
+        population = `All ages`
+      )
+  ), 
+  tar_target(
+    dz_level_populations,
+    datazone_population_data |>
+      filter(`Council area name` == "Glasgow City", Sex == "Persons") |>
+      select(ward = `Data zone code`, population = `Total population`)
+  ), 
+  tar_target(
+    perc_disabled,
+    census_disability |>
+      summarise_census_data_by_ward(
+        data_zone_lookup,
+        "Disabled",
+        (
+          `Day-to-day activities limited a lot` + `Day-to-day activities limited a little`
+        ) / `All people`,
+      )
+  ), 
+  tar_target(
+    perc_unemployed,
+    census_economic_activity |>
+      summarise_census_data_by_ward(
+        data_zone_lookup,
+        "Unemployed",
+        (`Economically Active (excluding full-time students) - Unemployed - Available for work` +
+           `Economically inactive - Long term sick or disabled` +
+           `Economically inactive - Looking after home/ family` +
+           `Economically inactive - Other`
+        ) / `All people aged 16 and over`
+      )
+  ), 
+  tar_target(
+    perc_non_white_ethn,
+    census_ethnic_group |>
+      summarise_census_data_by_ward(
+        data_zone_lookup, 
+        "Non-white ethnicity",
+        (`All People` - `White: Total`) / `All People`
+      )
+  ), 
+  tar_target(
+    perc_limited_english,
+    census_english_language_skills  |>
+      summarise_census_data_by_ward(
+        data_zone_lookup,
+        "Limited or no English language skills",
+        (`Limited English skills` + `No skills in English`) / `All people aged 3 and over`
+      )
+  ), 
+  
+  tar_target(
+    perc_low_income,
+    child_poverty_data |> 
+      mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
+             `Children living in low income households_p` = `Rel low income 2022`,
+             `Children living in low income households_rank` = row_number(`Children living in low income households_p`),
+             `Children living in low income households (%)` = sprintf("%.1f%%", `Rel low income 2022`),
+             .keep = "none")
+  ),
+  tar_target(
+    perc_u16lone_family,
+    child_poverty_data |> 
+      mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
+             `Under 16s living in lone parent families_p` = Lone_child16_Per / 100,
+             `Under 16s living in lone parent families_rank` = row_number(Lone_child16_Per),
+             `Under 16s living in lone parent families (%)` = sprintf("%.1f%%", Lone_child16_Per),
+             .keep = "none")
+  ),
   ### Health ----------------------------------------------------------------
   
   

@@ -7,17 +7,12 @@ intermediate_zone_boundaries_data|stem|58a7f4963547268f|2f456411959578a3|015fb65
 population_file|stem|1c6faa16c043a68d|781903ae9695a980|2c530c1562a7fbd1|1242443015|data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx|t20760.4046857717s|s6948335b|6948335|file|local|vector|||8.656||
 access_healthy_hazards_index_file|stem|7410cf1227b2c4da|2336c90b65edc07d|2c530c1562a7fbd1|1111989468|data_import/ahah_v5_1.csv|t20760.4316597715s|s23768558b|23768558|file|local|vector|||8.594||
 vacant_derelict_land_file|stem|2d6f6e8df6d51d48|e09b9378935eb7a4|2c530c1562a7fbd1|-1489360043|data_import/Vacant_Derelict_Land/Vacant_Derelict_Land.shp|t20676.6643055556s|s399976b|399976|file|local|vector|||8.297||
-child_poverty_file|stem|0d2ac116f7f50504|6280f170fcb6307a|2c530c1562a7fbd1|-1343194879|data_import/Priority Family Groups Dataset_Jan2026_Glasgow.xlsx|t20754.6781325628s|s63222b|63222|file|local|vector|||8.281||
-child_poverty_data|stem|580ffd0d7c11386f|182fba6fbee5167b|af57017ac7dbf21e|-1846217910||t20760.458612398s|s3246b|3246|qs|local|vector|||2.093||
-data_zone_lookup|stem|685c300403a28e5a|d1e0415245f2177d|7b90d691f9bb5362|-522189339||t20760.4586156349s|s92748b|92748|qs|local|vector|||4||
 access_healthy_hazards_index_data|stem|35201e59e00b2005|5b40f5787cdf5176|221b58db432f4aef|-12036077||t20760.4586323628s|s8418179b|8418179|qs|local|vector|||3.156||
-population_data|stem|a1c114b1a953593a|dec216efb023fe7d|74b11b9b2ddc6f25|-1653547989||t20760.4589070562s|s600748b|600748|qs|local|vector|||24.406||
 vacant_derelict_land_data|stem|d24dae1b1f39a468|4c1e214b2f98b58e|2531f0a94a8d36fa|1213014149||t20760.4780266232s|s247079b|247079|qs|local|vector|||0.156||
 census_ethnicity_data|stem|a1092dfc70dbd23f|b2e03b8fa8b52877|1351baa63b5fe5ee|-112761216||t20760.639333183s|s177489b|177489|qs|local|vector|||0.765|There was 1 warning in `filter()`. ℹ In argument: `!is.na(n)`. Caused by warning: ! One or more parsing issues, call `problems()` on your data frame for details, e.g.:   dat <- vroom(...)   problems(dat)|
 census_age_data|stem|1455e1c7b1d341ea|3c16908748b0f9cb|9f400fe734679fc8|579348208||t20760.6394018544s|s882635b|882635|qs|local|vector|||0.703|There was 1 warning in `filter()`. ℹ In argument: `!is.na(n)`. Caused by warning in `is.na()`: ! is.na() applied to non-(list or vector) of type 'closure'|
 census_file_british_sign_language_bsl_skills_by_sex_by_age_6|stem|8221ff9f8cd652b8|5d1696290e7a1440|2c530c1562a7fbd1|702222050|data_import/census_tables/amended/British Sign Language (BSL) skills by sex by age (6).csv|t20760.631114814s|s6368353b|6368353|file|local|vector|||0||
 census_british_sign_language_bsl_skills_by_sex_by_age_6|stem|0c66ef1b833b06ae|f4a2087702412c26|bc6fcde47014d7a0|946125337||t20760.6458707824s|s263836b|263836|qs|local|vector|||2.219|One or more parsing issues, call `problems()` on your data frame for details, e.g.:   dat <- vroom(...)   problems(dat)|
-census_lookup|object|ff4716698411ebdb
 census_file_disability|stem|fce421ac71b8f9b9|0039236bee11afc4|2c530c1562a7fbd1|-1278059178|data_import/census_tables/amended/Disability.parquet|t20760.6751916649s|s128160b|128160|file|local|vector|||5.125||
 census_file_household_composition_households|stem|b63698471d8db58a|944e5e2f399050e8|2c530c1562a7fbd1|769044039|data_import/census_tables/amended/Household composition - Households.parquet|t20760.6751141675s|s305963b|305963|file|local|vector|||5.016||
 census_disability|stem|9a2cd54fe12b6ce9|e83bf36b0fdf7f89|05d60252f4f97991|296491537||t20760.6780066944s|s55076b|55076|qs|local|vector|||0.5||
@@ -172,3 +167,23 @@ census_file_household_lifestage|stem|5e1a755ecae08482|386ed7eb56c73d94|2c530c156
 census_national_statistics_socio_economic_classification_ns_se_c|stem|6fd8ff5d827d92ea|ae2a13db9aab127a|21c44c4f53efd732|1711853101||t20760.6783450202s|s132124b|132124|qs|local|vector|||0.032||
 census_general_health|stem|3b2a0f2413b81251|db266b4f813fd8ee|4f230b28988b1402|-1852117917||t20760.6783463288s|s73914b|73914|qs|local|vector|||0.016||
 census_household_lifestage|stem|82fae223538c8e0c|107d1e1e54bfbf5d|d40f836ac6a0817b|-122101468||t20760.6783492175s|s205591b|205591|qs|local|vector|||0.016||
+population_data|stem|53d28d8ce2145851|a83c0905fa7637db|74b11b9b2ddc6f25|-1653547989||t20774.4457707491s|s422136b|422136|qs|local|vector|||0.484||
+datazone_population_file|stem|e3189b8dd2b91464|a0f0d89a43960612|2c530c1562a7fbd1|592885620|data_import/sape-2022-11dz-corrected.xlsx|t20776.545349097s|s9220475b|9220475|file|local|vector|||13.125||
+ward_population_file|stem|1c6faa16c043a68d|781903ae9695a980|2c530c1562a7fbd1|337688388|data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx|t20760.4046857717s|s6948335b|6948335|file|local|vector|||4.907||
+ward_population_data|stem|53d28d8ce2145851|fef3a3506cfa3e41|27fee376ac708ae4|1665301521||t20776.5476929469s|s422136b|422136|qs|local|vector|||0.609||
+datazone_population_data|stem|41e120dfc4a7086f|c7377986fa57607c|5a44a4009818dfbf|-1440053905||t20776.5477091325s|s1345759b|1345759|qs|local|vector|||3.172||
+data_zone_lookup|stem|d2b1d2cd213e8064|bf4be71965d90272|42554016c368592b|-522189339||t20776.5588354712s|s9904b|9904|qs|local|vector|||1.453||
+ward_level_populations|stem|f9e12596e3ebc9c3|2af22597a63f23b9|d22dc319af6797c5|1149478973||t20776.5902168544s|s375b|375|qs|local|vector|||0.031||
+dz_level_populations|stem|06dcfa9d1cea817e|4f36d9b11d30c487|02974b0b03300577|1902787539||t20776.5903838757s|s2807b|2807|qs|local|vector|||0.015||
+child_poverty_file|stem|5f035d8d127ef044|6280f170fcb6307a|2c530c1562a7fbd1|-1343194879|data_import/Priority Family Groups Dataset_Jan2026_Glasgow.xlsx|t20776.6820150982s|s60433b|60433|file|local|vector|||4.563||
+child_poverty_data|stem|557b6cc10e8fb4b2|182fba6fbee5167b|3d495ba17384a359|-1846217910||t20776.6825134285s|s3246b|3246|qs|local|vector|||0.281||
+perc_limited_english|stem|3adc5babb01ea217|ce66618cb1715537|5289b7109d36ad58|-375523243||t20776.7047969363s|s958b|958|qs|local|vector|||0.125||
+perc_unemployed|stem|e436a8525a2fc3d3|3b18992991cb2855|efdee90181d409fa|1699986565||t20776.7048355689s|s937b|937|qs|local|vector|||0.109||
+perc_non_white_ethn|stem|2391324f5c7bf854|8788c2b4565815b1|006ce97dd178c323|197129188||t20776.704836756s|s957b|957|qs|local|vector|||0.11||
+perc_low_income|stem|33d0df8153c30efd|51fdfc7f1bbfc03d|852091f406159efb|227895280||t20776.7093825886s|s927b|927|qs|local|vector|||0.016||
+perc_u16lone_family|stem|474895d5cb99aee9|b798d53584e2d0b4|852091f406159efb|135469786||t20776.7093840302s|s989b|989|qs|local|vector|||0.016||
+print_perc|function|00a6fa438d164bb4
+glasgow_wards_and_codes|object|2bf6be2c6355a132
+census_lookup|object|ff4716698411ebdb
+summarise_census_data_by_ward|function|1c782d3d2e99b401
+perc_disabled|stem|82898091833e18de|dd92743a8bbd9f38|e4a684c45530be87|-1932596917||t20776.7104209996s|s942b|942|qs|local|vector|||0.078||
