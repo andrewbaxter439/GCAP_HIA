@@ -268,7 +268,8 @@ list(
       flextable::flextable() |>
       flextable::separate_header("_") |>
       flextable::set_table_properties(layout = "autofit"),
-    map(ward)
+    map(ward),
+    iteration = "list"
   ),
   
   ## Reports -------------------------------------------------------------------
@@ -283,7 +284,7 @@ list(
   ),
   tar_quarto_rep(
     ward_report,
-    "qmd/ward_profiles_template.qmd",
+    "qmd/ward_template.qmd",
     execute_params = report_params
-  ),
+  )
 )
