@@ -1,0 +1,20 @@
+---
+format: 
+  docx:
+    reference-doc:
+      ../docs/templates.docx
+params:
+  ward_name: "WARD PLACEHOLDER"
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+library(targets)
+```
+
+
+# Climate change vulnerabilty and Climate Action Plan Community Profile: `params$ward_name`
+
