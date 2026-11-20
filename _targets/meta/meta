@@ -182,8 +182,19 @@ perc_unemployed|stem|e436a8525a2fc3d3|3b18992991cb2855|efdee90181d409fa|16999865
 perc_non_white_ethn|stem|2391324f5c7bf854|8788c2b4565815b1|006ce97dd178c323|197129188||t20776.704836756s|s957b|957|qs|local|vector|||0.11||
 perc_low_income|stem|33d0df8153c30efd|51fdfc7f1bbfc03d|852091f406159efb|227895280||t20776.7093825886s|s927b|927|qs|local|vector|||0.016||
 perc_u16lone_family|stem|474895d5cb99aee9|b798d53584e2d0b4|852091f406159efb|135469786||t20776.7093840302s|s989b|989|qs|local|vector|||0.016||
+perc_disabled|stem|82898091833e18de|dd92743a8bbd9f38|e4a684c45530be87|-1932596917||t20776.7104209996s|s942b|942|qs|local|vector|||0.078||
+ward|stem|0a7880e3faa91385|a8aab03dd73952c0|74565e52eb90fdc6|-1732235643||t20777.581022488s|s361b|361|qs|local|vector||ward_ae1b3c1ed9c5c275*ward_18a78223d124f254*ward_cf05f45cba3f71e4*ward_f844b64b5fa20edc*ward_74c0f3abe8fc3ca7*ward_49942f2ec01d105b*ward_fba06cd267365aec*ward_5aa849e05503e40f*ward_182d7eac0ce200cf*ward_8ccfcf8d5f754fc5*ward_af9c00b60107dd2a*ward_93077faac215b103*ward_03bc000b62c2c710*ward_78238f12f0d44444*ward_d7b3b522518b1599*ward_3a95e4ec38b5feec*ward_4e8a82ccbe00b4c3*ward_340b700fcce3673a*ward_6dddf3ec32ba91a3*ward_d6049b022f88d48b*ward_ce59d81d40b37ae3*ward_c8f8c80c14deb2f3*ward_0cc4315282d09006|5.86||
+ward_demographic_table_775abe4c654374c4|branch||1f798b004fdc693a|130641391d399e29|833147428||t20777.5811600838s||0|qs|local|vector|ward_demographic_table||7.328||ℹ In argument: `MMWardName == ward`. Caused by error: ! object 'MMWardName' not found
+ward_demographic_table_bd7577d78f62d3a2|branch||1f798b004fdc693a|130641391d399e29|512324058||t20777.5811675943s||0|qs|local|vector|ward_demographic_table||0.687||ℹ In argument: `MMWardName == ward`. Caused by error: ! object 'MMWardName' not found
+ward_demographic_table_9d06c08b35b3012f|branch||1f798b004fdc693a|130641391d399e29|-1126012002||t20777.581176216s||0|qs|local|vector|ward_demographic_table||0.735||ℹ In argument: `MMWardName == ward`. Caused by error: ! object 'MMWardName' not found
+ward_demographic_table_22880798a0916fd2|branch||1f798b004fdc693a|130641391d399e29|1310348246||t20777.5811859456s||0|qs|local|vector|ward_demographic_table||0.828||ℹ In argument: `MMWardName == ward`. Caused by error: ! object 'MMWardName' not found
 print_perc|function|00a6fa438d164bb4
 glasgow_wards_and_codes|object|2bf6be2c6355a132
 census_lookup|object|ff4716698411ebdb
-summarise_census_data_by_ward|function|1c782d3d2e99b401
-perc_disabled|stem|82898091833e18de|dd92743a8bbd9f38|e4a684c45530be87|-1932596917||t20776.7104209996s|s942b|942|qs|local|vector|||0.078||
+summarise_census_data_by_ward|function|405a38720f370df9
+dem_perc_low_income|stem|94842f1cc3782c52|bc47db470329ff74|852091f406159efb|1135120348||t20777.5855624715s|s926b|926|qs|local|vector|||0.078||
+dem_perc_u16lone_family|stem|9ab0eef454efde4f|5bf1fe46f095d4df|852091f406159efb|2012131733||t20777.5855624482s|s988b|988|qs|local|vector|||0.078||
+dem_perc_limited_english|stem|f91c7d3d4f33e0b0|ce66618cb1715537|b44022d08c1043ff|62772278||t20777.5857213375s|s955b|955|qs|local|vector|||0.36||
+dem_perc_non_white_ethn|stem|771de6322e6a42c4|8788c2b4565815b1|3f72852c14ed9ec4|-2013197480||t20777.5857217956s|s955b|955|qs|local|vector|||0.282||
+dem_perc_unemployed|stem|a19cf637bd742e98|3b18992991cb2855|9544dd2d079b1db5|819759363||t20777.585722684s|s937b|937|qs|local|vector|||0.344||
+dem_perc_disabled|stem|652c408aa5c947f6|dd92743a8bbd9f38|9315fa74be76335a|1255323429||t20777.5857221049s|s941b|941|qs|local|vector|||0.344||

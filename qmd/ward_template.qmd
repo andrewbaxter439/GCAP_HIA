@@ -4,7 +4,7 @@ format:
     reference-doc:
       ../docs/templates.docx
 params:
-  ward_name: "WARD PLACEHOLDER"
+  ward_name: "Calton"
 execute:
   echo: false
   message: false
@@ -13,8 +13,18 @@ execute:
 
 ```{r}
 library(targets)
+
+ward <- tar_read(ward)
+idx <- match(params$ward_name, ward)
+dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
 ```
 
 
 # Climate change vulnerabilty and Climate Action Plan Community Profile: `params$ward_name`
 
+```{r}
+
+dem_table
+
+
+```

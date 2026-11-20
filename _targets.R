@@ -55,6 +55,12 @@ glasgow_wards_and_codes <- tibble::tribble(
 # Replace the target list below with your own:
 list(
   
+  tar_target(
+    ward,
+    glasgow_wards_and_codes$MMWard_Name,
+    iteration = "vector"
+  ),
+  
   # Read in data ------------------------------------------------------------
   ## Files ------------------------------------------------------------------
   tar_target(
@@ -169,7 +175,7 @@ list(
       select(ward = `Data zone code`, population = `Total population`)
   ), 
   tar_target(
-    perc_disabled,
+    dem_perc_disabled,
     census_disability |>
       summarise_census_data_by_ward(
         data_zone_lookup,
@@ -180,7 +186,7 @@ list(
       )
   ), 
   tar_target(
-    perc_unemployed,
+    dem_perc_unemployed,
     census_economic_activity |>
       summarise_census_data_by_ward(
         data_zone_lookup,
@@ -193,7 +199,7 @@ list(
       )
   ), 
   tar_target(
-    perc_non_white_ethn,
+    dem_perc_non_white_ethn,
     census_ethnic_group |>
       summarise_census_data_by_ward(
         data_zone_lookup, 
@@ -202,7 +208,7 @@ list(
       )
   ), 
   tar_target(
-    perc_limited_english,
+    dem_perc_limited_english,
     census_english_language_skills  |>
       summarise_census_data_by_ward(
         data_zone_lookup,
@@ -212,21 +218,21 @@ list(
   ), 
   
   tar_target(
-    perc_low_income,
+    dem_perc_low_income,
     child_poverty_data |> 
       mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
              `Children living in low income households_p` = `Rel low income 2022`,
              `Children living in low income households_rank` = row_number(`Children living in low income households_p`),
-             `Children living in low income households (%)` = sprintf("%.1f%%", `Rel low income 2022`),
+             `Children living in low income households_(%)` = sprintf("%.1f%%", `Rel low income 2022`),
              .keep = "none")
   ),
   tar_target(
-    perc_u16lone_family,
+    dem_perc_u16lone_family,
     child_poverty_data |> 
       mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
              `Under 16s living in lone parent families_p` = Lone_child16_Per / 100,
              `Under 16s living in lone parent families_rank` = row_number(Lone_child16_Per),
-             `Under 16s living in lone parent families (%)` = sprintf("%.1f%%", Lone_child16_Per),
+             `Under 16s living in lone parent families_(%)` = sprintf("%.1f%%", Lone_child16_Per),
              .keep = "none")
   ),
   ### Health ----------------------------------------------------------------
@@ -242,5 +248,42 @@ list(
   tar_target(
     access_healthy_hazards_index_data,
     vroom::vroom(access_healthy_hazards_index_file)
-  )
+  ),
+  
+  ## Tables and graphs ---------------------------------------------------------
+  tar_target(
+    ward_demographic_table,
+    dem_perc_unemployed |> 
+      filter(MMWard_Name == "Calton") |> 
+      left_join(dem_perc_disabled) |> 
+      left_join(dem_perc_non_white_ethn) |> 
+      left_join(dem_perc_limited_english) |> 
+      left_join(dem_perc_low_income) |> 
+      left_join(dem_perc_u16lone_family) |> 
+      select(-MMWard_Code, -ends_with("_p")) |> 
+      mutate(across(everything(), as.character)) |> 
+      pivot_longer(-MMWard_Name, names_to = c("var", "metric"), values_to = "val", names_sep = "_") |> 
+      pivot_wider(names_from = metric, values_from = val) |> 
+      select(` ` = var, `(%)`, `Rank (within Glasgow)` = rank) |> 
+      flextable::flextable() |>
+      flextable::separate_header("_") |>
+      flextable::set_table_properties(layout = "autofit"),
+    map(ward)
+  ),
+  
+  ## Reports -------------------------------------------------------------------
+  
+  tar_target(
+    report_params,
+    tibble::tibble(
+      ward_name = ward,
+      output_file = paste0("qmd/ward_reports/", stringr::str_to_snake(ward), ".docx")
+    ),
+    pattern = map(ward)
+  ),
+  tar_quarto_rep(
+    ward_report,
+    "qmd/ward_profiles_template.qmd",
+    execute_params = report_params
+  ),
 )

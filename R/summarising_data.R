@@ -8,7 +8,7 @@ summarise_census_data_by_ward <- function(census_table, data_zone_lookup, variab
       MMWard_Code = MMWard_Code, MMWard_Name = MMWard_Name,
       "{variable_label}_p" := {{variable_sum}},
       "{variable_label}_rank" := row_number(print_perc(.data[[glue::glue("{variable_label}_p")]])),
-      "{variable_label} (%)" := print_perc(.data[[glue::glue("{variable_label}_p")]]),
+      "{variable_label}_(%)" := print_perc(.data[[glue::glue("{variable_label}_p")]]),
       .keep = "none")
   
   
