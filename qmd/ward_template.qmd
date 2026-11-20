@@ -18,10 +18,11 @@ library(flextable)
 ward <- tar_read(ward)
 idx <- match(params$ward_name, ward)
 dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
+ahah_table <- tar_read(access_healthy_hazards_table, branches = idx)[[1]]
 ```
 
 
-# Climate change vulnerability and Climate Action Plan Community Profile: `r print(params$ward_name)`
+# Climate change vulnerability and Climate Action Plan Community Profile: `{r} print(params$ward_name)`
 
 ## Demographics
 
@@ -34,4 +35,11 @@ correspond to greater vulnerability).
 
 dem_table
 
+```
+
+
+## Access to health hazards index variables
+
+```{r}
+ahah_table
 ```

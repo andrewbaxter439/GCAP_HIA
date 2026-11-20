@@ -79,6 +79,12 @@ list(
     format = "file"
     ),
   
+  tar_target(
+    data_zone11_lookup_file,
+    "data_import/dz11_ward_codes.csv",
+    format = "file"
+    ),
+  
   # makes `census_[dataset name]` targets for all census files
   tarchetypes::tar_map(
     values = census_lookup,
@@ -122,6 +128,12 @@ list(
     format = "file"
   ),
   
+  tar_target(
+    access_healthy_hazards_dictionary_file,
+    "data_import/dictionary_ahah_v5.csv",
+    format = "file"
+  ),
+  
   ## Import data ------------------------------------------------------------
   tar_target(
     data_zone_boundaries_data,
@@ -134,6 +146,11 @@ list(
   tar_target(
     data_zone_lookup,
     vroom::vroom(data_zone_lookup_file) |> 
+      filter(MMWard_Code %in% glasgow_wards_and_codes$MMWard_Code)
+  ),
+  tar_target(
+    data_zone11_lookup,
+    vroom::vroom(data_zone11_lookup_file) |> 
       filter(MMWard_Code %in% glasgow_wards_and_codes$MMWard_Code)
   ),
   ### Demographics ----------------------------------------------------------
@@ -247,14 +264,19 @@ list(
   ### Resilience ------------------------------------------------------------
   tar_target(
     access_healthy_hazards_index_data,
-    vroom::vroom(access_healthy_hazards_index_file)
+    vroom::vroom(access_healthy_hazards_index_file) |> 
+      filter(lsoa21cd %in% data_zone_lookup$DZ22_Code)
+  ),
+  tar_target(
+    access_healthy_hazards_dictionary,
+    vroom::vroom(access_healthy_hazards_dictionary_file)
   ),
   
   ## Tables and graphs ---------------------------------------------------------
   tar_target(
     ward_demographic_table,
     dem_perc_unemployed |> 
-      filter(MMWard_Name == "Calton") |> 
+      filter(MMWard_Name == ward) |> 
       left_join(dem_perc_disabled) |> 
       left_join(dem_perc_non_white_ethn) |> 
       left_join(dem_perc_limited_english) |> 
@@ -272,6 +294,38 @@ list(
     iteration = "list"
   ),
   
+  tar_target(
+    access_healthy_hazards_table,
+    data_zone_lookup |> 
+      select(DZ22_Code, MMWard_Name, MMWard_Code) |> 
+      left_join(access_healthy_hazards_index_data, by = join_by(DZ22_Code == lsoa21cd)) |> 
+      summarise(across(where(is.numeric), mean), .by = c(MMWard_Name, MMWard_Code)) |> 
+      select(MMWard_Name, MMWard_Code, 
+             bluespace,
+             dentist,
+             GP,
+             hospital,
+             pharmacy,
+             greenspace,
+             greenspace_active,
+             NO2,
+             SO2,
+             PM10,
+             fast_food,
+             gambling,
+             pub_bar,
+             tobacco,
+             leisure
+      ) |> 
+      pivot_longer(-c(MMWard_Name, MMWard_Code), names_to = "Variable", values_to = "Mean") |> 
+      left_join(access_healthy_hazards_dictionary, by = join_by(Variable)) |> 
+      mutate(`Rank (within Glasgow)` = row_number(Mean), .by = c(MMWard_Name)) |> 
+      filter(MMWard_Name == ward) |> 
+      select(`Hazard or Health indicator` = Description, Mean, `Rank (within Glasgow)`),
+    map(ward),
+    iteration = "list"
+  ),
+  
   ## Reports -------------------------------------------------------------------
   
   tar_target(
@@ -285,6 +339,7 @@ list(
   tar_quarto_rep(
     ward_report,
     "qmd/ward_template.qmd",
+    quiet = FALSE,
     execute_params = report_params
   )
 )
