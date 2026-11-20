@@ -319,9 +319,12 @@ list(
       ) |> 
       pivot_longer(-c(MMWard_Name, MMWard_Code), names_to = "Variable", values_to = "Mean") |> 
       left_join(access_healthy_hazards_dictionary, by = join_by(Variable)) |> 
-      mutate(`Rank (within Glasgow)` = row_number(Mean), .by = c(MMWard_Name)) |> 
+      mutate(`Rank (within Glasgow)` = row_number(Mean), .by = c(Variable)) |> 
       filter(MMWard_Name == ward) |> 
-      select(`Hazard or Health indicator` = Description, Mean, `Rank (within Glasgow)`),
+      select(`Hazard or Health indicator` = Description, Mean, `Rank (within Glasgow)`) |> 
+      flextable::flextable() |>
+      flextable::separate_header("_") |>
+      flextable::set_table_properties(layout = "autofit"),
     map(ward),
     iteration = "list"
   ),
