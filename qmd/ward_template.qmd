@@ -19,6 +19,7 @@ ward <- tar_read(ward)
 idx <- match(params$ward_name, ward)
 dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
 ahah_table <- tar_read(access_healthy_hazards_table, branches = idx)[[1]]
+vacant_land_plot <- tar_read(vacant_derelict_land_graphs, branches = idx)[[1]]
 ```
 
 
@@ -42,4 +43,14 @@ dem_table
 
 ```{r}
 ahah_table
+```
+
+## Geographical climate vulnerabilities and opportunities for development
+
+### Vacant and derelict land in ward
+
+```{r}
+
+vacant_land_plot
+
 ```

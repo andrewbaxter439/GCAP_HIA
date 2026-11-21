@@ -11,7 +11,7 @@ tar_option_set(
   packages = c("tidyverse", "ggmap", "sf", "vroom"), # Packages that your targets need for their tasks.
   format = "qs", # Optionally set the default storage format. qs is fast.
   error = "trim",
-  controller = crew::crew_controller_local(workers = 4, seconds_idle = 60)
+  controller = crew::crew_controller_local(workers = 1, seconds_idle = 60)
 )
 
 # Run the R scripts in the R/ folder with your custom functions:
@@ -261,6 +261,13 @@ list(
     read_sf(vacant_derelict_land_file)
   ),
   
+  tar_target(
+    vacant_derelict_land_graphs,
+    map_vacant_derelict_land(ward,data_zone_lookup, data_zone_boundaries_data, vacant_derelict_land_data),
+    map(ward),
+    iteration = "list"
+  ),
+  
   ### Resilience ------------------------------------------------------------
   tar_target(
     access_healthy_hazards_index_data,
@@ -319,7 +326,10 @@ list(
       ) |> 
       pivot_longer(-c(MMWard_Name, MMWard_Code), names_to = "Variable", values_to = "Mean") |> 
       left_join(access_healthy_hazards_dictionary, by = join_by(Variable)) |> 
-      mutate(`Rank (within Glasgow)` = row_number(Mean), .by = c(Variable)) |> 
+      mutate(`Rank (within Glasgow)` = case_when(
+        Variable %in% c("NO2", "SO2", "PM10", "fast_food", "gambling", "pub_bar", "tobacco") ~
+          row_number(-Mean),
+        .default = row_number(Mean)), .by = c(Variable)) |> 
       filter(MMWard_Name == ward) |> 
       select(`Hazard or Health indicator` = Description, Mean, `Rank (within Glasgow)`) |> 
       flextable::flextable() |>

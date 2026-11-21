@@ -6,3 +6,5 @@ data_import/*
 graphs/*
 qmd/ward_reports/*.docx
 !*/.gitkeep
+*.zip
+
