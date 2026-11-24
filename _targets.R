@@ -11,7 +11,9 @@ tar_option_set(
   packages = c("tidyverse", "ggmap", "sf", "vroom"), # Packages that your targets need for their tasks.
   format = "qs", # Optionally set the default storage format. qs is fast.
   error = "trim",
-  controller = crew::crew_controller_local(workers = 1, seconds_idle = 60)
+  # debug = "save_plots_png_0c89b92dca0e80a2",
+  # cue = tar_cue(mode = "never"),
+  controller = crew::crew_controller_local(workers = 4, seconds_idle = 60)
 )
 
 # Run the R scripts in the R/ folder with your custom functions:
@@ -260,13 +262,7 @@ list(
     vacant_derelict_land_data,
     read_sf(vacant_derelict_land_file)
   ),
-  
-  tar_target(
-    vacant_derelict_land_graphs,
-    map_vacant_derelict_land(ward,data_zone_lookup, data_zone_boundaries_data, vacant_derelict_land_data),
-    map(ward),
-    iteration = "list"
-  ),
+
   
   ### Resilience ------------------------------------------------------------
   tar_target(
@@ -339,6 +335,26 @@ list(
     iteration = "list"
   ),
   
+  
+  tar_target(
+    vacant_derelict_land_graphs,
+    map_vacant_derelict_land(ward,data_zone_lookup, data_zone_boundaries_data, vacant_derelict_land_data),
+    map(ward),
+    iteration = "list"
+  ),
+  
+  tar_target(
+    save_plots_png,
+    ggsave(
+      paste0("graphs/png/", stringr::str_to_camel(ward), "_vdl.png"),
+      dpi = 600,
+      height = 4,
+      width = 6,
+      plot = vacant_derelict_land_graphs
+    ),
+    pattern = map(ward, vacant_derelict_land_graphs),
+    format = "file"
+  ),
   ## Reports -------------------------------------------------------------------
   
   tar_target(
