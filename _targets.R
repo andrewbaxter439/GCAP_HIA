@@ -335,6 +335,14 @@ list(
     iteration = "list"
   ),
   
+  ### Maps ---------------------------------------------------------------------
+  
+  tar_target(
+    ward_base_graphs,
+    map_ward_base(ward,data_zone_lookup, data_zone_boundaries_data),
+    map(ward),
+    iteration = "list"
+  ),
   
   tar_target(
     vacant_derelict_land_graphs,
