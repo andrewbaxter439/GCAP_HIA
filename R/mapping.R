@@ -3,13 +3,13 @@
 #' @param ward Ward name
 #'
 #' @returns A ggplot object of ward vacant and derelict land
-map_ward_base <- function(ward, data_zone_lookup, data_zone_boundaries_data, zoom = 13) {
-  ward_dzs <- data_zone_lookup |>
-    filter(MMWard_Name == ward, LA_Name == "Glasgow City")
+map_ward_base <- function(ward, ward_boundaries_data, zoom = 13) {
+
+  ward_code <- glasgow_wards_and_codes$MMWard_Code[glasgow_wards_and_codes$MMWard_Name == ward]
   
-  lat_lon_las <- data_zone_boundaries_data |>
-    filter(dzcode %in% ward_dzs$DZ22_Code) |>
-    st_transform(data_zone_boundaries_data, crs = 4326) |>
+  lat_lon_las <- ward_boundaries_data |>
+    filter(WD22CD  == ward_code) |>
+    st_transform(crs = 4326) |>
     mutate(coords = map(geometry, st_coordinates)) |>
     unnest_longer(coords) |> mutate(lon = coords[, 1],
                                     lat = coords[, 2],
@@ -40,7 +40,7 @@ map_ward_base <- function(ward, data_zone_lookup, data_zone_boundaries_data, zoo
     geom_polygon(
       dat = lat_lon_las,
       colour = "lightgrey",
-      aes(group = dzcode),
+      aes(group = MMWard_Name),
       alpha = 0.5
     ) +
     theme_void() +

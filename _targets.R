@@ -76,6 +76,11 @@ list(
     format = "file"
     ),
   tar_target(
+    ward_boundaries_file,
+    "data_import/regions/WD_DEC_2022_UK_BGC.shp",
+    format = "file"
+  ),
+  tar_target(
     data_zone_lookup_file,
     "data_import/DataZone2022lookup_2026-05-07.csv",
     format = "file"
@@ -137,6 +142,7 @@ list(
   ),
   
   ## Import data ------------------------------------------------------------
+  ### Shapefiles and zones -----------------------------------------------------
   tar_target(
     data_zone_boundaries_data,
     read_sf(data_zone_boundaries_file)
@@ -144,6 +150,11 @@ list(
   tar_target(
     intermediate_zone_boundaries_data,
     read_sf(intermediate_zone_boundaries_file)
+  ),
+  tar_target(
+    ward_boundaries_data,
+    read_sf(ward_boundaries_file) |> 
+      right_join(glasgow_wards_and_codes, by = join_by(WD22CD == MMWard_Code))
   ),
   tar_target(
     data_zone_lookup,
@@ -339,7 +350,7 @@ list(
   
   tar_target(
     ward_base_graphs,
-    map_ward_base(ward,data_zone_lookup, data_zone_boundaries_data),
+    map_ward_base(ward, ward_boundaries_data),
     map(ward),
     iteration = "list"
   ),
