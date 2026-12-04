@@ -11,7 +11,7 @@ tar_option_set(
   packages = c("tidyverse", "ggmap", "sf", "vroom"), # Packages that your targets need for their tasks.
   format = "qs", # Optionally set the default storage format. qs is fast.
   error = "trim",
-  # debug = "save_plots_png_0c89b92dca0e80a2",
+  # debug = "area_use_graphs_3073a268cd669d6b",
   # cue = tar_cue(mode = "never"),
   controller = crew::crew_controller_local(workers = 4, seconds_idle = 60)
 )
@@ -80,6 +80,25 @@ list(
     "data_import/regions/WD_DEC_2022_UK_BGC.shp",
     format = "file"
   ),
+  
+  tar_target(
+    flood_areas_file,
+    "data_import/ExportedData/sepa_and_simd_20.gpkg",
+    format = "file"
+  ),
+  
+  tar_target(
+    heat_areas_file,
+    "data_import/ExportedData/datazones__la_smid_lowest_10__sepa_and_heat_45.gpkg",
+    format = "file"
+  ),
+
+  tar_target(
+    greenspace_file,
+    "data_import/OS Open Greenspace (ESRI Shape File) NS/data/NS_GreenspaceSite.shp",
+    format = "file"
+  ),
+    
   tar_target(
     data_zone_lookup_file,
     "data_import/DataZone2022lookup_2026-05-07.csv",
@@ -155,6 +174,23 @@ list(
     ward_boundaries_data,
     read_sf(ward_boundaries_file) |> 
       right_join(glasgow_wards_and_codes, by = join_by(WD22CD == MMWard_Code))
+  ),
+  tar_target(
+    vacant_derelict_land_data,
+    read_sf(vacant_derelict_land_file)
+  ),
+  tar_target(
+    heat_areas_data,
+    sf::read_sf(heat_areas_file)
+  ),
+  tar_target(
+    flood_areas_data,
+    sf::read_sf(flood_areas_file) |> 
+      filter(Proper_O_L == "Glasgow City") 
+  ),
+  tar_target(
+    greenspace_areas_data,
+    sf::read_sf(greenspace_file)
   ),
   tar_target(
     data_zone_lookup,
@@ -269,10 +305,6 @@ list(
   
   
   ### Climate response ------------------------------------------------------
-  tar_target(
-    vacant_derelict_land_data,
-    read_sf(vacant_derelict_land_file)
-  ),
 
   
   ### Resilience ------------------------------------------------------------
@@ -363,15 +395,51 @@ list(
   ),
   
   tar_target(
-    save_plots_png,
+    area_use_graphs,
+    ward_base_graphs |> 
+      add_greenspace(greenspace_areas_data) |> 
+      add_vacant_derelict_land(vacant_derelict_land_data) +
+      scale_fill_manual("", values = SPHSUgraphs::sphsu_cols("Leaf", "Thistle", names = FALSE), aesthetics = c("fill", "colour")),
+    map(ward_base_graphs),
+    iteration = "list"
+  ),
+
+  
+  tar_target(
+    area_risk_graphs,
+    ward_base_graphs |> 
+      add_flood(flood_areas_data) |> 
+      add_heat(heat_areas_data) +
+      scale_fill_manual("", values = SPHSUgraphs::sphsu_cols("Cobalt", "Burgundy", names = FALSE), aesthetics = c("fill", "colour")),
+    map(ward_base_graphs),
+    iteration = "list"
+  ),
+  
+    
+  tar_target(
+    save_area_use_plots_png,
     ggsave(
-      paste0("graphs/png/", stringr::str_to_camel(ward), "_vdl.png"),
+      paste0("graphs/png/", stringr::str_to_camel(ward), "_vdl_grn.png"),
       dpi = 600,
       height = 4,
       width = 6,
-      plot = vacant_derelict_land_graphs
+      plot = area_use_graphs
     ),
-    pattern = map(ward, vacant_derelict_land_graphs),
+    pattern = map(ward, area_use_graphs),
+    format = "file"
+  ),
+  
+    
+  tar_target(
+    save_area_hazards_plots_png,
+    ggsave(
+      paste0("graphs/png/", stringr::str_to_camel(ward), "_heat_flood.png"),
+      dpi = 600,
+      height = 4,
+      width = 6,
+      plot = area_risk_graphs
+    ),
+    pattern = map(ward, area_risk_graphs),
     format = "file"
   ),
   ## Reports -------------------------------------------------------------------
