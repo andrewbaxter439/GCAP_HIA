@@ -128,7 +128,7 @@ list(
   ),
   tar_target(
     datazone_population_file,
-    "data_import/sape-2022-11dz-corrected.xlsx",
+    "data_import/sape-2024-22dz-data.xlsx",
     format = "file"
   ),
   tar_target(
@@ -139,6 +139,11 @@ list(
   
   
   ### Health ----------------------------------------------------------------
+  tar_target(
+    life_expectancy_file,
+    "data_import/THISLEdataHLE2026-06-19.xlsx",
+    format = "file"
+  ),
   
   ### Climate response ------------------------------------------------------
   tar_target(
@@ -302,8 +307,21 @@ list(
              .keep = "none")
   ),
   ### Health ----------------------------------------------------------------
+  tar_target(
+    life_expectancy_data,
+    readxl::read_xlsx(life_expectancy_file, sheet = 2) |> 
+      filter(`LA Name` == "Glasgow City")
+  ),
   
-  
+  tar_target(
+    health_bad_health,
+    census_general_health  |>
+      summarise_census_data_by_ward(
+        data_zone_lookup,
+        "'Bad' or 'Very bad' health",
+        (`Bad` + `Very bad`) / `All people`
+      )
+  ), 
   ### Climate response ------------------------------------------------------
 
   

@@ -28,7 +28,7 @@ area_risk_plot <- tar_read(area_risk_graphs, branches = idx)[[1]]
 
 ## Demographics
 
-Table 1 shows demographic characteristics and ranks within the 23 Glasgow wards (higher ranks)
+Table 1 shows demographic characteristics and ranks within the 23 Glasgow wards (higher ranks
 correspond to greater vulnerability).
 
 ```{r}
