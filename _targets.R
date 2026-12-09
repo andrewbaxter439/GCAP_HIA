@@ -8,10 +8,10 @@ if (exists(".rs.Env")) {
 
 # Set target options:
 tar_option_set(
-  packages = c("tidyverse", "ggmap", "sf", "vroom"), # Packages that your targets need for their tasks.
+  packages = c("tidyverse", "dplyr", "ggmap", "sf", "vroom"), # Packages that your targets need for their tasks.
   format = "qs", # Optionally set the default storage format. qs is fast.
   error = "trim",
-  # debug = "area_use_graphs_3073a268cd669d6b",
+  # debug = "life_expectancy_stats",
   # cue = tar_cue(mode = "never"),
   controller = crew::crew_controller_local(workers = 4, seconds_idle = 60)
 )
@@ -132,6 +132,11 @@ list(
     format = "file"
   ),
   tar_target(
+    datazone11_population_file,
+    "data_import/sape-2022-11dz-corrected.xlsx",
+    format = "file"
+  ),
+  tar_target(
     child_poverty_file,
     "data_import/Priority Family Groups Dataset_Jan2026_Glasgow.xlsx",
     format = "file"
@@ -214,7 +219,12 @@ list(
   ),
   tar_target(
     datazone_population_data,
-    readxl::read_xlsx(datazone_population_file, sheet = "Table 1", skip = 3)
+    readxl::read_xlsx(datazone_population_file, sheet = "2024", skip = 2)
+  ),
+  tar_target(
+    datazone11_population_data,
+    readxl::read_xlsx(datazone11_population_file, sheet = "Table 1", skip = 3) |> 
+      filter(`Council area name` == "Glasgow City")
   ),
   tar_target(
     child_poverty_data,
@@ -243,7 +253,7 @@ list(
     dz_level_populations,
     datazone_population_data |>
       filter(`Council area name` == "Glasgow City", Sex == "Persons") |>
-      select(ward = `Data zone code`, population = `Total population`)
+      select(DZCode = `Data zone code`, population = `Total population`)
   ), 
   tar_target(
     dem_perc_disabled,
@@ -313,6 +323,8 @@ list(
       filter(`LA Name` == "Glasgow City")
   ),
   
+  
+  
   tar_target(
     health_bad_health,
     census_general_health  |>
@@ -363,7 +375,8 @@ list(
     data_zone_lookup |> 
       select(DZ22_Code, MMWard_Name, MMWard_Code) |> 
       left_join(access_healthy_hazards_index_data, by = join_by(DZ22_Code == lsoa21cd)) |> 
-      summarise(across(where(is.numeric), mean), .by = c(MMWard_Name, MMWard_Code)) |> 
+      left_join(dz_level_populations, by = join_by(DZ22_Code == DZCode)) |> 
+      summarise(across(where(is.numeric), \(x) weighted.mean(x, w = population)), .by = c(MMWard_Name, MMWard_Code)) |> 
       select(MMWard_Name, MMWard_Code, 
              bluespace,
              dentist,
@@ -394,6 +407,18 @@ list(
       flextable::set_table_properties(layout = "autofit"),
     map(ward),
     iteration = "list"
+  ),
+  
+  tar_target(
+    life_expectancy_stats,
+    health_life_expectancy_2011_stats(life_expectancy_data, datazone11_population_data, data_zone11_lookup)
+  ),
+  
+  tar_target(
+    healthy_hazard_stats,
+    ward_ahah_stats(access_healthy_hazards_index_data,
+                                data_zone_lookup,
+                                dz_level_populations)
   ),
   
   ### Maps ---------------------------------------------------------------------
