@@ -1,0 +1,39 @@
+---
+title: Data sources
+format: 
+  docx:
+    reference-doc:
+      templates.docx
+bibliography: references.bib
+---
+
+# Population and geography files
+
+ - Population by Datazone (2022 boundaries) - @NationalRecordsofScotland2026a
+ - Population by Datazone (2011 boundaries) - @NationalRecordsofScotland2024
+ - Population by Ward (2022 boundaries) - @NationalRecordsofScotland2026
+ - Datazone boundaries (2022 boundaries) - @ScottishGovernment
+ - Ward boundaries - @OrdnanceSurveya
+ - Datazone lookup (2011 boundaries) - @OpenDataScotland
+ - Datazone lookup (2022 boundaries) - @OpenDataScotlanda
+
+# Climate risk area files
+
+ - Vacant and derelict land - @GlasgowOpenDataHub2025
+ - Heat and flood risks - @Verture
+ - Greenspace - @OrdnanceSurvey
+
+# Demographic data
+
+ - Scotland 2022 census data
+ - Priority family groups dataset - @Pearce2026
+ 
+# Health data
+
+ - The Index of Scottish Life Expectancy (THISTLE) - @Cairns
+ - Access to Healthy Assets & Hazards (AHAH) - @Daras2019
+
+# References
+
+::: {#refs}
+:::

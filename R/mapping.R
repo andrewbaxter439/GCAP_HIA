@@ -160,8 +160,13 @@ add_heat <- function(ward_base_graph, heat_areas_data) {
   
   ward_code <- unique(ward_data$WD22CD)
   
-  heat <- ward_data |>
-    st_filter(x = st_transform(heat_areas_data, crs = 4326), .predicate = st_within) 
+  # heat <- ward_data |>
+  #   st_filter(x = st_transform(heat_areas_data, crs = 4326), .predicate = st_within) 
+  heat <- heat_areas_data |> 
+    st_set_precision(1e6) |>
+    st_make_valid() |> 
+    st_transform(crs = 4326) |> 
+    st_filter(ward_data) 
   
   ward_base_graph +
     geom_sf(data = heat, aes(fill = "Heat risk", colour = "Heat risk"),  linewidth = 1,

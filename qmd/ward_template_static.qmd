@@ -1,8 +1,10 @@
 ---
+title: "Climate change vulnerability and Climate Action Plan Community Profile: `{r} print(params$ward_name)`"
 format: 
   docx:
     reference-doc:
       templates.docx
+bibliography: references.bib
 params:
   ward_name: "Calton"
 execute:
@@ -23,9 +25,6 @@ dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
 # area_use_plot <- tar_read(area_use_graphs, branches = idx)[[1]]
 # area_risk_plot <- tar_read(area_risk_graphs, branches = idx)[[1]]
 ```
-
-
-# Climate change vulnerability and Climate Action Plan Community Profile: `{r} print(params$ward_name)`
 
 ## Demographics
 
@@ -50,6 +49,7 @@ cat(glue::glue(
 ))
 
 ```
+
 \newpage
 
 ## Vacant/derelict land and open greenspace
@@ -73,3 +73,6 @@ cat(glue::glue(
 ))
 
 ```
+
+::: {#refs}
+:::

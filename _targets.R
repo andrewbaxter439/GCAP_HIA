@@ -68,22 +68,42 @@ list(
   
   # Read in data ------------------------------------------------------------
   ## Files ------------------------------------------------------------------
+  ### Boundaries and codes --------------------------------------------------
+  # https://ckan.publishing.service.gov.uk/dataset/2022-data-zone-boundaries/resource/352429a1-8471-497a-b913-a5d0bdc9f3b4
   tar_target(
     data_zone_boundaries_file,
     "data_import/SG_DataZoneBdry_2022/SG_DataZone_Bdry_2022.shp",
     format = "file"
     ),
+  # https://ckan.publishing.service.gov.uk/dataset/intermediate-zone-boundaries-2022/resource/fb6bbefe-1ad8-473e-a86a-83bb30e977e1
   tar_target(
     intermediate_zone_boundaries_file,
     "data_import/SG_IntermediateZoneBdry_2022/SG_IntermediateZoneBdry_2022_EoR.shp",
     format = "file"
     ),
+  # https://osdatahub.os.uk/data/downloads/open/BoundaryLine
   tar_target(
     ward_boundaries_file,
     "data_import/regions/WD_DEC_2022_UK_BGC.shp",
     format = "file"
   ),
+
+  # https://opendata.scot/datasets/scottish+government-2022+data+zone+lookup/
+  tar_target(
+    data_zone_lookup_file,
+    "data_import/DataZone2022lookup_2026-05-07.csv",
+    format = "file"
+    ),
   
+  # https://opendata.scot/datasets/scottish+government-2011+data+zone+lookup/
+  tar_target(
+    data_zone11_lookup_file,
+    "data_import/dz11_ward_codes.csv",
+    format = "file"
+    ),
+  
+  ### Area markers ----------------------------------------------------------
+  # https://climatereadyclyde.org.uk/climate-vulnerability-map/
   tar_target(
     flood_areas_file,
     "data_import/ExportedData/sepa_and_simd_20.gpkg",
@@ -92,29 +112,27 @@ list(
   
   tar_target(
     heat_areas_file,
-    "data_import/ExportedData/datazones__la_smid_lowest_10__sepa_and_heat_45.gpkg",
+    "data_import/ExportedData/simd_20_and_heat_45shp.gpkg",
     format = "file"
   ),
-
+  
+  # https://osdatahub.os.uk/data/downloads/open/OpenGreenspace
   tar_target(
     greenspace_file,
     "data_import/OS Open Greenspace (ESRI Shape File) NS/data/NS_GreenspaceSite.shp",
     format = "file"
   ),
+
+  # https://data.glasgow.gov.uk/datasets/GlasgowGIS::vacant-derelict-land-1/explore
+  tar_target(
+    vacant_derelict_land_file,
+    "data_import/Vacant_Derelict_Land/Vacant_Derelict_Land.shp",
+    format = "file"
+  ),
     
-  tar_target(
-    data_zone_lookup_file,
-    "data_import/DataZone2022lookup_2026-05-07.csv",
-    format = "file"
-    ),
   
-  tar_target(
-    data_zone11_lookup_file,
-    "data_import/dz11_ward_codes.csv",
-    format = "file"
-    ),
-  
-  ### Census data ----------------------------------------------------------
+  ### Demographics ----------------------------------------------------------
+  # https://statistics.ukdataservice.ac.uk/dataset/scotland-s-census-2022-uv103-age-by-single-year/resource/cd2350b1-3624-41fa-8dea-05cc59fa011e
   # makes `census_[dataset name]` targets for all census files
   tarchetypes::tar_map(
     values = census_lookup,
@@ -124,51 +142,51 @@ list(
     # targets::tar_target(census, vroom::vroom(census_file, delim = ",") |> 
     #                       mutate(n = as.integer(n)))
   ),  
-  
-  ### Demographics ----------------------------------------------------------
-  tar_target(
-    ward_population_file,
-    "data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx",
-    format = "file"
-  ),
-  tar_target(
-    datazone_population_file,
-    "data_import/sape-2024-22dz-data.xlsx",
-    format = "file"
-  ),
-  tar_target(
-    datazone11_population_file,
-    "data_import/sape-2022-11dz-corrected.xlsx",
-    format = "file"
-  ),
+  # https://researchdata.gla.ac.uk/2151/
   tar_target(
     child_poverty_file,
     "data_import/Priority Family Groups Dataset_Jan2026_Glasgow.xlsx",
     format = "file"
   ),
   
+  ### Population ----------------------------------------------------------
+  # https://www.nrscotland.gov.uk/publications/other-geographies-mid-2011-to-mid-2024-2022-data-zones/
+  tar_target(
+    ward_population_file,
+    "data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx",
+    format = "file"
+  ),
+  # https://www.nrscotland.gov.uk/publications/small-area-population-estimates-mid-2024-2022-data-zones/
+  tar_target(
+    datazone_population_file,
+    "data_import/sape-2024-22dz-data.xlsx",
+    format = "file"
+  ),
+  # https://www.nrscotland.gov.uk/publications/small-area-population-estimates-mid-2022/
+  tar_target(
+    datazone11_population_file,
+    "data_import/sape-2022-11dz-corrected.xlsx",
+    format = "file"
+  ),
+  
   
   ### Health ----------------------------------------------------------------
+  # https://www.macs.hw.ac.uk/~andrewc/THISLE/
   tar_target(
     life_expectancy_file,
     "data_import/THISLEdataHLE2026-06-19.xlsx",
     format = "file"
   ),
   
-  ### Climate response ------------------------------------------------------
-  tar_target(
-    vacant_derelict_land_file,
-    "data_import/Vacant_Derelict_Land/Vacant_Derelict_Land.shp",
-    format = "file"
-  ),
-  
   ### Resilience ------------------------------------------------------------
+  # https://data.geods.ac.uk/dataset/access-to-healthy-assets-hazards-ahah
   tar_target(
     access_healthy_hazards_index_file,
     "data_import/ahah_v5_1.csv",
     format = "file"
   ),
   
+  # https://data.geods.ac.uk/dataset/access-to-healthy-assets-hazards-ahah
   tar_target(
     access_healthy_hazards_dictionary_file,
     "data_import/dictionary_ahah_v5.csv",
@@ -388,6 +406,7 @@ list(
       select(` ` = var, `(%)`, `Rank (within Glasgow)` = rank) |> 
       flextable::flextable() |>
       flextable::separate_header("_") |>
+      flextable::style(pr_p = officer::fp_par(padding.bottom = 2, padding.top = 2)) |> 
       flextable::set_table_properties(layout = "autofit"),
     map(ward),
     iteration = "list"
@@ -540,8 +559,9 @@ list(
   )
   # tar_quarto(
   #   ward_report_calton,
-  #   "qmd/ward_template.qmd",
+  #   "qmd/ward_template_static.qmd",
   #   quiet = FALSE,
+  #   output_file = "qmd/calton_test.docx",
   #   execute_params = list(ward_name = "Calton")
   # )
 )
