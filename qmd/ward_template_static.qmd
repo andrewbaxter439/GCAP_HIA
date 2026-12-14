@@ -50,11 +50,9 @@ cat(glue::glue(
 ))
 
 ```
+\newpage
 
-
-## Geographical climate vulnerabilities and opportunities for development
-
-### Vacant/derelict land and open greenspace
+## Vacant/derelict land and open greenspace
 
 ```{r}
 #| output: asis
@@ -65,10 +63,9 @@ cat(glue::glue(
 
 ```
 
-### Climate hazards
+## Climate hazards
 
 ```{r}
-#| eval: false
 #| output: asis
 
 cat(glue::glue(

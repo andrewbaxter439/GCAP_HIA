@@ -10,5 +10,7 @@ qmd/ward_reports/*.docx
 
 qmd/file*.qmd
 qmd/file*.rmarkdown
-qmd/file*.rmarkdown
-./*.docx
+qmd/file*.docx
+
+*.docx
+!qmd/template.docx
