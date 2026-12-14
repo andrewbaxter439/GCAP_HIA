@@ -373,8 +373,13 @@ list(
   
   tar_target(
     collated_health_stats,
-    collate_health_stats(healthy_hazard_stats, life_expectancy_stats, access_healthy_hazards_dictionary)
-  ),
+    collate_health_stats(
+      healthy_hazard_stats,
+      life_expectancy_stats,
+      health_bad_health,
+      access_healthy_hazards_dictionary
+    )
+  ), 
   ### Climate response ------------------------------------------------------
 
   
@@ -392,26 +397,33 @@ list(
   ## Tables and graphs ---------------------------------------------------------
   tar_target(
     ward_demographic_table,
-    dem_perc_unemployed |> 
-      filter(MMWard_Name == ward) |> 
-      left_join(dem_perc_disabled) |> 
-      left_join(dem_perc_non_white_ethn) |> 
-      left_join(dem_perc_limited_english) |> 
-      left_join(dem_perc_low_income) |> 
-      left_join(dem_perc_u16lone_family) |> 
-      select(-MMWard_Code, -ends_with("_p")) |> 
-      mutate(across(everything(), as.character)) |> 
-      pivot_longer(-MMWard_Name, names_to = c("var", "metric"), values_to = "val", names_sep = "_") |> 
-      pivot_wider(names_from = metric, values_from = val) |> 
-      select(` ` = var, `(%)`, `Rank (within Glasgow)` = rank) |> 
+    dem_perc_unemployed |>
+      filter(MMWard_Name == ward) |>
+      left_join(dem_perc_disabled) |>
+      left_join(dem_perc_non_white_ethn) |>
+      left_join(dem_perc_limited_english) |>
+      left_join(dem_perc_low_income) |>
+      left_join(dem_perc_u16lone_family) |>
+      select(-MMWard_Code, -ends_with("_p")) |>
+      mutate(across(everything(), as.character)) |>
+      pivot_longer(
+        -MMWard_Name,
+        names_to = c("var", "metric"),
+        values_to = "val",
+        names_sep = "_"
+      ) |>
+      pivot_wider(names_from = metric, values_from = val) |>
+      select(` ` = var, `(%)`, `Rank (within Glasgow)` = rank) |>
       flextable::flextable() |>
       flextable::separate_header("_") |>
-      flextable::style(pr_p = officer::fp_par(padding.bottom = 2, padding.top = 2)) |> 
+      flextable::style(
+        pr_p = officer::fp_par(padding.bottom = 2, padding.top = 2),
+        pr_c = officer::fp_cell(margin.left = 5, margin.right = 5)
+      ) |>
       flextable::set_table_properties(layout = "autofit"),
     map(ward),
     iteration = "list"
-  ),
-  
+  ), 
   tar_target(
     access_healthy_hazards_table,
     data_zone_lookup |> 
@@ -555,6 +567,7 @@ list(
     ward_report,
     "qmd/ward_template_static.qmd",
     quiet = FALSE,
+    cue = tar_cue(mode = "always"),
     execute_params = report_params
   )
   # tar_quarto(

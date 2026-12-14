@@ -1,5 +1,5 @@
 ---
-title: "Climate change vulnerability and Climate Action Plan Community Profile: `{r} print(params$ward_name)`"
+title: "Community Profile: `{r} print(params$ward_name)`"
 format: 
   docx:
     reference-doc:

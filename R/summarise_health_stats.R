@@ -41,9 +41,19 @@ ward_ahah_stats <- function(access_healthy_hazards_index_data,
 }
 
 
-collate_health_stats <- function(healthy_hazard_stats, life_expectancy_stats, access_healthy_hazards_dictionary) {
+
+collate_health_stats <- function(healthy_hazard_stats, life_expectancy_stats, health_bad_health, access_healthy_hazards_dictionary) {
   
   healthy_hazard_stats |> 
+    left_join(
+      health_bad_health |> 
+        select(
+          MMWard_Name,
+          MMWard_Code,
+          health_bad_health = `'Bad' or 'Very bad' health_p`
+        ),
+      by = join_by(MMWard_Name, MMWard_Code)
+    ) |> 
     left_join(life_expectancy_stats, by = join_by(MMWard_Name)) |> 
     pivot_longer(c(greenspace:HLE_Male), names_to = "Variable", values_to = "value") |> 
     mutate(
@@ -60,6 +70,7 @@ collate_health_stats <- function(healthy_hazard_stats, life_expectancy_stats, ac
     mutate(Description = case_when(
       Variable == "HLE_Female" ~ "Healthy life expectancy at birth for females",
       Variable == "HLE_Male" ~ "Healthy life expectancy at birth for males",
+      Variable == "health_bad_health" ~ "Report 'bad' or 'very bad' health (%)",
       .default = Description
     ) |> forcats::fct_inorder(),
     centred_value = (value - Glasgow_mean),
@@ -72,7 +83,20 @@ collate_health_stats <- function(healthy_hazard_stats, life_expectancy_stats, ac
 
 graph_ward_health_stats <- function(collated_health_stats, ward_name) {
   
+  effect_directions <- tibble::tribble(
+    ~Variable, ~dir,
+    "greenspace", 1,
+    "NO2", -1,
+    "SO2", -1,
+    "PM10", -1,
+    "health_bad_health", -1,
+    "HLE_Female", 1,
+    "HLE_Male", 1
+  )
+  
   collated_health_stats |> 
+    left_join(effect_directions, by = join_by(Variable)) |> 
+    mutate(std_value = std_value * dir) |> 
     filter(MMWard_Name == ward_name) |> 
     ggplot(aes(std_value, Description)) +
     geom_point() +
@@ -83,7 +107,7 @@ graph_ward_health_stats <- function(collated_health_stats, ward_name) {
       "Value relative to wider Glasgow",
       breaks = c(-0.5, 0.5),
       limits = c(-1,1),
-      labels = c("Lower than\nGlasgow average", "Higher than\nGlasgow average")
+      labels = c("Poorer than\nGlasgow average", "Better than\nGlasgow average")
     ) +
     theme_minimal() +
     theme(legend.position = "bottom")
