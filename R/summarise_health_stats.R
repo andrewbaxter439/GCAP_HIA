@@ -16,6 +16,8 @@ health_life_expectancy_2011_stats <- function(life_expectancy_data,
     summarise(
       HLE_Female = weighted.mean(`HLE(0) Females`, w = Females),
       HLE_Male = weighted.mean(`HLE(0) Males`, w = Males),
+      Females = sum(Females),
+      Males = sum(Males),
       .by = c(MMWard_Name)
     )
 }
@@ -28,20 +30,62 @@ ward_ahah_stats <- function(access_healthy_hazards_index_data,
 {
   data_zone_lookup |>
     select(DZ22_Code, MMWard_Name, MMWard_Code) |>
-    left_join(access_healthy_hazards_index_data,
-              by = join_by(DZ22_Code == lsoa21cd)) |>
+    left_join(access_healthy_hazards_index_data, by = join_by(DZ22_Code == lsoa21cd)) |>
     left_join(dz_level_populations, by = join_by(DZ22_Code == DZCode)) |>
     summarise(
-      across(where(is.numeric), \(x) weighted.mean(x, w = population)),
+      across(c(greenspace, NO2, SO2, PM10), \(x) weighted.mean(x, w = population)),
       population = sum(population),
       .by = c(MMWard_Name, MMWard_Code)
     ) |>
-    select(MMWard_Name,
-           MMWard_Code,
-           population,
-           greenspace,
-           NO2,
-           SO2,
-           PM10)
+    select(MMWard_Name, MMWard_Code, population, greenspace, NO2, SO2, PM10)
 }
 
+
+collate_health_stats <- function(healthy_hazard_stats, life_expectancy_stats, access_healthy_hazards_dictionary) {
+  
+  healthy_hazard_stats |> 
+    left_join(life_expectancy_stats, by = join_by(MMWard_Name)) |> 
+    pivot_longer(c(greenspace:HLE_Male), names_to = "Variable", values_to = "value") |> 
+    mutate(
+      w_pop = case_when(
+        stringr::str_detect(Variable, "Male") ~ Males,
+        stringr::str_detect(Variable, "Female") ~ Females,
+        .default = population
+      ),
+      Glasgow_mean = weighted.mean(value, w = w_pop),
+      .by = c(Variable)
+    ) |> 
+    left_join(access_healthy_hazards_dictionary) |> 
+    select(MMWard_Name, MMWard_Code, Variable, Description, value, Glasgow_mean) |> 
+    mutate(Description = case_when(
+      Variable == "HLE_Female" ~ "Healthy life expectancy at birth for females",
+      Variable == "HLE_Male" ~ "Healthy life expectancy at birth for males",
+      .default = Description
+    ) |> forcats::fct_inorder(),
+    centred_value = (value - Glasgow_mean),
+    std_value = centred_value / max(abs(centred_value)),
+    .by = Variable
+    ) 
+  
+}
+
+
+graph_ward_health_stats <- function(collated_health_stats, ward_name) {
+  
+  collated_health_stats |> 
+    filter(MMWard_Name == ward_name) |> 
+    ggplot(aes(std_value, Description)) +
+    geom_point() +
+    geom_point(aes(x = 0, shape = "Glasgow mean"), size = 3, colour = "violet") +
+    scale_shape_manual(name = NULL, values = c(`Glasgow mean` = 3)) +
+    scale_y_discrete(name = NULL, limits = rev) +
+    scale_x_continuous(
+      "Value relative to wider Glasgow",
+      breaks = c(-0.5, 0.5),
+      limits = c(-1,1),
+      labels = c("Lower than\nGlasgow average", "Higher than\nGlasgow average")
+    ) +
+    theme_minimal() +
+    theme(legend.position = "bottom")
+  
+}

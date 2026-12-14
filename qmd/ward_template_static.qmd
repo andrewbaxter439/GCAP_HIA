@@ -1,0 +1,78 @@
+---
+format: 
+  docx:
+    reference-doc:
+      templates.docx
+params:
+  ward_name: "Calton"
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+library(targets)
+library(flextable)
+
+ward <- tar_read(ward)
+idx <- match(params$ward_name, ward)
+dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
+# ahah_table <- tar_read(access_healthy_hazards_table, branches = idx)[[1]]
+# health_plot <- tar_read(health_outcomes_graph, branches = idx)[[1]]
+# area_use_plot <- tar_read(area_use_graphs, branches = idx)[[1]]
+# area_risk_plot <- tar_read(area_risk_graphs, branches = idx)[[1]]
+```
+
+
+# Climate change vulnerability and Climate Action Plan Community Profile: `{r} print(params$ward_name)`
+
+## Demographics
+
+Table 1 shows demographic characteristics and ranks within the 23 Glasgow wards (higher ranks
+correspond to greater vulnerability).
+
+```{r}
+# label: tbl-dem
+# tbl-cap: "Ward demographics"
+
+dem_table
+
+```
+
+## Health risks and vulnerabilities
+
+```{r}
+#| output: asis
+
+cat(glue::glue(
+  "![](../graphs/png/{stringr::str_to_camel(params$ward_name)}_health.png)"
+))
+
+```
+
+
+## Geographical climate vulnerabilities and opportunities for development
+
+### Vacant/derelict land and open greenspace
+
+```{r}
+#| output: asis
+
+cat(glue::glue(
+  "![](../graphs/png/{stringr::str_to_camel(params$ward_name)}_vdl_grn.png)"
+))
+
+```
+
+### Climate hazards
+
+```{r}
+#| eval: false
+#| output: asis
+
+cat(glue::glue(
+  "![](../graphs/png/{stringr::str_to_camel(params$ward_name)}_heat_flood.png)"
+))
+
+```

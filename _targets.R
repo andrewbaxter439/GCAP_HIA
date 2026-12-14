@@ -6,12 +6,15 @@ if (exists(".rs.Env")) {
   rm(.rs.Env)
 }
 
+# for debugging
+# tar_make(callr_function = NULL, use_crew = FALSE, as_job = FALSE)
+
 # Set target options:
 tar_option_set(
   packages = c("tidyverse", "dplyr", "ggmap", "sf", "vroom"), # Packages that your targets need for their tasks.
   format = "qs", # Optionally set the default storage format. qs is fast.
   error = "trim",
-  # debug = "life_expectancy_stats",
+  # debug = "save_area_hazards_plots_png_61d67700a90473af",
   # cue = tar_cue(mode = "never"),
   controller = crew::crew_controller_local(workers = 4, seconds_idle = 60)
 )
@@ -111,6 +114,7 @@ list(
     format = "file"
     ),
   
+  ### Census data ----------------------------------------------------------
   # makes `census_[dataset name]` targets for all census files
   tarchetypes::tar_map(
     values = census_lookup,
@@ -120,6 +124,7 @@ list(
     # targets::tar_target(census, vroom::vroom(census_file, delim = ",") |> 
     #                       mutate(n = as.integer(n)))
   ),  
+  
   ### Demographics ----------------------------------------------------------
   tar_target(
     ward_population_file,
@@ -334,6 +339,24 @@ list(
         (`Bad` + `Very bad`) / `All people`
       )
   ), 
+  
+  
+  tar_target(
+    life_expectancy_stats,
+    health_life_expectancy_2011_stats(life_expectancy_data, datazone11_population_data, data_zone11_lookup)
+  ),
+  
+  tar_target(
+    healthy_hazard_stats,
+    ward_ahah_stats(access_healthy_hazards_index_data,
+                    data_zone_lookup,
+                    dz_level_populations)
+  ),
+  
+  tar_target(
+    collated_health_stats,
+    collate_health_stats(healthy_hazard_stats, life_expectancy_stats, access_healthy_hazards_dictionary)
+  ),
   ### Climate response ------------------------------------------------------
 
   
@@ -410,22 +433,18 @@ list(
   ),
   
   tar_target(
-    life_expectancy_stats,
-    health_life_expectancy_2011_stats(life_expectancy_data, datazone11_population_data, data_zone11_lookup)
+    health_outcomes_graph,
+    graph_ward_health_stats(collated_health_stats, ward),
+    map(ward),
+    iteration = "list"
   ),
-  
-  tar_target(
-    healthy_hazard_stats,
-    ward_ahah_stats(access_healthy_hazards_index_data,
-                                data_zone_lookup,
-                                dz_level_populations)
-  ),
+
   
   ### Maps ---------------------------------------------------------------------
   
   tar_target(
     ward_base_graphs,
-    map_ward_base(ward, ward_boundaries_data),
+    map_ward_base(ward, ward_boundaries_data, zoom = 14),
     map(ward),
     iteration = "list"
   ),
@@ -464,8 +483,9 @@ list(
     ggsave(
       paste0("graphs/png/", stringr::str_to_camel(ward), "_vdl_grn.png"),
       dpi = 600,
-      height = 4,
-      width = 6,
+      height = 10,
+      width = 17,
+      units = "cm",
       plot = area_use_graphs
     ),
     pattern = map(ward, area_use_graphs),
@@ -478,11 +498,27 @@ list(
     ggsave(
       paste0("graphs/png/", stringr::str_to_camel(ward), "_heat_flood.png"),
       dpi = 600,
-      height = 4,
-      width = 6,
+      height = 10,
+      width = 17,
+      units = "cm",
       plot = area_risk_graphs
     ),
     pattern = map(ward, area_risk_graphs),
+    format = "file"
+  ),
+  
+    
+  tar_target(
+    save_health_plots_png,
+    ggsave(
+      paste0("graphs/png/", stringr::str_to_camel(ward), "_health.png"),
+      dpi = 600,
+      height = 10,
+      width = 17,
+      units = "cm",
+      plot = health_outcomes_graph
+    ),
+    pattern = map(ward, health_outcomes_graph),
     format = "file"
   ),
   ## Reports -------------------------------------------------------------------
@@ -495,10 +531,17 @@ list(
     ),
     pattern = map(ward)
   ),
+  
   tar_quarto_rep(
     ward_report,
-    "qmd/ward_template.qmd",
+    "qmd/ward_template_static.qmd",
     quiet = FALSE,
     execute_params = report_params
   )
+  # tar_quarto(
+  #   ward_report_calton,
+  #   "qmd/ward_template.qmd",
+  #   quiet = FALSE,
+  #   execute_params = list(ward_name = "Calton")
+  # )
 )

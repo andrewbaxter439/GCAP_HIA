@@ -8,3 +8,7 @@ qmd/ward_reports/*.docx
 !*/.gitkeep
 *.zip
 
+qmd/file*.qmd
+qmd/file*.rmarkdown
+qmd/file*.rmarkdown
+./*.docx
