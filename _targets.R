@@ -16,7 +16,7 @@ tar_option_set(
   error = "trim",
   # debug = "save_area_hazards_plots_png_61d67700a90473af",
   # cue = tar_cue(mode = "never"),
-  controller = crew::crew_controller_local(workers = 4, seconds_idle = 60)
+  controller = crew::crew_controller_local(workers = 6, seconds_idle = 60)
 )
 
 # Run the R scripts in the R/ folder with your custom functions:
@@ -547,7 +547,7 @@ list(
     ggsave(
       paste0("graphs/png/", stringr::str_to_camel(ward), "_health.png"),
       dpi = 600,
-      height = 10,
+      height = 8.5,
       width = 17,
       units = "cm",
       plot = health_outcomes_graph

@@ -100,8 +100,8 @@ graph_ward_health_stats <- function(collated_health_stats, ward_name) {
     filter(MMWard_Name == ward_name) |> 
     ggplot(aes(std_value, Description)) +
     geom_point() +
-    geom_point(aes(x = 0, shape = "Glasgow mean"), size = 3, colour = "violet") +
-    scale_shape_manual(name = NULL, values = c(`Glasgow mean` = 3)) +
+    geom_point(aes(x = 0, shape = "Glasgow average"), size = 3, colour = "violet") +
+    scale_shape_manual(name = NULL, values = c(`Glasgow average` = 3)) +
     scale_y_discrete(name = NULL, limits = rev) +
     scale_x_continuous(
       "Value relative to wider Glasgow",
@@ -110,6 +110,9 @@ graph_ward_health_stats <- function(collated_health_stats, ward_name) {
       labels = c("Poorer than\nGlasgow average", "Better than\nGlasgow average")
     ) +
     theme_minimal() +
-    theme(legend.position = "bottom")
+    theme(
+      legend.position = "top",
+      axis.title.x = element_text(margin = margin(0.5,0,0,0, "cm"))
+      )
   
 }
