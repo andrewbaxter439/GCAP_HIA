@@ -5,33 +5,35 @@ format:
     reference-doc:
       templates.docx
 bibliography: references.bib
+csl: https://github.com/citation-style-language/styles/raw/refs/heads/master/sage-vancouver.csl
 ---
 
 # Population and geography files
 
- - Population by Datazone (2022 boundaries) - @NationalRecordsofScotland2026a
- - Population by Datazone (2011 boundaries) - @NationalRecordsofScotland2024
- - Population by Ward (2022 boundaries) - @NationalRecordsofScotland2026
- - Datazone boundaries (2022 boundaries) - @ScottishGovernment
- - Ward boundaries - @OrdnanceSurveya
- - Datazone lookup (2011 boundaries) - @OpenDataScotland
- - Datazone lookup (2022 boundaries) - @OpenDataScotlanda
+ - Population by Datazone (2022 boundaries) &ndash; [National Records of Scotland. [Small area population estimates: mid-2024 (2022 data zones)]{.nocase} @NationalRecordsofScotland2026a
+ - Population by Datazone (2011 boundaries) &ndash; [National Records of Scotland. [Small area population estimates: mid-2022]{.nocase} @NationalRecordsofScotland2024
+ - Population by Ward (2022 boundaries) &ndash; [National Records of Scotland. [Other geographies: mid-2011 to mid-2024 (2022 data zones)]{.nocase} @NationalRecordsofScotland2026
+ - Datazone boundaries (2022 boundaries) &ndash; [Scottish Government. [2022 Data Zone Boundaries - DataZone2022Boundaries - data.gov.uk]{.nocase} @ScottishGovernment
+ - Ward boundaries &ndash; Ordnance Survey. Boundary-Line™ \| Open Data Downloads @OrdnanceSurveya
+ - Datazone lookup (2011 boundaries) &ndash; Open Data Scotland. 2011 Data Zone Lookup - Scottish Government @OpenDataScotland
+ - Datazone lookup (2022 boundaries) &ndash; Open Data Scotland. 2022 Data Zone Lookup - Scottish Government @OpenDataScotlanda
 
-# Climate risk area files
+# Climate risk area plots
 
- - Vacant and derelict land - @GlasgowOpenDataHub2025
- - Heat and flood risks - @Verture
- - Greenspace - @OrdnanceSurvey
+ - Vacant and derelict land &ndash; Glasgow Open Data Hub. Vacant Derelict Land @GlasgowOpenDataHub2025
+ - Heat and flood risks &ndash; Verture. Climate Vulnerability Map \| Climate Ready Clyde @Verture
+ - Greenspace &ndash; Ordnance Survey. OS Open Greenspace \| Open Data Downloads @OrdnanceSurvey
 
 # Demographic data
 
- - Scotland 2022 census data - @ScotlandsCensus2026
- - Priority family groups dataset - @Pearce2026
+ - Unemployment, disabilty, non-white ethnicity estimates &ndash; Scotland 2022 census data @ScotlandsCensus2026
+ - Children living in low income households and under 16s in lone parent family estimates &ndash; The Scottish Priority Family Groups Dataset @Pearce2026
  
 # Health data
 
- - The Index of Scottish Life Expectancy (THISTLE) - @Cairns
- - Access to Healthy Assets & Hazards (AHAH) - @Daras2019
+ - Healthy life expectancy, Males and Females &ndash; The Index of Scottish Life Expectancy (THISTLE) @Cairns
+ - Greenspace and air quality (NO<sub>2</sub>, SO<sub>2</sub>, particulate matter) &ndash; Access to Healthy Assets & Hazards (AHAH) @Daras2019
+ - Reporting poor health &ndash; Scotland 2022 census data @ScotlandsCensus2026
 
 # References
 

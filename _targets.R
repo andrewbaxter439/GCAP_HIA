@@ -68,6 +68,7 @@ list(
   
   # Read in data ------------------------------------------------------------
   ## Files ------------------------------------------------------------------
+  
   ### Boundaries and codes --------------------------------------------------
   # https://ckan.publishing.service.gov.uk/dataset/2022-data-zone-boundaries/resource/352429a1-8471-497a-b913-a5d0bdc9f3b4
   tar_target(
@@ -571,6 +572,12 @@ list(
     "qmd/ward_template_static.qmd",
     quiet = FALSE,
     execute_params = report_params
+  ),
+  tar_quarto(
+    data_sources,
+    "qmd/data_sources.qmd",
+    quiet = FALSE,
+    extra_files = "qmd/references.bib"
   )
   # tar_quarto(
   #   ward_report_calton,
