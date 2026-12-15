@@ -194,7 +194,7 @@ list(
   ),
   
   ## Import data ------------------------------------------------------------
-  ### Shapefiles and zones -----------------------------------------------------
+  ### Boundaries and codes --------------------------------------------------
   tar_target(
     data_zone_boundaries_data,
     read_sf(data_zone_boundaries_file)
@@ -235,7 +235,8 @@ list(
     vroom::vroom(data_zone11_lookup_file) |> 
       filter(MMWard_Code %in% glasgow_wards_and_codes$MMWard_Code)
   ),
-  ### Demographics ----------------------------------------------------------
+  
+  ### Population ------------------------------------------------------------
   tar_target(
     ward_population_data,
     readxl::read_xlsx(ward_population_file, sheet = "EW", skip = 3)
@@ -249,6 +250,9 @@ list(
     readxl::read_xlsx(datazone11_population_file, sheet = "Table 1", skip = 3) |> 
       filter(`Council area name` == "Glasgow City")
   ),
+  
+  
+  ### Demographics ----------------------------------------------------------
   tar_target(
     child_poverty_data,
     readxl::read_xlsx(
@@ -267,7 +271,7 @@ list(
         Sex == "Persons"
       ) |>
       select(
-        ward = `Electoral Ward 2022 Code`,
+        ward = `Electoral Ward 2022 Name`,
         code = `Electoral Ward 2022 Code`,
         population = `All ages`
       )
@@ -380,7 +384,6 @@ list(
       access_healthy_hazards_dictionary
     )
   ), 
-  ### Climate response ------------------------------------------------------
 
   
   ### Resilience ------------------------------------------------------------
@@ -567,7 +570,6 @@ list(
     ward_report,
     "qmd/ward_template_static.qmd",
     quiet = FALSE,
-    cue = tar_cue(mode = "always"),
     execute_params = report_params
   )
   # tar_quarto(

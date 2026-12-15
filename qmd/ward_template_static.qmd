@@ -17,13 +17,15 @@ execute:
 library(targets)
 library(flextable)
 
+here::i_am("qmd/ward_template_static.qmd")
+
 ward <- tar_read(ward)
 idx <- match(params$ward_name, ward)
 dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
 # ahah_table <- tar_read(access_healthy_hazards_table, branches = idx)[[1]]
-# health_plot <- tar_read(health_outcomes_graph, branches = idx)[[1]]
-# area_use_plot <- tar_read(area_use_graphs, branches = idx)[[1]]
-# area_risk_plot <- tar_read(area_risk_graphs, branches = idx)[[1]]
+health_plot <- tar_read(save_health_plots_png, branches = idx)[[1]]
+area_use_plot <- tar_read(save_area_use_plots_png, branches = idx)[[1]]
+area_risk_plot <- tar_read(save_area_hazards_plots_png, branches = idx)[[1]]
 ```
 
 ## Demographics
@@ -44,9 +46,8 @@ dem_table
 ```{r}
 #| output: asis
 
-cat(glue::glue(
-  "![](../graphs/png/{stringr::str_to_camel(params$ward_name)}_health.png)"
-))
+cat(glue::glue("![]({here::here(health_plot)})"))
+
 
 ```
 
@@ -57,9 +58,7 @@ cat(glue::glue(
 ```{r}
 #| output: asis
 
-cat(glue::glue(
-  "![](../graphs/png/{stringr::str_to_camel(params$ward_name)}_vdl_grn.png)"
-))
+cat(glue::glue("![]({here::here(area_use_plot)})"))
 
 ```
 
@@ -68,11 +67,7 @@ cat(glue::glue(
 ```{r}
 #| output: asis
 
-cat(glue::glue(
-  "![](../graphs/png/{stringr::str_to_camel(params$ward_name)}_heat_flood.png)"
-))
+cat(glue::glue("![]({here::here(area_risk_plot)})"))
 
 ```
 
-::: {#refs}
-:::
