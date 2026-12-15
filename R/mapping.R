@@ -1,8 +1,10 @@
 #' Drawing map of vacant or derelict land
 #'
 #' @param ward Ward name
+#' @ward_boundaries_data Data with ward boudaries shapes
+#' @zoom ggmap zoom
 #'
-#' @returns A ggplot object of ward vacant and derelict land
+#' @returns A ggplot object of ward boundary
 map_ward_base <- function(ward, ward_boundaries_data, zoom = 13) {
 
   ward_code <- glasgow_wards_and_codes$MMWard_Code[glasgow_wards_and_codes$MMWard_Name == ward]
@@ -47,7 +49,8 @@ map_ward_base <- function(ward, ward_boundaries_data, zoom = 13) {
       alpha = 0.5
     ) +
     theme_void() +
-    theme(legend.position = "bottom")
+    theme(legend.position = "bottom") +
+    ggtitle(ward)
 }
 
 map_vacant_derelict_land <- function(ward, data_zone_lookup, data_zone_boundaries_data, vacant_derelict_land_data, zoom = 13) {

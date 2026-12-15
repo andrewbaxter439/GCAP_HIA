@@ -21,6 +21,11 @@ here::i_am("qmd/ward_template_static.qmd")
 
 ward <- tar_read(ward)
 idx <- match(params$ward_name, ward)
+
+ward_population <- tar_read(ward_level_populations) |> 
+  dplyr::filter(ward == params$ward_name) |> 
+  dplyr::pull(population)
+
 dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
 # ahah_table <- tar_read(access_healthy_hazards_table, branches = idx)[[1]]
 health_plot <- tar_read(save_health_plots_png, branches = idx)[[1]]
@@ -29,6 +34,10 @@ area_risk_plot <- tar_read(save_area_hazards_plots_png, branches = idx)[[1]]
 ```
 
 ## Demographics
+
+:::{custom-style="Population"}
+Population: `r scales::label_comma()(ward_population)`
+:::
 
 Table 1 shows demographic characteristics and ranks within the 23 Glasgow wards (higher ranks
 correspond to greater vulnerability).
