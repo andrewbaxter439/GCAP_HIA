@@ -1,0 +1,71 @@
+---
+format:
+  docx:
+    reference-doc:
+      templates_gallant_landscape.docx
+bibliography: references.bib
+csl: american-medical-association.csl
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+library(targets)
+library(flextable)
+
+here::i_am("qmd/summary_matrix.qmd")
+
+rank_matrix <- tar_read(summary_matrix)
+
+```
+
+:::: {layout="[74,26]" layout-valign="center"}
+
+::: {}
+::: {custom-style="Title"}
+Glasgow community profiles: comparing wards
+:::
+:::
+
+::: {}
+![](gallant_logo.png){width=5.8cm}
+:::
+
+::::
+
+{{< include _intro.qmd >}}
+
+::: {custom-style="Heading 2 New Page"}
+Ward comparison: ranked indicators
+:::
+
+Each cell shows a ward's rank among Glasgow's 23 wards, from 1 (least vulnerable, white) to 23 (most vulnerable, dark red).
+
+```{r}
+rank_matrix$ranked
+```
+
+::: {custom-style="Heading 2 New Page"}
+Health risks and vulnerabilities compared with the Glasgow average
+:::
+
+
+```{r}
+rank_matrix$health
+```
+
+<!-- The order of citations in this Sources line sets the reference numbers;
+     keep it in step with summary_matrix_refs in R/summary_matrix.R -->
+::: {custom-style="Attribution"}
+Sources: Scotland's Census 2022;[@ScotlandsCensus2026] Scottish Priority Family Groups Dataset;[@Pearce2026] NRS population estimates;[@NationalRecordsofScotland2026; @NationalRecordsofScotland2026a] Access to Healthy Assets & Hazards (AHAH);[@Daras2019] THISTLE healthy life expectancy;[@Cairns] OS Points of Interest;[@OrdnanceSurvey2026c] Ofcom Connected Nations;[@Ofcom2026] NRS output area to data zone lookup.[@NationalRecordsofScotland2026c]
+:::
+
+::: {custom-style="References Heading"}
+References
+:::
+
+::: {#refs}
+:::
+

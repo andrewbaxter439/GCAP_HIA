@@ -1,10 +1,10 @@
 ---
-title: "Community Profile: `{r} print(params$ward_name)`"
-format: 
+format:
   docx:
     reference-doc:
-      templates.docx
+      templates_gallant.docx
 bibliography: references.bib
+csl: american-medical-association.csl
 params:
   ward_name: "Calton"
 execute:
@@ -22,61 +22,90 @@ here::i_am("qmd/ward_template_static.qmd")
 ward <- tar_read(ward)
 idx <- match(params$ward_name, ward)
 
-ward_population <- tar_read(ward_level_populations) |> 
-  dplyr::filter(ward == params$ward_name) |> 
-  dplyr::pull(population)
-
-dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
-# ahah_table <- tar_read(access_healthy_hazards_table, branches = idx)[[1]]
-health_plot <- tar_read(save_health_plots_png, branches = idx)[[1]]
+dem_table <- tar_read(ward_demographic_profile_table, branches = idx)[[1]]
+broadband_table <- tar_read(ward_broadband_table, branches = idx)[[1]]
+services_table <- tar_read(ward_services_table, branches = idx)[[1]]
+health_plot <- tar_read(save_health_profile_png, branches = idx)[[1]]
 area_use_plot <- tar_read(save_area_use_plots_png, branches = idx)[[1]]
 area_risk_plot <- tar_read(save_area_hazards_plots_png, branches = idx)[[1]]
+
 ```
 
-## Demographics
+<!-- The logo sits in the title line here. The ward_profiles target
+     (R/ward_profile_targets.R) then makes it float top right so the title and
+     intro wrap around it, editing the report in qmd/ward_reports/ in place -->
 
-:::{custom-style="Population"}
-Population: `r scales::label_comma()(ward_population)`
+::: {custom-style="Title"}
+![GALLANT logo](gallant_logo.png){width=6cm}Community profile: `{r} params$ward_name`
 :::
 
-Table 1 shows demographic characteristics and ranks within the 23 Glasgow wards (higher ranks
-correspond to greater vulnerability).
+{{< include _intro_short.qmd >}}
+
+<!-- The order in which citations first appear in these headings sets the
+     reference numbers; keep it in step with ward_profile_refs in
+     R/table_formatting.R, which numbers the superscripts inside the tables -->
+
+## Demographics [@ScotlandsCensus2026; @Pearce2026; @NationalRecordsofScotland2026]
 
 ```{r}
-# label: tbl-dem
-# tbl-cap: "Ward demographics"
-
 dem_table
-
 ```
 
-## Health risks and vulnerabilities
+
+## Services important in a climate emergency [@OrdnanceSurvey2026c]
 
 ```{r}
-#| output: asis
-
-cat(glue::glue("![]({here::here(health_plot)})"))
-
-
+services_table
 ```
+
+::: {custom-style="Attribution"}
+© Crown copyright and database rights OS Points of Interest 2026 OS AC0000818447. Ⓗ Hawlfraint y Goron a hawliau cronfa ddata OS Points of Interest 2026 OS AC0000818447.
+:::
+
+## Digital access [@Ofcom2026; @NationalRecordsofScotland2026c]
+
+```{r}
+broadband_table
+```
+
 
 \newpage
 
-## Vacant/derelict land and open greenspace
+## Health risks and vulnerabilities [@Daras2019; @Cairns; @ScotlandsCensus2026]
 
+::: {custom-style="Centred"}
 ```{r}
 #| output: asis
 
-cat(glue::glue("![]({here::here(area_use_plot)})"))
-
+cat(glue::glue("![]({here::here(health_plot)}){{width=15.5cm}}"))
 ```
+:::
 
-## Climate hazards
 
+## Vacant/derelict land and open greenspace [@GlasgowOpenDataHub2025; @OrdnanceSurvey; @OrdnanceSurveya]
+
+::: {custom-style="Centred"}
 ```{r}
 #| output: asis
 
-cat(glue::glue("![]({here::here(area_risk_plot)})"))
-
+cat(glue::glue("![]({here::here(area_use_plot)}){{width=11.5cm}}"))
 ```
+:::
 
+## Climate hazards [@Verture; @OrdnanceSurveya]
+
+::: {custom-style="Centred"}
+```{r}
+#| output: asis
+
+cat(glue::glue("![]({here::here(area_risk_plot)}){{width=11.5cm}}"))
+```
+:::
+
+<!-- The References Heading style starts a new page (page 3) -->
+::: {custom-style="References Heading"}
+References
+:::
+
+::: {#refs}
+:::

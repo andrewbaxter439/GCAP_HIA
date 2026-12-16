@@ -1,0 +1,13 @@
+## About these community profiles
+
+These community profiles were produced by GALLANT (Glasgow as a Living Lab Accelerating Novel Transformation), a research programme led by the University of Glasgow with Glasgow City Council and funded by UKRI NERC. They support a health impact assessment of climate action in Glasgow. Each one describes a single multi-member ward and shows how its communities may be affected by climate change and by climate action.
+
+Each profile brings together:
+
+- **Demographics:** 2022 Census data on unemployment, disability, ethnicity and English language skills, plus child poverty and lone parent families.
+- **Health risks and vulnerabilities:** self-reported general health, healthy life expectancy, local greenness and air quality, compared with the Glasgow average.
+- **Services important in a climate emergency:** fire stations, libraries, places of worship, community halls, and health and transport services per 10,000 residents. Health and transport are grouped: health covers clinics and health centres, hospitals, A&E hospitals and walk-in centres; transport covers railway stations, bus and coach stations, tram, metro and light rail stops, and underground stations.
+- **Digital access:** premises unable to receive at least 30 Mbit/s broadband.
+- **Land and climate risk:** maps of vacant and derelict land, greenspace, and areas at risk of flooding and extreme heat.
+
+Demographic, service and digital indicators are ranked across Glasgow's 23 wards, from 1 (least vulnerable) to 23 (most vulnerable). Health indicators are not ranked; they show each ward's value, shaded by how much better or worse it is than the Glasgow average.

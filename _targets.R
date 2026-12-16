@@ -607,14 +607,20 @@ list(
     ward_report,
     "qmd/ward_template_static.qmd",
     quiet = FALSE,
-    execute_params = report_params
+    execute_params = report_params,
+    # The ward_profiles target edits these files in place (floating logo), so
+    # don't re-render just because the files changed after rendering
+    cue = tar_cue(file = FALSE)
   ),
   tar_quarto(
     data_sources,
     "qmd/data_sources.qmd",
     quiet = FALSE,
     extra_files = "qmd/references.bib"
-  )
+  ),
+  
+  # Ward profile tables, health plot and summary matrix: R/ward_profile_targets.R
+  ward_profile_targets
   # tar_quarto(
   #   ward_report_calton,
   #   "qmd/ward_template_static.qmd",
