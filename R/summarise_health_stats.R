@@ -71,8 +71,11 @@ collate_health_stats <- function(healthy_hazard_stats, life_expectancy_stats, he
       Variable == "HLE_Female" ~ "Healthy life expectancy at birth for females",
       Variable == "HLE_Male" ~ "Healthy life expectancy at birth for males",
       Variable == "health_bad_health" ~ "Report 'bad' or 'very bad' health (%)",
+      Variable == "greenspace" ~ "Passive Green Space (NDVI)\u00B2",
       .default = Description
-    ) |> forcats::fct_inorder(),
+    ) |> 
+      stringr::str_replace_all("ugm3", "\u03BCg/m\u00B3") |> 
+      forcats::fct_inorder(),
     centred_value = (value - Glasgow_mean),
     std_value = centred_value / max(abs(centred_value)),
     .by = Variable
@@ -99,20 +102,29 @@ graph_ward_health_stats <- function(collated_health_stats, ward_name) {
     mutate(std_value = std_value * dir) |> 
     filter(MMWard_Name == ward_name) |> 
     ggplot(aes(std_value, Description)) +
-    geom_point() +
     geom_point(aes(x = 0, shape = "Glasgow average"), size = 3, colour = "violet") +
-    scale_shape_manual(name = NULL, values = c(`Glasgow average` = 3)) +
+    geom_point() +
+    scale_shape_manual(name = NULL, values = c(`Glasgow average` = 18)) +
     scale_y_discrete(name = NULL, limits = rev) +
     scale_x_continuous(
-      "Value relative to wider Glasgow",
-      breaks = c(-0.5, 0.5),
+      glue::glue("{ward_name} relative to wider Glasgow"),
+      breaks = c(-1, -0.5, 0.5, 1),
       limits = c(-1,1),
-      labels = c("Poorer than\nGlasgow average", "Better than\nGlasgow average")
+      minor_breaks = 0,
+      labels = c("", "Poorer than\nGlasgow average", "Better than\nGlasgow average", "")
     ) +
     theme_minimal() +
+    labs(caption = paste(
+      "\u00B2NVDI: Normalised Difference Vegetation Index derived from satellite imagery.",
+      "Higher NDVI values indicate greater vegetation density and greenness.")) +
     theme(
       legend.position = "top",
-      axis.title.x = element_text(margin = margin(0.5,0,0,0, "cm"))
+      axis.title.x = element_text(margin = margin(0.2,0,0.2,0, "cm")),
+      plot.caption = element_text(hjust = 1, size = 6),
+      legend.margin = margin(b = 0.1, unit = "cm"),
+      plot.margin = margin(0.2, 0.2, 0.2, 0.2, "cm"),
+      legend.box.spacing = unit(0, "cm"),
+      panel.grid.minor.x = element_line(colour = "grey", linewidth = 1)
       )
   
 }

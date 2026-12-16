@@ -74,33 +74,38 @@ list(
   tar_target(
     data_zone_boundaries_file,
     "data_import/SG_DataZoneBdry_2022/SG_DataZone_Bdry_2022.shp",
-    format = "file"
+    format = "file",
+    deployment = "main"
     ),
   # https://ckan.publishing.service.gov.uk/dataset/intermediate-zone-boundaries-2022/resource/fb6bbefe-1ad8-473e-a86a-83bb30e977e1
   tar_target(
     intermediate_zone_boundaries_file,
     "data_import/SG_IntermediateZoneBdry_2022/SG_IntermediateZoneBdry_2022_EoR.shp",
-    format = "file"
+    format = "file",
+    deployment = "main"
     ),
   # https://osdatahub.os.uk/data/downloads/open/BoundaryLine
   tar_target(
     ward_boundaries_file,
     "data_import/regions/WD_DEC_2022_UK_BGC.shp",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
 
   # https://opendata.scot/datasets/scottish+government-2022+data+zone+lookup/
   tar_target(
     data_zone_lookup_file,
     "data_import/DataZone2022lookup_2026-05-07.csv",
-    format = "file"
+    format = "file",
+    deployment = "main"
     ),
   
   # https://opendata.scot/datasets/scottish+government-2011+data+zone+lookup/
   tar_target(
     data_zone11_lookup_file,
     "data_import/dz11_ward_codes.csv",
-    format = "file"
+    format = "file",
+    deployment = "main"
     ),
   
   ### Area markers ----------------------------------------------------------
@@ -108,27 +113,31 @@ list(
   tar_target(
     flood_areas_file,
     "data_import/ExportedData/sepa_and_simd_20.gpkg",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   
   tar_target(
     heat_areas_file,
     "data_import/ExportedData/simd_20_and_heat_45shp.gpkg",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   
   # https://osdatahub.os.uk/data/downloads/open/OpenGreenspace
   tar_target(
     greenspace_file,
     "data_import/OS Open Greenspace (ESRI Shape File) NS/data/NS_GreenspaceSite.shp",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
 
   # https://data.glasgow.gov.uk/datasets/GlasgowGIS::vacant-derelict-land-1/explore
   tar_target(
     vacant_derelict_land_file,
     "data_import/Vacant_Derelict_Land/Vacant_Derelict_Land.shp",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
     
   
@@ -138,8 +147,10 @@ list(
   tarchetypes::tar_map(
     values = census_lookup,
     names = name,
-    targets::tar_target(census_file, path, format = "file"),
-    targets::tar_target(census, arrow::read_parquet(census_file) |> collect())
+    targets::tar_target(census_file, path, format = "file",
+                        deployment = "main"),
+    targets::tar_target(census, arrow::read_parquet(census_file) |> collect(),
+    deployment = "main")
     # targets::tar_target(census, vroom::vroom(census_file, delim = ",") |> 
     #                       mutate(n = as.integer(n)))
   ),  
@@ -147,7 +158,8 @@ list(
   tar_target(
     child_poverty_file,
     "data_import/Priority Family Groups Dataset_Jan2026_Glasgow.xlsx",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   
   ### Population ----------------------------------------------------------
@@ -155,19 +167,22 @@ list(
   tar_target(
     ward_population_file,
     "data_import/special-area-tables-mid-2022-to-mid-2024-11-dz.xlsx",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   # https://www.nrscotland.gov.uk/publications/small-area-population-estimates-mid-2024-2022-data-zones/
   tar_target(
     datazone_population_file,
     "data_import/sape-2024-22dz-data.xlsx",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   # https://www.nrscotland.gov.uk/publications/small-area-population-estimates-mid-2022/
   tar_target(
     datazone11_population_file,
     "data_import/sape-2022-11dz-corrected.xlsx",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   
   
@@ -176,7 +191,8 @@ list(
   tar_target(
     life_expectancy_file,
     "data_import/THISLEdataHLE2026-06-19.xlsx",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   
   ### Resilience ------------------------------------------------------------
@@ -184,25 +200,29 @@ list(
   tar_target(
     access_healthy_hazards_index_file,
     "data_import/ahah_v5_1.csv",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   
   # https://data.geods.ac.uk/dataset/access-to-healthy-assets-hazards-ahah
   tar_target(
     access_healthy_hazards_dictionary_file,
     "data_import/dictionary_ahah_v5.csv",
-    format = "file"
+    format = "file",
+    deployment = "main"
   ),
   
   ## Import data ------------------------------------------------------------
   ### Boundaries and codes --------------------------------------------------
   tar_target(
     data_zone_boundaries_data,
-    read_sf(data_zone_boundaries_file)
+    read_sf(data_zone_boundaries_file),
+    deployment = "main"
   ),
   tar_target(
     intermediate_zone_boundaries_data,
-    read_sf(intermediate_zone_boundaries_file)
+    read_sf(intermediate_zone_boundaries_file),
+    deployment = "main"
   ),
   tar_target(
     ward_boundaries_data,
@@ -211,20 +231,24 @@ list(
   ),
   tar_target(
     vacant_derelict_land_data,
-    read_sf(vacant_derelict_land_file)
+    read_sf(vacant_derelict_land_file),
+    deployment = "main"
   ),
   tar_target(
     heat_areas_data,
-    sf::read_sf(heat_areas_file)
+    sf::read_sf(heat_areas_file),
+    deployment = "main"
   ),
   tar_target(
     flood_areas_data,
     sf::read_sf(flood_areas_file) |> 
-      filter(Proper_O_L == "Glasgow City") 
+      filter(Proper_O_L == "Glasgow City"),
+    deployment = "main"
   ),
   tar_target(
     greenspace_areas_data,
-    sf::read_sf(greenspace_file)
+    sf::read_sf(greenspace_file),
+    deployment = "main"
   ),
   tar_target(
     data_zone_lookup,
@@ -240,16 +264,19 @@ list(
   ### Population ------------------------------------------------------------
   tar_target(
     ward_population_data,
-    readxl::read_xlsx(ward_population_file, sheet = "EW", skip = 3)
+    readxl::read_xlsx(ward_population_file, sheet = "EW", skip = 3),
+    deployment = "main"
   ),
   tar_target(
     datazone_population_data,
-    readxl::read_xlsx(datazone_population_file, sheet = "2024", skip = 2)
+    readxl::read_xlsx(datazone_population_file, sheet = "2024", skip = 2),
+    deployment = "main"
   ),
   tar_target(
     datazone11_population_data,
     readxl::read_xlsx(datazone11_population_file, sheet = "Table 1", skip = 3) |> 
-      filter(`Council area name` == "Glasgow City")
+      filter(`Council area name` == "Glasgow City"),
+    deployment = "main"
   ),
   
   
@@ -259,7 +286,8 @@ list(
     readxl::read_xlsx(
       child_poverty_file,
       sheet = "Glasgow only"
-    )
+    ),
+    deployment = "main"
   ),
   
   
@@ -275,13 +303,15 @@ list(
         ward = `Electoral Ward 2022 Name`,
         code = `Electoral Ward 2022 Code`,
         population = `All ages`
-      )
+      ),
+    deployment = "main"
   ), 
   tar_target(
     dz_level_populations,
     datazone_population_data |>
       filter(`Council area name` == "Glasgow City", Sex == "Persons") |>
-      select(DZCode = `Data zone code`, population = `Total population`)
+      select(DZCode = `Data zone code`, population = `Total population`),
+    deployment = "main"
   ), 
   tar_target(
     dem_perc_disabled,
@@ -292,7 +322,8 @@ list(
         (
           `Day-to-day activities limited a lot` + `Day-to-day activities limited a little`
         ) / `All people`,
-      )
+      ),
+    deployment = "main"
   ), 
   tar_target(
     dem_perc_unemployed,
@@ -305,7 +336,8 @@ list(
            `Economically inactive - Looking after home/ family` +
            `Economically inactive - Other`
         ) / `All people aged 16 and over`
-      )
+      ),
+    deployment = "main"
   ), 
   tar_target(
     dem_perc_non_white_ethn,
@@ -314,7 +346,8 @@ list(
         data_zone_lookup, 
         "Non-white ethnicity",
         (`All People` - `White: Total`) / `All People`
-      )
+      ),
+    deployment = "main"
   ), 
   tar_target(
     dem_perc_limited_english,
@@ -323,7 +356,8 @@ list(
         data_zone_lookup,
         "Limited or no English language skills",
         (`Limited English skills` + `No skills in English`) / `All people aged 3 and over`
-      )
+      ),
+    deployment = "main"
   ), 
   
   tar_target(
@@ -333,7 +367,8 @@ list(
              `Children living in low income households_p` = `Rel low income 2022`,
              `Children living in low income households_rank` = row_number(`Children living in low income households_p`),
              `Children living in low income households_(%)` = sprintf("%.1f%%", `Rel low income 2022`),
-             .keep = "none")
+             .keep = "none"),
+    deployment = "main"
   ),
   tar_target(
     dem_perc_u16lone_family,
@@ -342,7 +377,8 @@ list(
              `Under 16s living in lone parent families_p` = Lone_child16_Per / 100,
              `Under 16s living in lone parent families_rank` = row_number(Lone_child16_Per),
              `Under 16s living in lone parent families_(%)` = sprintf("%.1f%%", Lone_child16_Per),
-             .keep = "none")
+             .keep = "none"),
+    deployment = "main"
   ),
   ### Health ----------------------------------------------------------------
   tar_target(
