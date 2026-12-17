@@ -5,6 +5,7 @@
 data_import/*
 graphs/*
 qmd/ward_reports/*.docx
+qmd/ward_reports/*.csv
 !*/.gitkeep
 *.zip
 
@@ -13,4 +14,6 @@ qmd/file*.rmarkdown
 qmd/file*.docx
 
 *.docx
-!qmd/template.docx
+!qmd/templates.docx
+!qmd/templates_gallant.docx
+!qmd/templates_gallant_landscape.docx

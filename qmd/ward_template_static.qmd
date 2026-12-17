@@ -1,10 +1,13 @@
 ---
-title: "Community Profile: `{r} print(params$ward_name)`"
-format: 
+format:
   docx:
     reference-doc:
-      templates.docx
+      templates_gallant.docx
 bibliography: references.bib
+csl: american-medical-association.csl
+# Superscript citations only: the reference list is in its own document,
+# qmd/ward_profile_references.qmd (same numbering)
+suppress-bibliography: true
 params:
   ward_name: "Calton"
 execute:
@@ -22,61 +25,102 @@ here::i_am("qmd/ward_template_static.qmd")
 ward <- tar_read(ward)
 idx <- match(params$ward_name, ward)
 
-ward_population <- tar_read(ward_level_populations) |> 
-  dplyr::filter(ward == params$ward_name) |> 
-  dplyr::pull(population)
+dem_table <- tar_read(ward_demographic_profile_table, branches = idx)[[1]]
+broadband_table <- tar_read(ward_broadband_table, branches = idx)[[1]]
+services_table <- tar_read(ward_services_table, branches = idx)[[1]]
+health_plot <- tar_read(save_health_profile_png, branches = idx)[[1]]
+# Maps saved at the profile size for this ward's shape (R/ward_profile_maps.R)
+map_layout <- tar_read(ward_map_layout, branches = idx)[[1]]
+map_files <- tar_read(save_profile_maps_png, branches = idx)[[1]]
+area_use_plot <- map_files[1]   # both maps in one image when side by side
+area_risk_plot <- map_files[length(map_files)]
 
-dem_table <- tar_read(ward_demographic_table, branches = idx)[[1]]
-# ahah_table <- tar_read(access_healthy_hazards_table, branches = idx)[[1]]
-health_plot <- tar_read(save_health_plots_png, branches = idx)[[1]]
-area_use_plot <- tar_read(save_area_use_plots_png, branches = idx)[[1]]
-area_risk_plot <- tar_read(save_area_hazards_plots_png, branches = idx)[[1]]
 ```
 
-## Demographics
+<!-- The logo sits in the title line here. The ward_profiles target
+     (R/ward_profile_targets.R) then makes it float top right so the title and
+     intro wrap around it, editing the report in qmd/ward_reports/ in place -->
 
-:::{custom-style="Population"}
-Population: `r scales::label_comma()(ward_population)`
+::: {custom-style="Title"}
+![GALLANT logo](gallant_logo.png){width=6cm}Community profile: `{r} params$ward_name`
 :::
 
-Table 1 shows demographic characteristics and ranks within the 23 Glasgow wards (higher ranks
-correspond to greater vulnerability).
+{{< include _intro_short.qmd >}}
+
+<!-- The order in which citations first appear in these headings sets the
+     reference numbers; keep it in step with ward_profile_refs in
+     R/table_formatting.R, which numbers the superscripts inside the tables -->
+
+## Demographics [@ScotlandsCensus2026; @Pearce2026; @NationalRecordsofScotland2026]
 
 ```{r}
-# label: tbl-dem
-# tbl-cap: "Ward demographics"
-
 dem_table
-
 ```
 
-## Health risks and vulnerabilities
+
+## Services important in a climate emergency [@OrdnanceSurvey2026c]
 
 ```{r}
-#| output: asis
-
-cat(glue::glue("![]({here::here(health_plot)})"))
-
-
+services_table
 ```
+
+::: {custom-style="Attribution"}
+© Crown copyright and database rights OS Points of Interest 2026 OS AC0000818447. Ⓗ Hawlfraint y Goron a hawliau cronfa ddata OS Points of Interest 2026 OS AC0000818447.
+:::
+
+## Digital access [@Ofcom2026; @NationalRecordsofScotland2026c]
+
+```{r}
+broadband_table
+```
+
 
 \newpage
 
-## Vacant/derelict land and open greenspace
+<!-- Page 2 starts here (Heading 2 New Page style) -->
+::: {custom-style="Heading 2 New Page"}
+Health risks and vulnerabilities [@Daras2019; @Cairns; @ScotlandsCensus2026]
+:::
+
+::: {custom-style="Centred"}
+```{r}
+#| output: asis
+
+cat(glue::glue("![]({here::here(health_plot)}){{width=17cm}}"))
+```
+:::
+
 
 ```{r}
 #| output: asis
 
-cat(glue::glue("![]({here::here(area_use_plot)})"))
+# Tall or roughly square wards: maps side by side. Wide wards: stacked.
+os_line <- "::: {custom-style=\"Attribution\"}\nContains OS data \u00a9 Crown copyright and database right 2026.\n:::\n"
+map_block <- function(heading, file, width) {
+  paste0(
+    "## ", heading, "\n\n",
+    "::: {custom-style=\"Centred\"}\n![](", here::here(file), "){width=", width, "cm}\n:::\n\n",
+    os_line
+  )
+}
+use_heading <- "Vacant/derelict land and open greenspace [@GlasgowOpenDataHub2025; @OrdnanceSurvey; @OrdnanceSurveya]"
+risk_heading <- "Climate hazards [@Verture; @OrdnanceSurveya]"
 
+if (map_layout$side_by_side) {
+  # Headings in a two-column row (widened to half the page each by
+  # float_logo_docx()), then both maps as one image so they line up exactly
+  cell <- function(x) paste0("::: {}\n", x, "\n:::\n\n")
+  cat(
+    ":::: {layout-ncol=2}\n\n",
+    cell(paste("##", use_heading)), cell(paste("##", risk_heading)),
+    "::::\n\n",
+    "::: {custom-style=\"Centred\"}\n![](", here::here(area_use_plot), "){width=",
+    2 * map_layout$width_cm, "cm}\n:::\n\n",
+    os_line,
+    sep = ""
+  )
+} else {
+  cat(map_block(use_heading, area_use_plot, map_layout$width_cm), "\n",
+      map_block(risk_heading, area_risk_plot, map_layout$width_cm), sep = "")
+}
 ```
-
-## Climate hazards
-
-```{r}
-#| output: asis
-
-cat(glue::glue("![]({here::here(area_risk_plot)})"))
-
-```
-

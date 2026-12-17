@@ -17,6 +17,7 @@ csl: https://github.com/citation-style-language/styles/raw/refs/heads/master/sag
  - Ward boundaries &ndash; Ordnance Survey. Boundary-Line™ \| Open Data Downloads @OrdnanceSurveya
  - Datazone lookup (2011 boundaries) &ndash; Open Data Scotland. 2011 Data Zone Lookup - Scottish Government @OpenDataScotland
  - Datazone lookup (2022 boundaries) &ndash; Open Data Scotland. 2022 Data Zone Lookup - Scottish Government @OpenDataScotlanda
+ - Datazone to output area (2022 boundaries) &ndash; National Records of Scotland. Output Area 2022 to Data Zone 2022 and Intermediate Zone 2022 @NationalRecordsofScotland2026c
 
 # Climate risk area plots
 
@@ -29,6 +30,14 @@ csl: https://github.com/citation-style-language/styles/raw/refs/heads/master/sag
  - Unemployment, disabilty, non-white ethnicity estimates &ndash; Scotland 2022 census data @ScotlandsCensus2026
  - Children living in low income households and under 16s in lone parent family estimates &ndash; The Scottish Priority Family Groups Dataset @Pearce2026
  
+# Service data
+
+ - Points of Interest &ndash; Ordnance Survey. Points of Interest [GeoPackage geospatial data] @OrdnanceSurvey2026c
+
+# Broadband data
+
+ - Connected Nations Report &ndash; Ofcom. Connected Nations 2026: data downloads @Ofcom2026
+
 # Health data
 
  - Healthy life expectancy, Males and Females &ndash; The Index of Scottish Life Expectancy (THISTLE) @Cairns

@@ -365,7 +365,7 @@ list(
     child_poverty_data |> 
       mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
              `Children living in low income households_p` = `Rel low income 2022`,
-             `Children living in low income households_rank` = row_number(`Children living in low income households_p`),
+             `Children living in low income households_rank` = min_rank(`Children living in low income households_p`),
              `Children living in low income households_(%)` = sprintf("%.1f%%", `Rel low income 2022`),
              .keep = "none"),
     deployment = "main"
@@ -375,7 +375,7 @@ list(
     child_poverty_data |> 
       mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
              `Under 16s living in lone parent families_p` = Lone_child16_Per / 100,
-             `Under 16s living in lone parent families_rank` = row_number(Lone_child16_Per),
+             `Under 16s living in lone parent families_rank` = min_rank(Lone_child16_Per),
              `Under 16s living in lone parent families_(%)` = sprintf("%.1f%%", Lone_child16_Per),
              .keep = "none"),
     deployment = "main"
@@ -492,8 +492,8 @@ list(
       left_join(access_healthy_hazards_dictionary, by = join_by(Variable)) |> 
       mutate(`Rank (within Glasgow)` = case_when(
         Variable %in% c("NO2", "SO2", "PM10", "fast_food", "gambling", "pub_bar", "tobacco") ~
-          row_number(-Mean),
-        .default = row_number(Mean)), .by = c(Variable)) |> 
+          min_rank(-Mean),
+        .default = min_rank(Mean)), .by = c(Variable)) |> 
       filter(MMWard_Name == ward) |> 
       select(`Hazard or Health indicator` = Description, Mean, `Rank (within Glasgow)`) |> 
       flextable::flextable() |>
@@ -607,14 +607,20 @@ list(
     ward_report,
     "qmd/ward_template_static.qmd",
     quiet = FALSE,
-    execute_params = report_params
+    execute_params = report_params,
+    # The ward_profiles target edits these files in place (floating logo), so
+    # don't re-render just because the files changed after rendering
+    cue = tar_cue(file = FALSE)
   ),
   tar_quarto(
     data_sources,
     "qmd/data_sources.qmd",
     quiet = FALSE,
     extra_files = "qmd/references.bib"
-  )
+  ),
+  
+  # Ward profile tables, health plot and summary matrix: R/ward_profile_targets.R
+  ward_profile_targets
   # tar_quarto(
   #   ward_report_calton,
   #   "qmd/ward_template_static.qmd",
