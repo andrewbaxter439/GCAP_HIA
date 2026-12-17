@@ -99,7 +99,7 @@ ward_profile_targets <- list(
     ggsave(
       paste0("graphs/png/", stringr::str_to_camel(ward), "_health_profile.png"),
       dpi = 600,
-      height = 9.5,
+      height = 6.5,
       width = 17,
       units = "cm",
       create.dir = TRUE,
@@ -108,6 +108,22 @@ ward_profile_targets <- list(
     ),
     pattern = map(ward, health_profile_graph),
     format = "file"
+  ),
+
+  # Maps sized to each ward's shape: side by side for tall wards, stacked for
+  # wide ones (R/ward_profile_maps.R)
+  tar_target(
+    ward_map_layout,
+    profile_map_layout(area_use_graphs),
+    pattern = map(area_use_graphs),
+    iteration = "list"
+  ),
+  tar_target(
+    save_profile_maps_png,
+    save_profile_maps(ward, area_use_graphs, area_risk_graphs, ward_map_layout),
+    pattern = map(ward, area_use_graphs, area_risk_graphs, ward_map_layout),
+    format = "file",
+    iteration = "list"
   ),
 
   ## Final ward reports: qmd/ward_reports/ -----------------------------------------
@@ -120,6 +136,14 @@ ward_profile_targets <- list(
       vapply(reports, \(f) float_logo_docx(f, f), character(1), USE.NAMES = FALSE)
     },
     format = "file"
+  ),
+
+  ## Reference list for all ward profiles (renders qmd/ward_profile_references.docx)
+  tar_quarto(
+    ward_profile_references,
+    "qmd/ward_profile_references.qmd",
+    quiet = FALSE,
+    extra_files = "qmd/references.bib"
   ),
 
   ## Summary matrix (renders qmd/summary_matrix.docx) ------------------------------

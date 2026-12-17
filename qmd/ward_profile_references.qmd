@@ -1,0 +1,37 @@
+---
+format: 
+  docx:
+    reference-doc:
+      templates_gallant.docx
+bibliography: references.bib
+csl: american-medical-association.csl
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+<!-- The citations below are in the same order as the section headings in
+     ward_template_static.qmd, so the reference numbers here match the
+     superscripts in every ward profile. Keep the two in step (and
+     ward_profile_refs in R/table_formatting.R). -->
+
+::: {custom-style="Title"}
+Community profiles: references
+:::
+
+These references apply to all 23 ward community profiles. The numbers match the superscripts in each profile.
+
+## Sources used in each section
+
+- **Demographics:** Scotland's Census 2022,[@ScotlandsCensus2026] Scottish Priority Family Groups Dataset,[@Pearce2026] NRS ward population estimates.[@NationalRecordsofScotland2026]
+- **Services important in a climate emergency:** OS Points of Interest.[@OrdnanceSurvey2026c] © Crown copyright and database rights OS Points of Interest 2026 OS AC0000818447. Ⓗ Hawlfraint y Goron a hawliau cronfa ddata OS Points of Interest 2026 OS AC0000818447.
+- **Digital access:** Ofcom Connected Nations,[@Ofcom2026] NRS output area to data zone lookup.[@NationalRecordsofScotland2026c]
+- **Health risks and vulnerabilities:** Access to Healthy Assets & Hazards (AHAH),[@Daras2019] THISTLE healthy life expectancy,[@Cairns] Scotland's Census 2022.[@ScotlandsCensus2026]
+- **Vacant/derelict land and open greenspace:** Glasgow Open Data Hub,[@GlasgowOpenDataHub2025] OS Open Greenspace,[@OrdnanceSurvey] OS Boundary-Line.[@OrdnanceSurveya]
+- **Climate hazards:** Climate Ready Clyde climate vulnerability map,[@Verture] OS Boundary-Line.[@OrdnanceSurveya]
+
+## References
+
+::: {#refs}
+:::

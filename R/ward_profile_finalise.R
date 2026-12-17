@@ -5,6 +5,8 @@
 # the top right of page 1 (text wraps around it). The ward_profiles target
 # runs it on each rendered report in place; ward_report has
 # cue = tar_cue(file = FALSE) so that edit doesn't trigger a re-render.
+# It also widens two-column layout tables (the side-by-side map headings) to
+# half the page each: Quarto always makes their columns 7 cm wide.
 
 #' Copy a .docx, making the image with this alt text float top right
 #'
@@ -46,10 +48,15 @@ float_logo_docx <- function(in_path, out_path, alt = "GALLANT logo") {
       '</wp:anchor>'
     )
     xml <- sub(m, anchor, xml, fixed = TRUE, useBytes = TRUE)
-    writeBin(charToRaw(xml), doc_path)
   } else if (!already_floating) {
-    warning("Logo not found in ", in_path, "; copied without changes")
+    warning("Logo not found in ", in_path, "; logo left in place")
   }
+
+  # Quarto layout columns: 2 x 3960 twips -> half the A4 text width each
+  xml <- gsub('<w:gridCol w:w="3960" /><w:gridCol w:w="3960" />',
+              '<w:gridCol w:w="4873" /><w:gridCol w:w="4873" />',
+              xml, fixed = TRUE, useBytes = TRUE)
+  writeBin(charToRaw(xml), doc_path)
 
   dir.create(dirname(out_path), recursive = TRUE, showWarnings = FALSE)
   if (file.exists(out_path)) file.remove(out_path)

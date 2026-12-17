@@ -5,6 +5,9 @@ format:
       templates_gallant.docx
 bibliography: references.bib
 csl: american-medical-association.csl
+# Superscript citations only: the reference list is in its own document,
+# qmd/ward_profile_references.qmd (same numbering)
+suppress-bibliography: true
 params:
   ward_name: "Calton"
 execute:
@@ -26,8 +29,11 @@ dem_table <- tar_read(ward_demographic_profile_table, branches = idx)[[1]]
 broadband_table <- tar_read(ward_broadband_table, branches = idx)[[1]]
 services_table <- tar_read(ward_services_table, branches = idx)[[1]]
 health_plot <- tar_read(save_health_profile_png, branches = idx)[[1]]
-area_use_plot <- tar_read(save_area_use_plots_png, branches = idx)[[1]]
-area_risk_plot <- tar_read(save_area_hazards_plots_png, branches = idx)[[1]]
+# Maps saved at the profile size for this ward's shape (R/ward_profile_maps.R)
+map_layout <- tar_read(ward_map_layout, branches = idx)[[1]]
+map_files <- tar_read(save_profile_maps_png, branches = idx)[[1]]
+area_use_plot <- map_files[1]   # both maps in one image when side by side
+area_risk_plot <- map_files[length(map_files)]
 
 ```
 
@@ -71,41 +77,50 @@ broadband_table
 
 \newpage
 
-## Health risks and vulnerabilities [@Daras2019; @Cairns; @ScotlandsCensus2026]
+<!-- Page 2 starts here (Heading 2 New Page style) -->
+::: {custom-style="Heading 2 New Page"}
+Health risks and vulnerabilities [@Daras2019; @Cairns; @ScotlandsCensus2026]
+:::
 
 ::: {custom-style="Centred"}
 ```{r}
 #| output: asis
 
-cat(glue::glue("![]({here::here(health_plot)}){{width=15.5cm}}"))
+cat(glue::glue("![]({here::here(health_plot)}){{width=17cm}}"))
 ```
 :::
 
 
-## Vacant/derelict land and open greenspace [@GlasgowOpenDataHub2025; @OrdnanceSurvey; @OrdnanceSurveya]
-
-::: {custom-style="Centred"}
 ```{r}
 #| output: asis
 
-cat(glue::glue("![]({here::here(area_use_plot)}){{width=11.5cm}}"))
+# Tall or roughly square wards: maps side by side. Wide wards: stacked.
+os_line <- "::: {custom-style=\"Attribution\"}\nContains OS data \u00a9 Crown copyright and database right 2026.\n:::\n"
+map_block <- function(heading, file, width) {
+  paste0(
+    "## ", heading, "\n\n",
+    "::: {custom-style=\"Centred\"}\n![](", here::here(file), "){width=", width, "cm}\n:::\n\n",
+    os_line
+  )
+}
+use_heading <- "Vacant/derelict land and open greenspace [@GlasgowOpenDataHub2025; @OrdnanceSurvey; @OrdnanceSurveya]"
+risk_heading <- "Climate hazards [@Verture; @OrdnanceSurveya]"
+
+if (map_layout$side_by_side) {
+  # Headings in a two-column row (widened to half the page each by
+  # float_logo_docx()), then both maps as one image so they line up exactly
+  cell <- function(x) paste0("::: {}\n", x, "\n:::\n\n")
+  cat(
+    ":::: {layout-ncol=2}\n\n",
+    cell(paste("##", use_heading)), cell(paste("##", risk_heading)),
+    "::::\n\n",
+    "::: {custom-style=\"Centred\"}\n![](", here::here(area_use_plot), "){width=",
+    2 * map_layout$width_cm, "cm}\n:::\n\n",
+    os_line,
+    sep = ""
+  )
+} else {
+  cat(map_block(use_heading, area_use_plot, map_layout$width_cm), "\n",
+      map_block(risk_heading, area_risk_plot, map_layout$width_cm), sep = "")
+}
 ```
-:::
-
-## Climate hazards [@Verture; @OrdnanceSurveya]
-
-::: {custom-style="Centred"}
-```{r}
-#| output: asis
-
-cat(glue::glue("![]({here::here(area_risk_plot)}){{width=11.5cm}}"))
-```
-:::
-
-<!-- The References Heading style starts a new page (page 3) -->
-::: {custom-style="References Heading"}
-References
-:::
-
-::: {#refs}
-:::

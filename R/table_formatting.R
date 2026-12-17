@@ -62,10 +62,10 @@ tie_footnote <- function(indicator, max_rank, tied) {
   short <- info[info$max_rank < n_wards, ]
   if (!any(tied) && nrow(short) == 0) return(NULL)
   paste0(
-    "* Tied with another ward (tied wards share the lowest rank of their group)",
+    "* Tied: equal values share the lowest rank and the next is skipped (1, 2, 2, 4)",
     if (nrow(short) > 0)
-      paste0("; because of ties, the highest rank given is ",
-             paste0(short$max_rank, " for ", tolower(short$indicator), collapse = ", "))
+      paste0("; highest rank given: ",
+             paste0(short$max_rank, " for ", sub("^(.)", "\\L\\1", short$indicator, perl = TRUE), collapse = ", "))
     else "",
     "."
   )
@@ -178,10 +178,8 @@ make_services_table <- function(services_ward) {
       "Fewer services per resident = more vulnerable."
     ),
     paste(
-      "Health and Transport are grouped categories. Health = clinics and health centres, hospitals,",
-      "accident and emergency hospitals, and walk-in centres. Transport = railway stations, junctions and halts;",
-      "bus and coach stations, depots and companies; tram, metro and light railway stations and stops;",
-      "and underground network stations."
+      "Grouped categories: Health = clinics, health centres, hospitals, A&E and walk-in centres;",
+      "Transport = rail, bus and coach, tram, metro and light rail, and underground stations."
     ),
     tie_footnote(services_ward$Service, services_ward$max_rank, services_ward$tied)
   )

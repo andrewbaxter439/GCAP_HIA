@@ -4,9 +4,8 @@
 # from the existing dem_perc_* targets, without changing them. Adds:
 # - counts (n) and population group totals (N) for the census indicators, so
 #   tables can show "Number (% of population)"
-# - ranks calculated on the numeric proportion. (The `_rank` columns made by
-#   summarise_census_data_by_ward() rank the printed text, e.g. "12.3%" sorts
-#   before "9.8%", so they are not used here.)
+# - min_rank() ranks on the numeric proportion, with flags for tied ranks and
+#   the highest rank given, so the tables can mark ties
 
 
 #' Total of one census category (e.g. "All people") per ward
@@ -60,8 +59,9 @@ build_demographic_stats <- function(dem_tables, denominators,
     mutate(
       # p is a proportion for the census indicators
       n = if_else(is.na(N), NA_real_, round(p * N)),
-      # Tied wards share the lowest rank of their group (as for services and
-      # broadband); `tied` flags them and `max_rank` is the highest rank given
+      # dplyr::min_rank(): tied wards share the lowest rank of their group and
+      # the next rank(s) are skipped (1, 2, 2, 4), as for services and
+      # broadband; `tied` flags them and `max_rank` is the highest rank given
       rank = min_rank(p),
       tied = rank %in% rank[duplicated(rank)],
       max_rank = max(rank, na.rm = TRUE),
