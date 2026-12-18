@@ -103,7 +103,7 @@ summarise_services_by_ward <- function(poi_data, ward_level_populations) {
     mutate(
       Service = factor(service_columns[column], levels = service_columns),
       per_10000 = (count / population) * 10000,
-      rank = min_rank(desc(per_10000)),
+      rank = if_else(per_10000 == 0, 23, min_rank(desc(per_10000))),
       tied = rank %in% rank[duplicated(rank)],
       max_rank = max(rank),
       .by = column

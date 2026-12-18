@@ -52,15 +52,18 @@ ward_profile_targets <- list(
         # "Children living in low income households" = c(n = NA, N = NA)
         # "Under 16s living in lone parent families" = c(n = NA, N = NA)
       )
-    )
+    ),
+    deployment = "main"
   ),
   tar_target(
     broadband_stats,
-    summarise_broadband_by_ward(broadband_data, oa_lookup, data_zone_lookup)
+    summarise_broadband_by_ward(broadband_data, oa_lookup, data_zone_lookup),
+    deployment = "main"
   ),
   tar_target(
     service_stats,
-    summarise_services_by_ward(poi_counts_data, ward_level_populations)
+    summarise_services_by_ward(poi_counts_data, ward_level_populations),
+    deployment = "main"
   ),
 
   ## Per-ward tables and plot (used by qmd/ward_template_static.qmd) ---------------
@@ -70,7 +73,8 @@ ward_profile_targets <- list(
       filter(MMWard_Name == ward) |>
       make_demographics_table(population = ward_population(ward_level_populations, ward)),
     pattern = map(ward),
-    iteration = "list"
+    iteration = "list",
+    deployment = "main"
   ),
   tar_target(
     ward_services_table,

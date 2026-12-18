@@ -401,7 +401,8 @@ list(
       summarise_census_data_by_ward(
         data_zone_lookup,
         "'Bad' or 'Very bad' health",
-        (`Bad` + `Very bad`) / `All people`
+        (`Bad` + `Very bad`),
+        `All people`
       )
   ), 
   

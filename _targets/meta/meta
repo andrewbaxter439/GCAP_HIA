@@ -8,43 +8,25 @@ population_file|stem|1c6faa16c043a68d|781903ae9695a980|2c530c1562a7fbd1|12424430
 access_healthy_hazards_index_file|stem|7410cf1227b2c4da|2336c90b65edc07d|2c530c1562a7fbd1|1111989468|data_import/ahah_v5_1.csv|t20760.4316597715s|s23768558b|23768558|file|local|vector|||8.594||
 vacant_derelict_land_file|stem|2d6f6e8df6d51d48|e09b9378935eb7a4|2c530c1562a7fbd1|-1489360043|data_import/Vacant_Derelict_Land/Vacant_Derelict_Land.shp|t20676.6643055556s|s399976b|399976|file|local|vector|||8.297||
 vacant_derelict_land_data|stem|d24dae1b1f39a468|4c1e214b2f98b58e|2531f0a94a8d36fa|1213014149||t20760.4780266232s|s247079b|247079|qs|local|vector|||0.156||
-census_file_british_sign_language_bsl_skills_by_sex_by_age_6|stem|8221ff9f8cd652b8|5d1696290e7a1440|2c530c1562a7fbd1|702222050|data_import/census_tables/amended/British Sign Language (BSL) skills by sex by age (6).csv|t20760.631114814s|s6368353b|6368353|file|local|vector|||0||
-census_british_sign_language_bsl_skills_by_sex_by_age_6|stem|0c66ef1b833b06ae|f4a2087702412c26|bc6fcde47014d7a0|946125337||t20760.6458707824s|s263836b|263836|qs|local|vector|||2.219|One or more parsing issues, call `problems()` on your data frame for details, e.g.:   dat <- vroom(...)   problems(dat)|
 census_file_disability|stem|fce421ac71b8f9b9|0039236bee11afc4|2c530c1562a7fbd1|-1278059178|data_import/census_tables/amended/Disability.parquet|t20760.6751916649s|s128160b|128160|file|local|vector|||5.125||
 census_file_household_composition_households|stem|b63698471d8db58a|944e5e2f399050e8|2c530c1562a7fbd1|769044039|data_import/census_tables/amended/Household composition - Households.parquet|t20760.6751141675s|s305963b|305963|file|local|vector|||5.016||
 census_disability|stem|9a2cd54fe12b6ce9|e83bf36b0fdf7f89|05d60252f4f97991|296491537||t20760.6780066944s|s55076b|55076|qs|local|vector|||0.5||
-census_file_method_of_travel_to_work_by_age_5|stem|3b23da24a2932fa1|17396ffe347b7180|2c530c1562a7fbd1|1701122974|data_import/census_tables/amended/Method of travel to work by age (5).parquet|t20760.6761681371s|s534723b|534723|file|local|vector|||5.25||
-census_file_dual_passport_9_by_age_20|stem|0551b3b99cf3baba|953c26c344f17522|2c530c1562a7fbd1|1908760972|data_import/census_tables/amended/Dual passport (9) by age (20).parquet|t20760.6760796905s|s330003b|330003|file|local|vector|||4.985||
-census_file_ethnic_group_19_by_age_6|stem|9fbc9c92298c915e|821390925aa7d61b|2c530c1562a7fbd1|-925480329|data_import/census_tables/amended/Ethnic group (19) by age (6).parquet|t20760.6759312896s|s1044336b|1044336|file|local|vector|||0||
 census_household_composition_households|stem|46abd21ae707c0e5|cd1c4b2b3807b756|c2fe386703b2dc60|83986860||t20760.6780130023s|s191650b|191650|qs|local|vector|||0.546||
-census_method_of_travel_to_work_by_age_5|stem|4cd6208f9910e756|51f42675656f4f1d|a578a364709d05ff|-2035881350||t20760.6780175699s|s446488b|446488|qs|local|vector|||0.14||
-census_dual_passport_9_by_age_20|stem|838736cb221c078a|6a707c860805ac1e|0aacbb36b529bb74|-1951922931||t20760.6780181665s|s285489b|285489|qs|local|vector|||0.078||
-census_file_highest_level_of_qualification_by_age_5|stem|55e01b15c704669e|98e7b2bd46f02a42|2c530c1562a7fbd1|-480144008|data_import/census_tables/amended/Highest level of qualification by age (5).parquet|t20760.6761453717s|s494629b|494629|file|local|vector|||0||
-census_file_marital_and_civil_partnership_status_5_by_age_5|stem|aba942abea9da745|b6fcd143f489694f|2c530c1562a7fbd1|-1965130422|data_import/census_tables/amended/Marital and civil partnership status (5) by age (5).parquet|t20760.6759068912s|s393352b|393352|file|local|vector|||0||
 census_file_economic_activity|stem|8b40f7cac51a7a6d|81068b06879dea60|2c530c1562a7fbd1|-195969592|data_import/census_tables/amended/Economic activity.parquet|t20760.6752562333s|s320939b|320939|file|local|vector|||0||
-census_highest_level_of_qualification_by_age_5|stem|a867756106b4d02e|e5eadcff25a088bf|3e94230b9db1a8c3|1774594915||t20760.6780318746s|s362686b|362686|qs|local|vector|||0.14||
-census_marital_and_civil_partnership_status_5_by_age_5|stem|772dc4105fc1c09a|b33dd1f8d5bb55f5|733a368e2918a3f0|-350958079||t20760.6780344894s|s346571b|346571|qs|local|vector|||0.078||
 census_file_english_language_skills|stem|b0caac528f0f72e4|e47afc79c7976b5c|2c530c1562a7fbd1|1519830853|data_import/census_tables/amended/English language skills.parquet|t20760.6751680767s|s148630b|148630|file|local|vector|||0||
 census_economic_activity|stem|a21dd1a0e83e8cf6|6dd7492590fb6edf|b70a7c9b9025f7b0|-1487458312||t20760.6780360892s|s232257b|232257|qs|local|vector|||0.063||
-census_ethnic_group_19_by_age_6|stem|806658140118fb87|41d6f19852ad34a6|dd0f0993bf42de4c|336750341||t20760.6780389494s|s967631b|967631|qs|local|vector|||0.687||
 census_english_language_skills|stem|d9cf51c5a1a3fb44|3b0b128c06c2e91f|453ad3ae138a99a7|756748380||t20760.6780414195s|s95505b|95505|qs|local|vector|||0.015||
-census_file_gaelic_language_skills_2_by_age_6|stem|eda4c8be4918c1f0|615478d382f68887|2c530c1562a7fbd1|281271953|data_import/census_tables/amended/Gaelic language skills (2) by age (6).parquet|t20760.6760877277s|s282570b|282570|file|local|vector|||0||
-census_file_hours_worked_by_age_5|stem|cdc6fb4ebf49a9ec|1dcf80ca74d18384|2c530c1562a7fbd1|-1029203616|data_import/census_tables/amended/Hours worked by age (5).parquet|t20760.6761582096s|s359006b|359006|file|local|vector|||0||
 census_file_household_tenure_people|stem|75ba4ea158413808|de233c505087b0d3|2c530c1562a7fbd1|-1574817778|data_import/census_tables/amended/Household tenure - People.parquet|t20760.6752107943s|s175362b|175362|file|local|vector|||0||
 census_file_distance_travelled_to_work|stem|941e296f4a92bffc|99dc6c07ef9030f0|2c530c1562a7fbd1|-1181983696|data_import/census_tables/amended/Distance travelled to work.parquet|t20760.6753362631s|s169767b|169767|file|local|vector|||0||
-census_hours_worked_by_age_5|stem|c4d2420acf7d8fda|79b4f846e5112580|6f7295d8932015c3|-118130486||t20760.6780524612s|s218676b|218676|qs|local|vector|||0.047||
 census_household_tenure_people|stem|d2a8bdcce8e45352|8776468e01c8d592|9ad8a7d5030f88b5|-485156383||t20760.6780530195s|s126689b|126689|qs|local|vector|||0.016||
-census_gaelic_language_skills_2_by_age_6|stem|b6401c776b2274f9|32f49f4f8f910b94|447763a45e9c6042|1702168881||t20760.6780499158s|s191289b|191289|qs|local|vector|||0.047||
 census_file_gaelic_language_skills|stem|7f2e254c64abf14b|a17deca3a9fa4759|2c530c1562a7fbd1|-1274460213|data_import/census_tables/amended/Gaelic language skills.parquet|t20760.6751588616s|s128121b|128121|file|local|vector|||0||
 census_file_industry|stem|5542d10f4ef1d6db|2296a3f8445c9039|2c530c1562a7fbd1|2080583032|data_import/census_tables/amended/Industry.parquet|t20760.6752823886s|s266210b|266210|file|local|vector|||0||
 census_distance_travelled_to_work|stem|295789a85c3e7021|d046b9611a7b5ce7|edb18925cbd10c29|-314961954||t20760.6780550994s|s119439b|119439|qs|local|vector|||0.031||
 census_gaelic_language_skills|stem|91b5c3830fbdb395|53fc1d38a744878c|33ca1d3715279b8d|332882509||t20760.678063486s|s75050b|75050|qs|local|vector|||0.016||
 census_industry|stem|988c9f5bb48321ed|7a9dd4b2609a0479|40aa667a34588012|-1937190782||t20760.6780659075s|s196435b|196435|qs|local|vector|||0.016||
 census_file_accommodation_type_people|stem|0e523050c156b9e5|fed76f8815f0ac89|2c530c1562a7fbd1|-1479912125|data_import/census_tables/amended/Accommodation type - People.parquet|t20760.6752010949s|s159124b|159124|file|local|vector|||0||
-census_file_main_language_5_by_age_6|stem|d92e3305cabd3b47|e196138eea101fa9|2c530c1562a7fbd1|1113426871|data_import/census_tables/amended/Main language (5) by age (6).parquet|t20760.6761181697s|s332245b|332245|file|local|vector|||0||
 census_file_household_tenure_households|stem|7c63421dc1773e52|6bb0e2b5b0d3aa71|2c530c1562a7fbd1|1163416523|data_import/census_tables/amended/Household tenure - Households.parquet|t20760.6752155834s|s163768b|163768|file|local|vector|||0||
 census_file_length_of_residence_in_the_uk|stem|b53f6d46306ac942|9b6baf51e4f5ab3c|2c530c1562a7fbd1|1237817110|data_import/census_tables/amended/Length of residence in the UK.parquet|t20760.6753612588s|s153061b|153061|file|local|vector|||0||
-census_main_language_5_by_age_6|stem|aeedc3a26979375b|83fdcc7116b2b168|98430eb59bebc486|1999583857||t20760.6780775771s|s278718b|278718|qs|local|vector|||0.063||
 census_household_tenure_households|stem|26bb3e3bb35d9024|e9189d25da4dca5b|7a1428c7118035d0|-498115133||t20760.6780774849s|s114261b|114261|qs|local|vector|||0.031||
 census_accommodation_type_people|stem|1f8618a0219595b1|42706de0bb1810ec|925540f6b9a3ace2|-1883245100||t20760.6780733635s|s118571b|118571|qs|local|vector|||0.015||
 census_file_household_size|stem|b331e4dc3ef61f5b|85174424c7077e17|2c530c1562a7fbd1|1068198211|data_import/census_tables/amended/Household size.parquet|t20760.6752249217s|s140927b|140927|file|local|vector|||0||
@@ -52,7 +34,6 @@ census_file_method_of_travel_to_work_or_study|stem|12c7cbc188d76855|b33d00cc63eb
 census_length_of_residence_in_the_uk|stem|c8e56563abfd1c62|1a40890972af0e23|4b1d579d6d9c0b09|125590998||t20760.678079205s|s71295b|71295|qs|local|vector|||0.016||
 census_household_size|stem|a5153bf32a1f2bc1|2e917af5f021633f|376d5c5a67c54b94|-442090422||t20760.67808682s|s89856b|89856|qs|local|vector|||0.015||
 census_method_of_travel_to_work_or_study|stem|b4122168261269bd|10463f0537850e68|ff970005c3440f8f|-1064434352||t20760.6780898093s|s172829b|172829|qs|local|vector|||0.031||
-census_file_passports_held_9_by_sex_by_age_6|stem|77bbe9d91979f0c9|02fba62eddfd0f57|2c530c1562a7fbd1|863771914|data_import/census_tables/amended/Passports held (9) by sex by age (6).parquet|t20760.6760649536s|s1602666b|1602666|file|local|vector|||0||
 census_file_economic_activity_of_household_reference_person|stem|3718a45ec294c86e|428f6708b21d05b2|2c530c1562a7fbd1|-889142107|data_import/census_tables/amended/Economic activity of Household Reference Person.parquet|t20760.6752626794s|s284791b|284791|file|local|vector|||0||
 census_file_central_heating|stem|233205d05a8ebb64|5e0af9d09fcb366c|2c530c1562a7fbd1|428488803|data_import/census_tables/amended/Central heating.parquet|t20760.6752312543s|s164767b|164767|file|local|vector|||0.016||
 census_file_marital_and_civil_partnership_status|stem|7b3d1344a45e0610|34409b40c3e11f7e|2c530c1562a7fbd1|-1410615925|data_import/census_tables/amended/Marital and civil partnership status.parquet|t20760.6750868345s|s153474b|153474|file|local|vector|||0||
@@ -61,95 +42,58 @@ census_central_heating|stem|102796ab744ee6d4|31a3d4d22cd6399f|0b333b45a708f07c|-
 census_file_household_composition_alternative_child_and_adult_definitions_households|stem|d9655c6a21a7676b|d19adab34445c32b|2c530c1562a7fbd1|-1221345894|data_import/census_tables/amended/Household composition (alternative child and adult definitions) - Households.parquet|t20760.6751214488s|s178193b|178193|file|local|vector|||0||
 census_marital_and_civil_partnership_status|stem|82b1f924ebee69bc|3fe7fe705f6a07f5|a6a90db0904fe10e|-1882180501||t20760.6781039683s|s75647b|75647|qs|local|vector|||0.016||
 census_household_composition_alternative_child_and_adult_definitions_households|stem|d34aed493ddc40de|4d10f8f0fcc47341|68acef782aa8a084|1794997704||t20760.6781109632s|s133014b|133014|qs|local|vector|||0.031||
-census_file_age_20_by_sex|stem|c4db13aebfae41f6|8156fd1b182e8932|2c530c1562a7fbd1|-1205089471|data_import/census_tables/amended/Age (20) by sex.parquet|t20760.6759007448s|s736690b|736690|file|local|vector|||0||
 census_file_national_statistics_socio_economic_classification_ns_se_c_of_household_reference_person_hrp|stem|77f51bb2e50a9b28|0192ca64fff9d5a8|2c530c1562a7fbd1|2088935387|data_import/census_tables/amended/National Statistics Socio-economic Classification (NS-SeC) of Household Reference Person (HRP).parquet|t20760.6753154823s|s222510b|222510|file|local|vector|||0||
 census_file_passports_held|stem|facbdca7e07a50f3|288d961bcd03d25d|2c530c1562a7fbd1|-1808744966|data_import/census_tables/amended/Passports held.parquet|t20760.6751497106s|s164771b|164771|file|local|vector|||0||
 census_national_statistics_socio_economic_classification_ns_se_c_of_household_reference_person_hrp|stem|a331ec8839c19075|59341240fe074de7|d568ccf45c53a004|-1045812331||t20760.6781218338s|s157428b|157428|qs|local|vector|||0.047||
-census_passports_held_9_by_sex_by_age_6|stem|5ca6c07b5098bd99|f868fe85507389bc|3a9cd33bdffa8cb8|-467016542||t20760.6781199365s|s1612087b|1612087|qs|local|vector|||0.453||
-census_file_uk_armed_forces_veterans|stem|8fa42f642ccd3a5c|9286d3f4c48914f9|2c530c1562a7fbd1|-229413643|data_import/census_tables/amended/UK Armed Forces veterans.parquet|t20760.6753656744s|s104440b|104440|file|local|vector|||0||
-census_age_20_by_sex|stem|36f41c29e47ca69c|184f4ecec1e56eed|0b899e6eb4dad8b0|-903516849||t20760.678122526s|s428898b|428898|qs|local|vector|||0.141||
 census_passports_held|stem|ad86ba191040f8e7|d86b5e00e65203ec|a5d0e00de9a0ddf2|-1550182048||t20760.6781234184s|s112347b|112347|qs|local|vector|||0.031||
-census_uk_armed_forces_veterans|stem|c7545c2542b31c59|fea5457c5f0ce3a9|37f65b5083b1a157|-2074730101||t20760.678130719s|s41590b|41590|qs|local|vector|||0||
-census_file_disability_by_age_6|stem|6eccfcc42b50551f|e516b12a14d979db|2c530c1562a7fbd1|937053004|data_import/census_tables/amended/Disability by age (6).parquet|t20760.6761382852s|s360513b|360513|file|local|vector|||0||
-census_file_scots_language_skills_7_by_age|stem|08133e45e38391ad|8d813bcbc8555e39|2c530c1562a7fbd1|-1413079123|data_import/census_tables/amended/Scots language skills (7) by age.parquet|t20760.6760969829s|s619151b|619151|file|local|vector|||0||
 census_file_ethnic_group|stem|6b45f674629a75a3|4fa4ba17cefe3472|2c530c1562a7fbd1|-1700893800|data_import/census_tables/amended/Ethnic group.parquet|t20760.6751313009s|s261405b|261405|file|local|vector|||0||
 census_file_hours_worked|stem|48f84fbf8939192b|a597eb6d868b4c23|2c530c1562a7fbd1|-934682857|data_import/census_tables/amended/Hours worked.parquet|t20760.6752754336s|s136094b|136094|file|local|vector|||0||
-census_disability_by_age_6|stem|d568e25e0875bc07|f9c0ca12ff1907b8|19d75f089c98b325|-1230566982||t20760.6781402176s|s244625b|244625|qs|local|vector|||0.047||
 census_ethnic_group|stem|16483f7b548b682b|5f0c950710cf2702|faf19951d2ca06e9|262539099||t20760.6781450343s|s208139b|208139|qs|local|vector|||0.047||
-census_scots_language_skills_7_by_age|stem|92d78c7bd74c3ec2|9539b88fb4c194f9|fbb812fb30488268|-770783837||t20760.6781454632s|s425559b|425559|qs|local|vector|||0.109||
 census_hours_worked|stem|550bfd59226b756f|774dee27e6005302|e1b73c304dce497f|1117185660||t20760.6781458841s|s59116b|59116|qs|local|vector|||0.016||
 census_file_distance_travelled_to_place_of_study|stem|c63383e41e08f045|855c52d80806e386|2c530c1562a7fbd1|-802982890|data_import/census_tables/amended/Distance travelled to place of study.parquet|t20760.675342646s|s141930b|141930|file|local|vector|||0||
 census_file_year_of_arrival_in_uk|stem|c3693c941fa0a38e|57ae320919f75037|2c530c1562a7fbd1|-1985397372|data_import/census_tables/amended/Year of arrival in UK.parquet|t20760.6753491566s|s187088b|187088|file|local|vector|||0||
 census_file_long_term_health_conditions|stem|50341008f2b8b3d6|5c22039c06df3578|2c530c1562a7fbd1|-1073031705|data_import/census_tables/amended/Long-term health conditions.parquet|t20760.6751962514s|s145756b|145756|file|local|vector|||0||
 census_distance_travelled_to_place_of_study|stem|a4103a1947ddd0fe|44490615de96d4b4|ec9913449a87af24|485774775||t20760.6781562325s|s95234b|95234|qs|local|vector|||0.016||
 census_year_of_arrival_in_uk|stem|008d5ba45749af2e|3ff89618ece7b7a2|3b2710b186dd0c37|989853193||t20760.6781582582s|s118755b|118755|qs|local|vector|||0.016||
-census_file_country_of_birth_14_by_sex_by_age_6|stem|a2108d00e6e30b30|d72c6342404783d2|2c530c1562a7fbd1|-756778921|data_import/census_tables/amended/Country of birth (14) by sex by age (6).parquet|t20760.6759937972s|s2350801b|2350801|file|local|vector|||0||
 census_file_car_or_van_availability|stem|794cb48c509ac958|b935288293cb1966|2c530c1562a7fbd1|685425474|data_import/census_tables/amended/Car or van availability.parquet|t20760.6752201621s|s149061b|149061|file|local|vector|||0||
-census_file_distance_travelled_to_place_of_study_7_by_age_4|stem|43a523da232ca41a|35a935361a8eb6ae|2c530c1562a7fbd1|281861881|data_import/census_tables/amended/Distance travelled to place of study (7) by age (4).parquet|t20760.6761844563s|s350226b|350226|file|local|vector|||0||
 census_long_term_health_conditions|stem|6f91d529f5bea30b|01da9e040dae5d4a|f4986b33b5a206b6|-1742153978||t20760.6781599787s|s92194b|92194|qs|local|vector|||0.016||
 census_car_or_van_availability|stem|f01a5a73807c54c7|e0c3dea2acce803c|064100fe158f573b|-623899883||t20760.678168488s|s71354b|71354|qs|local|vector|||0.015||
-census_distance_travelled_to_place_of_study_7_by_age_4|stem|5d926e4fb4d2186b|e0614811c9bcbd2f|765933ee6728c3d7|1442494165||t20760.6781739123s|s297043b|297043|qs|local|vector|||0.094||
-census_file_general_health_by_age_6|stem|9d8eb19d3cc4f81b|2a176c94f982e91b|2c530c1562a7fbd1|638041314|data_import/census_tables/amended/General health by age (6).parquet|t20760.6761334637s|s485288b|485288|file|local|vector|||0||
-census_file_british_sign_language_bsl_skills_by_age_6|stem|0f6caad6a15a678f|31278de9afa5dbcb|2c530c1562a7fbd1|1260140208|data_import/census_tables/amended/British Sign Language (BSL) skills by age (6).parquet|t20760.6761119913s|s255504b|255504|file|local|vector|||0||
-census_file_uk_armed_forces_veterans_households|stem|68fc1c2127e317bd|0726310700ac4f7e|2c530c1562a7fbd1|1263220338|data_import/census_tables/amended/UK Armed Forces veterans - Households.parquet|t20760.6753714674s|s103228b|103228|file|local|vector|||0||
-census_british_sign_language_bsl_skills_by_age_6|stem|1a0528c2ca19e956|b257a9add878f873|976469f4d7d37f9a|-1989895343||t20760.6781858715s|s184744b|184744|qs|local|vector|||0.047||
-census_general_health_by_age_6|stem|d8a000b31f6ea3ba|f02c3a90c7c008d5|389f28ca4232349f|1597826282||t20760.6781849589s|s333449b|333449|qs|local|vector|||0.094||
 census_file_highest_level_of_qualification|stem|ed2a13f893837738|f5a4a3b771a077d0|2c530c1562a7fbd1|-1257125768|data_import/census_tables/amended/Highest level of qualification.parquet|t20760.675248859s|s173263b|173263|file|local|vector|||0||
-census_uk_armed_forces_veterans_households|stem|240d22a0969cba8d|385a95af6353bfbb|16053faf008fe180|-59807922||t20760.6781875956s|s37658b|37658|qs|local|vector|||0.016||
 census_highest_level_of_qualification|stem|a2a58516b5dd7198|59d7589ed92d6713|e9c97ed1b9ff06e4|-610980930||t20760.6781974784s|s90936b|90936|qs|local|vector|||0.015||
 census_file_household_composition_people|stem|e15fefebc9b5d3da|8b2c84f185e27653|2c530c1562a7fbd1|310171519|data_import/census_tables/amended/Household composition - People.parquet|t20760.6751086632s|s330863b|330863|file|local|vector|||0||
 census_file_method_of_travel_to_work|stem|1a8e4994ff23228d|e9201507bf63005b|2c530c1562a7fbd1|-700874953|data_import/census_tables/amended/Method of travel to work.parquet|t20760.6753224849s|s169154b|169154|file|local|vector|||0||
 census_file_occupancy_rating_for_bedrooms|stem|aea9b715dac75e80|0596e71ec5e1c468|2c530c1562a7fbd1|1155803995|data_import/census_tables/amended/Occupancy rating for bedrooms.parquet|t20760.6752428176s|s136398b|136398|file|local|vector|||0||
 census_method_of_travel_to_work|stem|dce22b8725e961fb|0fae8ff692ecc215|31dddbd998dfddfe|-1886660316||t20760.6782068825s|s119737b|119737|qs|local|vector|||0.031||
 census_household_composition_people|stem|02f6988f8615cc70|9a5eb4a291039324|75579e32e9de3ea3|-1753586913||t20760.6782055988s|s211530b|211530|qs|local|vector|||0.063||
-census_file_distance_travelled_to_work_by_age_5|stem|a7ace9be78df23ea|5306b0b5beb0458a|2c530c1562a7fbd1|266706157|data_import/census_tables/amended/Distance travelled to work by age (5).parquet|t20760.6761773632s|s648822b|648822|file|local|vector|||0||
 census_occupancy_rating_for_bedrooms|stem|c18d78c2ce126313|c3359ec90935c861|e8c5d2df2b18909b|-1538524940||t20760.6782088217s|s64901b|64901|qs|local|vector|||0||
-census_country_of_birth_14_by_sex_by_age_6|stem|e7a3f49c60a55e1e|bc3b5e3a489808c1|b8d84629ce2bd52e|950490652||t20760.6782122512s|s2372944b|2372944|qs|local|vector|||0.844||
-census_file_english_language_skills_6_by_age_6|stem|02713538245f4557|53d01e8226145b6f|2c530c1562a7fbd1|277272469|data_import/census_tables/amended/English language skills (6) by age (6).parquet|t20760.6761064424s|s440852b|440852|file|local|vector|||0||
-census_file_economic_activity_full_time_students_by_age_5|stem|d150a720e233dbff|ba26563f2af92bcb|2c530c1562a7fbd1|-722629187|data_import/census_tables/amended/Economic activity - Full-time students by age (5).parquet|t20760.6761515505s|s229076b|229076|file|local|vector|||0||
-census_distance_travelled_to_work_by_age_5|stem|4e3153ad9459e9c3|d2ed1005f0eb8891|0e64a79ef7945756|2020391840||t20760.6782211324s|s519138b|519138|qs|local|vector|||0.125||
 census_file_provision_of_unpaid_care|stem|ebf062d4b34c080a|8a79a23878631559|2c530c1562a7fbd1|-1226586259|data_import/census_tables/amended/Provision of unpaid care.parquet|t20760.6751815482s|s173741b|173741|file|local|vector|||0||
-census_ethnicity_file|stem|b3b1600aff66d6da|24b71d2ce30d4676|2c530c1562a7fbd1|-1614373092|data_import/census_tables/amended/Ethnic group.csv|t20760.6315022439s||10793943|file|local|vector|||||Error resolving output location: missing files: data_import/census_tables/amended/Ethnic group.csv
-census_english_language_skills_6_by_age_6|stem|7dafd333f78970ee|65ca53c283cf9b7c|2048b37c22a9b3d3|1629447441||t20760.6782261252s|s373845b|373845|qs|local|vector|||0.094||
-census_economic_activity_full_time_students_by_age_5|stem|2969546ebfeb338a|dee811e3f4beef4a|ab637aa03e550123|1472532576||t20760.6782279146s|s179899b|179899|qs|local|vector|||0.078||
 census_file_number_of_bedrooms|stem|be4ca192279d6a60|955c3aebe9a4adff|2c530c1562a7fbd1|207200942|data_import/census_tables/amended/Number of bedrooms.parquet|t20760.675236964s|s149232b|149232|file|local|vector|||0||
 census_provision_of_unpaid_care|stem|eb38dca212be86fa|524dfd51742ac625|ab100bc9a2951321|-846837106||t20760.6782294422s|s81110b|81110|qs|local|vector|||0.015||
 census_number_of_bedrooms|stem|7d3f35cb93afaf82|82ab92d7f68d137d|5d46c07f17445172|-69532892||t20760.6782371596s|s70857b|70857|qs|local|vector|||0.015||
 census_file_age_by_single_year|stem|2e5f415c31751577|f929c055cf4379ca|2c530c1562a7fbd1|-727833457|data_import/census_tables/amended/Age by single year.parquet|t20760.6750822183s|s987059b|987059|file|local|vector|||0||
-census_file_national_identity_8_by_sex_by_age_6|stem|46c1cd6f0f470af2|f394d2ab86fd0f30|2c530c1562a7fbd1|1529192284|data_import/census_tables/amended/National Identity (8) by sex by age (6).parquet|t20760.6759527703s|s1712171b|1712171|file|local|vector|||0||
 census_file_household_type|stem|33c03033bd102d63|f71d85a4b6d1b246|2c530c1562a7fbd1|-1998325428|data_import/census_tables/amended/Household type.parquet|t20760.6751259235s|s153436b|153436|file|local|vector|||0||
 census_age_by_single_year|stem|40fc5d2364014f39|5c5795a3440c5d1f|1f2ede648fe56ff7|1371965239||t20760.6782476973s|s585384b|585384|qs|local|vector|||0.094||
 census_file_occupation|stem|c8bc2bdc5788f7f7|ab38f0240c36af11|2c530c1562a7fbd1|666642385|data_import/census_tables/amended/Occupation.parquet|t20760.6753046085s|s408427b|408427|file|local|vector|||0||
 census_household_type|stem|ff359cd9b073e0cd|eb5bf87d9ad89e88|c276377ca585a373|982302338||t20760.6782486246s|s108715b|108715|qs|local|vector|||0.031||
 census_file_main_language|stem|e97ba02f5218b4eb|6bb9466faef3d59e|2c530c1562a7fbd1|896302441|data_import/census_tables/amended/Main language.parquet|t20760.6751768542s|s139617b|139617|file|local|vector|||0||
 census_occupation|stem|dbc8232bc88232c0|bec34866449e6cad|6f434b55226bfc6e|1695233541||t20760.678256747s|s253399b|253399|qs|local|vector|||0.078||
-census_age_file|stem|8aab31fbc500ba55|a8d394fb735e82bb|2c530c1562a7fbd1|1487220196|data_import/census_tables/amended/Age (20) by sex.csv|t20760.6304902502s||16032971|file|local|vector|||||Error resolving output location: missing files: data_import/census_tables/amended/Age (20) by sex.csv
 census_file_religion|stem|aa4f5261edacc352|945356f8f4665382|2c530c1562a7fbd1|189216612|data_import/census_tables/amended/Religion.parquet|t20760.6751449569s|s182161b|182161|file|local|vector|||0||
 census_main_language|stem|4021538cd3c7d4a9|a4ef4712c217137e|5eb9d6ea3883192c|553241805||t20760.6782599087s|s57847b|57847|qs|local|vector|||0.031||
 census_religion|stem|1e393c756d2bf2e6|8b87f2d04117e4eb|da77753db47c1fa9|-1744450686||t20760.6782671741s|s129059b|129059|qs|local|vector|||0.031||
-census_national_identity_8_by_sex_by_age_6|stem|713e0aac4e779d83|786a2e3f9ca85ab1|928b34b58c819dce|1901995789||t20760.678268344s|s1557885b|1557885|qs|local|vector|||0.515||
-census_file_living_arrangements_7_by_age_5|stem|b469ca7fa337f524|54761fe85bd25d17|2c530c1562a7fbd1|-1020797130|data_import/census_tables/amended/Living arrangements (7) by age (5).parquet|t20760.6759140748s|s603354b|603354|file|local|vector|||0||
 census_file_adult_lifestage|stem|b8ab99afaff6f45c|d443271ec2dbd9c7|2c530c1562a7fbd1|1721107705|data_import/census_tables/amended/Adult lifestage.parquet|t20760.6750976906s|s323777b|323777|file|local|vector|||0||
 census_file_accommodation_type_households|stem|c19ee1885a3a8c83|10aa08c603a81d41|2c530c1562a7fbd1|306975968|data_import/census_tables/amended/Accommodation type - Households.parquet|t20760.6752059748s|s149239b|149239|file|local|vector|||0||
-census_file_usual_resident_population_by_sex_by_age_6|stem|6fe16e71fa62a114|63262d15c1094c42|2c530c1562a7fbd1|75490708|data_import/census_tables/amended/Usual resident population by sex by age (6).parquet|t20760.6758937695s|s549718b|549718|file|local|vector|||0||
 census_adult_lifestage|stem|dfdabce67961c3c4|47c05437d58cf2b5|4c389ba9fd1bea6b|1318841451||t20760.6782817569s|s242404b|242404|qs|local|vector|||0.047||
-census_living_arrangements_7_by_age_5|stem|eafcb7b960f04cd3|861636eab4ba6c44|9f7f6e9b861680a3|-1667431809||t20760.678283209s|s446283b|446283|qs|local|vector|||0.093||
 census_accommodation_type_households|stem|8a98bfe81fc4ecae|ebbf0eae0899c370|73c8e922c379bcb2|-1838996415||t20760.6782830586s|s107774b|107774|qs|local|vector|||0.031||
-census_file_religion_12_by_sex_by_age_6|stem|e20fe7cb1a176318|19fff848d5b257b4|2c530c1562a7fbd1|-987413650|data_import/census_tables/amended/Religion (12) by sex by age (6).parquet|t20760.6760282336s|s1920659b|1920659|file|local|vector|||0||
 census_file_national_identity|stem|ba6a4e185f741e66|bf69f113e4ae9444|2c530c1562a7fbd1|-2144023560|data_import/census_tables/amended/National Identity.parquet|t20760.6751360039s|s158950b|158950|file|local|vector|||0||
-census_usual_resident_population_by_sex_by_age_6|stem|1c17e8b7d78447cc|27f027b92f776450|4fb0c6f7dfa93a07|-312314478||t20760.6782922986s|s369851b|369851|qs|local|vector|||0.14||
 census_national_identity|stem|01243a0607bef503|de280b9c29b5831f|a40ea9ea37d62dc9|1617165502||t20760.6782939222s|s103207b|103207|qs|local|vector|||0.015||
 census_file_british_sign_language_bsl_skills|stem|c4e66af045fb4ea0|95dcd48c3a7afc5a|2c530c1562a7fbd1|141892583|data_import/census_tables/amended/British Sign Language (BSL) skills.parquet|t20760.6751711841s|s104466b|104466|file|local|vector|||0||
 census_file_age_of_arrival_in_uk|stem|31d957bd2492531f|8669b196308cc093|2c530c1562a7fbd1|-303744889|data_import/census_tables/amended/Age of arrival in UK.parquet|t20760.6753552142s|s139426b|139426|file|local|vector|||0||
 census_british_sign_language_bsl_skills|stem|dff7b4daba18e024|a7003747f4108ae8|e2abedf207225279|956353327||t20760.6783008871s|s39922b|39922|qs|local|vector|||0||
 census_age_of_arrival_in_uk|stem|9a04398cc7259491|568de04bd79b36af|fa4cb5374591cc56|1655334321||t20760.6783032117s|s83793b|83793|qs|local|vector|||0.016||
 census_file_multiple_ethnic_groups|stem|30c74b9f7f51dd2c|190008f0c094c78c|2c530c1562a7fbd1|421266785|data_import/census_tables/amended/Multiple ethnic groups.parquet|t20760.6751403164s|s149390b|149390|file|local|vector|||0||
-census_file_provision_of_unpaid_care_by_age_6|stem|cf9f8f4a3a85c1a2|968d77b6ed8acc0c|2c530c1562a7fbd1|1554640031|data_import/census_tables/amended/Provision of unpaid care by age (6).parquet|t20760.6761264531s|s541418b|541418|file|local|vector|||0||
 census_multiple_ethnic_groups|stem|2a56d3b5920d2290|b5b0f8f28615803a|19fba5213c9caab3|280489970||t20760.6783098593s|s67956b|67956|qs|local|vector|||0.016||
 census_file_scots_language_skills|stem|f736ff5f9c781060|e00808ee996a5818|2c530c1562a7fbd1|-1351969940|data_import/census_tables/amended/Scots language skills.parquet|t20760.6751633188s|s148781b|148781|file|local|vector|||0||
-census_provision_of_unpaid_care_by_age_6|stem|07f7f612a16e3324|11e20c32e172d1de|3204bdb54347062e|1150665510||t20760.6783158444s|s422673b|422673|qs|local|vector|||0.109||
 census_file_living_arrangements|stem|da30c9bb2ae1fc91|088b37326b2c8714|2c530c1562a7fbd1|139058446|data_import/census_tables/amended/Living arrangements.parquet|t20760.6750916215s|s160402b|160402|file|local|vector|||0||
-census_religion_12_by_sex_by_age_6|stem|9ad491f8805a480a|d3318e6ac5342129|1d95a4d281c3f7fa|546907319||t20760.6783171787s|s1885865b|1885865|qs|local|vector|||0.562||
 census_scots_language_skills|stem|54c7788ea196e72f|b1f996f0af17071a|e1e9cdb2db391b61|-527885220||t20760.6783179033s|s96495b|96495|qs|local|vector|||0.015||
 census_file_household_composition_alternative_child_and_adult_definitions_people|stem|7ee6b2f9f883b071|898573e819cb2372|2c530c1562a7fbd1|-815554977|data_import/census_tables/amended/Household composition (alternative child and adult definitions) - People.parquet|t20760.6751177824s|s191033b|191033|file|local|vector|||0||
 census_file_dual_passport|stem|b4486375daf62de0|214aa1cf436a3316|2c530c1562a7fbd1|-356208310|data_import/census_tables/amended/Dual passport.parquet|t20760.6751543691s|s121377b|121377|file|local|vector|||0||
@@ -176,8 +120,6 @@ perc_low_income|stem|33d0df8153c30efd|51fdfc7f1bbfc03d|852091f406159efb|22789528
 perc_u16lone_family|stem|474895d5cb99aee9|b798d53584e2d0b4|852091f406159efb|135469786||t20776.7093840302s|s989b|989|qs|local|vector|||0.016||
 perc_disabled|stem|82898091833e18de|dd92743a8bbd9f38|e4a684c45530be87|-1932596917||t20776.7104209996s|s942b|942|qs|local|vector|||0.078||
 ward|stem|0a7880e3faa91385|a8aab03dd73952c0|74565e52eb90fdc6|-1732235643||t20777.581022488s|s361b|361|qs|local|vector||ward_ae1b3c1ed9c5c275*ward_18a78223d124f254*ward_cf05f45cba3f71e4*ward_f844b64b5fa20edc*ward_74c0f3abe8fc3ca7*ward_49942f2ec01d105b*ward_fba06cd267365aec*ward_5aa849e05503e40f*ward_182d7eac0ce200cf*ward_8ccfcf8d5f754fc5*ward_af9c00b60107dd2a*ward_93077faac215b103*ward_03bc000b62c2c710*ward_78238f12f0d44444*ward_d7b3b522518b1599*ward_3a95e4ec38b5feec*ward_4e8a82ccbe00b4c3*ward_340b700fcce3673a*ward_6dddf3ec32ba91a3*ward_d6049b022f88d48b*ward_ce59d81d40b37ae3*ward_c8f8c80c14deb2f3*ward_0cc4315282d09006|5.86||
-dem_perc_low_income|stem|94842f1cc3782c52|bc47db470329ff74|852091f406159efb|1135120348||t20777.5855624715s|s926b|926|qs|local|vector|||0.078||
-dem_perc_u16lone_family|stem|9ab0eef454efde4f|5bf1fe46f095d4df|852091f406159efb|2012131733||t20777.5855624482s|s988b|988|qs|local|vector|||0.078||
 report_params_775abe4c654374c4|branch|8fb3d12d8fbcfd97|c452c86c5d51f700|2c530c1562a7fbd1|-1821204825||t20777.6391949264s|s233b|233|qs|local|vector|report_params||8.984||
 report_params_50cf3edf752bdd86|branch|f2761cf34e6b34b3|c452c86c5d51f700|2c530c1562a7fbd1|411647771||t20777.6391975926s|s227b|227|qs|local|vector|report_params||0.016||
 report_params_a4943f7c4c1135e5|branch|6151307c5593c74f|c452c86c5d51f700|2c530c1562a7fbd1|966007092||t20777.6391989416s|s237b|237|qs|local|vector|report_params||0||
@@ -281,29 +223,6 @@ life_expectancy_data|stem|8dda9f2e0b27e848|a1ae76489af9b4fa|6f8d38426d776b76|125
 datazone_population_file|stem|0153fd04ed62f2ed|6262bf1bea92852b|2c530c1562a7fbd1|592885620|data_import/sape-2024-22dz-data.xlsx|t20794.6350624274s|s9359013b|9359013|file|local|vector|||6.313||
 datazone_population_data|stem|d99effab4b2a2169|24194c5d606c3ca6|605ad71465269b55|-1440053905||t20794.7091368344s|s1450803b|1450803|qs|local|vector|||3.14||
 dz_level_populations|stem|264a1703f397c91b|76881a50eedc685b|3ce045b7aeb02ab7|1902787539||t20796.6613119398s|s2928b|2928|qs|local|vector|||0.016||
-access_healthy_hazards_table_775abe4c654374c4|branch|1bef53bf29a8686a|e5fcc7c635a92b3f|6a281d94cec04584|812286834||t20796.6792744575s|s4073b|4073|qs|local|list|access_healthy_hazards_table||9.266||
-access_healthy_hazards_table_bd7577d78f62d3a2|branch|4f1019dc60fb38c6|e5fcc7c635a92b3f|6a281d94cec04584|-851655345||t20796.6792740245s|s4101b|4101|qs|local|list|access_healthy_hazards_table||9.235||
-access_healthy_hazards_table_22880798a0916fd2|branch|e039a7b886b2fd0b|e5fcc7c635a92b3f|6a281d94cec04584|-2112631693||t20796.6792789553s|s4092b|4092|qs|local|list|access_healthy_hazards_table||0.343||
-access_healthy_hazards_table_9d06c08b35b3012f|branch|25fb2db03a0144a1|e5fcc7c635a92b3f|6a281d94cec04584|-1832587572||t20796.6792791553s|s4095b|4095|qs|local|list|access_healthy_hazards_table||0.344||
-access_healthy_hazards_table_50cf3edf752bdd86|branch|ed1ca48137a926fd|e5fcc7c635a92b3f|6a281d94cec04584|-680511673||t20796.6792839573s|s4087b|4087|qs|local|list|access_healthy_hazards_table||0.359||
-access_healthy_hazards_table_a4943f7c4c1135e5|branch|2849dcea3cf4661e|e5fcc7c635a92b3f|6a281d94cec04584|2043773240||t20796.6792842153s|s4095b|4095|qs|local|list|access_healthy_hazards_table||0.359||
-access_healthy_hazards_table_7def3a393ebbe061|branch|26a44eaee534dbad|e5fcc7c635a92b3f|6a281d94cec04584|2126536546||t20796.6792882735s|s4094b|4094|qs|local|list|access_healthy_hazards_table||0.312||
-access_healthy_hazards_table_a364bc4d68730f67|branch|2104e07a44ea0b73|e5fcc7c635a92b3f|6a281d94cec04584|1445395778||t20796.6792889283s|s4099b|4099|qs|local|list|access_healthy_hazards_table||0.344||
-access_healthy_hazards_table_0ffeaf9a3bf65ceb|branch|4777ece12ebb6db4|e5fcc7c635a92b3f|6a281d94cec04584|-1017748092||t20796.6792925542s|s4095b|4095|qs|local|list|access_healthy_hazards_table||0.328||
-access_healthy_hazards_table_bfdfc03525ba53fb|branch|ddec19cca26c2351|e5fcc7c635a92b3f|6a281d94cec04584|570062617||t20796.6792930957s|s4103b|4103|qs|local|list|access_healthy_hazards_table||0.312||
-access_healthy_hazards_table_fad6325b89140e3d|branch|eb23a961b333433d|e5fcc7c635a92b3f|6a281d94cec04584|-543440807||t20796.6792972531s|s4099b|4099|qs|local|list|access_healthy_hazards_table||0.344||
-access_healthy_hazards_table_551f7e233c6348e5|branch|981dcc2c5cab85c8|e5fcc7c635a92b3f|6a281d94cec04584|-629706891||t20796.679298007s|s4075b|4075|qs|local|list|access_healthy_hazards_table||0.344||
-access_healthy_hazards_table_a0809e9235c3fdc2|branch|293abe0696aebfd6|e5fcc7c635a92b3f|6a281d94cec04584|1188565809||t20796.6793019016s|s4104b|4104|qs|local|list|access_healthy_hazards_table||0.344||
-access_healthy_hazards_table_ecdf994ee1dc8b57|branch|fadfb720627a4fb4|e5fcc7c635a92b3f|6a281d94cec04584|-322785739||t20796.6793023085s|s4090b|4090|qs|local|list|access_healthy_hazards_table||0.328||
-access_healthy_hazards_table_962075445344cef2|branch|256411706f897492|e5fcc7c635a92b3f|6a281d94cec04584|-382976084||t20796.6793061402s|s4091b|4091|qs|local|list|access_healthy_hazards_table||0.312||
-access_healthy_hazards_table_596bee4b5b8c9353|branch|5e82494466ad463b|e5fcc7c635a92b3f|6a281d94cec04584|1021914426||t20796.6793065622s|s4082b|4082|qs|local|list|access_healthy_hazards_table||0.296||
-access_healthy_hazards_table_8079689a02063d7a|branch|d36c09dbf7390342|e5fcc7c635a92b3f|6a281d94cec04584|690257071||t20796.6793104684s|s4111b|4111|qs|local|list|access_healthy_hazards_table||0.281||
-access_healthy_hazards_table_ca095b8a72cbfeea|branch|b5b9bf2a92a4d48e|e5fcc7c635a92b3f|6a281d94cec04584|-969939090||t20796.6793106656s|s4076b|4076|qs|local|list|access_healthy_hazards_table||0.344||
-access_healthy_hazards_table_402e42324c03ced4|branch|9da4c510720d044c|e5fcc7c635a92b3f|6a281d94cec04584|352847352||t20796.6793147073s|s4085b|4085|qs|local|list|access_healthy_hazards_table||0.313||
-access_healthy_hazards_table_095b747205789211|branch|404331d42ee9b66f|e5fcc7c635a92b3f|6a281d94cec04584|1713025329||t20796.6793150068s|s4094b|4094|qs|local|list|access_healthy_hazards_table||0.297||
-access_healthy_hazards_table_aed209b0caa452b0|branch|b7f0c998a074cdbe|e5fcc7c635a92b3f|6a281d94cec04584|-1375464312||t20796.6793189557s|s4094b|4094|qs|local|list|access_healthy_hazards_table||0.297||
-access_healthy_hazards_table_550d4d25c63216d5|branch|f2f389ad4dc39603|e5fcc7c635a92b3f|6a281d94cec04584|-320323674||t20796.6793205627s|s4109b|4109|qs|local|list|access_healthy_hazards_table||0.281||
-access_healthy_hazards_table_c0e2857b532309a9|branch|6e98b0d478ffc690|e5fcc7c635a92b3f|6a281d94cec04584|-1201827154||t20796.6793647055s|s4093b|4093|qs|local|list|access_healthy_hazards_table||6.375||
 access_healthy_hazards_table|pattern|ff50dd3cd05e8954|e5fcc7c635a92b3f||652537911||||94137|qs|local|list||access_healthy_hazards_table_775abe4c654374c4*access_healthy_hazards_table_bd7577d78f62d3a2*access_healthy_hazards_table_9d06c08b35b3012f*access_healthy_hazards_table_22880798a0916fd2*access_healthy_hazards_table_50cf3edf752bdd86*access_healthy_hazards_table_a4943f7c4c1135e5*access_healthy_hazards_table_c0e2857b532309a9*access_healthy_hazards_table_7def3a393ebbe061*access_healthy_hazards_table_a364bc4d68730f67*access_healthy_hazards_table_0ffeaf9a3bf65ceb*access_healthy_hazards_table_bfdfc03525ba53fb*access_healthy_hazards_table_fad6325b89140e3d*access_healthy_hazards_table_551f7e233c6348e5*access_healthy_hazards_table_a0809e9235c3fdc2*access_healthy_hazards_table_ecdf994ee1dc8b57*access_healthy_hazards_table_962075445344cef2*access_healthy_hazards_table_596bee4b5b8c9353*access_healthy_hazards_table_ca095b8a72cbfeea*access_healthy_hazards_table_8079689a02063d7a*access_healthy_hazards_table_402e42324c03ced4*access_healthy_hazards_table_095b747205789211*access_healthy_hazards_table_aed209b0caa452b0*access_healthy_hazards_table_550d4d25c63216d5|31.358||
 datazone11_population_file|stem|e3189b8dd2b91464|a0f0d89a43960612|2c530c1562a7fbd1|-1271684775|data_import/sape-2022-11dz-corrected.xlsx|t20776.545349097s|s9220475b|9220475|file|local|vector|||7.5||
 datazone11_population_data|stem|eb66f00a59136f44|6535ade7ceb11708|4f1973bc061ea3d5|132477838||t20796.6954758597s|s150737b|150737|qs|local|vector|||2.219||
@@ -313,16 +232,10 @@ population_data|object|981f2e1e60c3f0e9
 census_ethnicity_data|object|ffbfbc346befc0e0
 healthy_hazard_stats|stem|173adb101a2869b3|60bd83ffe27bd9a1|2915cc5be762c5d2|-1934517473||t20796.7245708587s|s1459b|1459|qs|local|vector|||0.047||
 life_expectancy_stats|stem|dcbdc4eca2eb0abf|ece007a0750e2952|7cb8b84b657f55fc|1387832974||t20796.724657368s|s1062b|1062|qs|local|vector|||0.047||
-dem_perc_disabled|stem|652c408aa5c947f6|dd92743a8bbd9f38|6da38da9afa62029|1255323429||t20798.4305642669s|s941b|941|qs|local|vector|||0.156||
-dem_perc_unemployed|stem|a19cf637bd742e98|3b18992991cb2855|b226ba24ae2a0d0d|819759363||t20798.4305661433s|s937b|937|qs|local|vector|||0.265||
-dem_perc_non_white_ethn|stem|771de6322e6a42c4|8788c2b4565815b1|3cf6d6626241beb3|-2013197480||t20798.4305758338s|s955b|955|qs|local|vector|||0.312||
-dem_perc_limited_english|stem|f91c7d3d4f33e0b0|ce66618cb1715537|a78983f77cc1132e|62772278||t20798.4305766289s|s955b|955|qs|local|vector|||0.156||
-health_bad_health|stem|d652b55648049b40|118f816f4122974a|130624a8053054df|447699771||t20798.4306237883s|s959b|959|qs|local|vector|||0.094||
 ward_report_calton|stem|55a4b56bfd6d127c|4a1ce5e739a516e2|1a64b268e1d25e45|-1642690616|qmd/ward_template.docx*qmd/ward_template.qmd|t20801.4384647575s|s257876b|257876|file|local|vector|||51.687||
 dem_table|object|d2b76cf7d521f7c1
 idx|object|0c0522beb9e90953
 params|object|53c58d221104e606
-.Random.seed|object|1f0b6f21ed560461
 save_area_use_plots_tiff_7bb26b020af21fab|branch|bc0aaaf1ce0cf9bb|f2bd756dc2988123|260c90ffefcfe9e0|1623572483|graphs/tiff/greaterPollok_vdl_grn.tiff|t20801.4568252659s|s5781478b|5781478|file|local|vector|save_area_use_plots_tiff||8.938||
 save_area_use_plots_tiff_3c4dc13c466f234d|branch|1bf152a32d9a539b|f2bd756dc2988123|930b2c03fcaa8623|1583405596|graphs/tiff/newlandsAuldburn_vdl_grn.tiff|t20801.4568632912s|s7210706b|7210706|file|local|vector|save_area_use_plots_tiff||2.125||
 save_area_use_plots_tiff_7f722aaf83e0e117|branch|864d6c8048808b27|f2bd756dc2988123|80f1171ad408ada8|272843619|graphs/tiff/cardonald_vdl_grn.tiff|t20801.4569009418s|s7886392b|7886392|file|local|vector|save_area_use_plots_tiff||2.015||
@@ -349,30 +262,6 @@ save_area_use_plots_tiff_7ad24b1a27cc13d4|branch|d48385ee8f7c0351|f2bd756dc29881
 save_area_use_plots_tiff|pattern|7ec2bfd4546be546|f2bd756dc2988123||1769224066||||175134310|file|local|vector||save_area_use_plots_tiff_7bb26b020af21fab*save_area_use_plots_tiff_3c4dc13c466f234d*save_area_use_plots_tiff_7f722aaf83e0e117*save_area_use_plots_tiff_66044c174300efb9*save_area_use_plots_tiff_edcaa360ac77d033*save_area_use_plots_tiff_fccd26a3f76bfdb1*save_area_use_plots_tiff_ee9041a1534a45c8*save_area_use_plots_tiff_33b0b83660cf64f8*save_area_use_plots_tiff_f7daab76fe5f4ccd*save_area_use_plots_tiff_2a9dab9d359bb1b2*save_area_use_plots_tiff_2466f80d1de90dce*save_area_use_plots_tiff_c39f58112bb109db*save_area_use_plots_tiff_e19ae16c0361895b*save_area_use_plots_tiff_fcc7bc8e1f4aaebb*save_area_use_plots_tiff_0aaff94eea0c6521*save_area_use_plots_tiff_a976f09b05abcba2*save_area_use_plots_tiff_2c23128c39d5e7e6*save_area_use_plots_tiff_505c86ae559c33ce*save_area_use_plots_tiff_77561840793b8158*save_area_use_plots_tiff_385c2e58ac504f45*save_area_use_plots_tiff_4241f402bfa5dd9a*save_area_use_plots_tiff_b0a7c3fee4be5b51*save_area_use_plots_tiff_7ad24b1a27cc13d4|61.235||
 heat_areas_file|stem|8b61caf20653487a|4b1d28d5b1ce3176|2c530c1562a7fbd1|1415734798|data_import/ExportedData/simd_20_and_heat_45shp.gpkg|t20784.556270854s|s819200b|819200|file|local|vector|||4.5||
 heat_areas_data|stem|63f233a69230ddeb|5ece4ddb03286a93|e5cb0ee7d5b066e3|1131963292||t20801.5514371073s|s274571b|274571|qs|local|vector|||0.063||
-ward_demographic_table_bd7577d78f62d3a2|branch|4563ffadb419fdb1|54b6b9a79f389ffd|f64240acee9fb059|512324058||t20801.7055635866s|s3291b|3291|qs|local|list|ward_demographic_table||10.718||
-ward_demographic_table_775abe4c654374c4|branch|cf0e64c8094520e1|54b6b9a79f389ffd|f64240acee9fb059|833147428||t20801.7055636445s|s3296b|3296|qs|local|list|ward_demographic_table||10.89||
-ward_demographic_table_50cf3edf752bdd86|branch|3b95b30313ace149|54b6b9a79f389ffd|f64240acee9fb059|503465193||t20801.705588984s|s3296b|3296|qs|local|list|ward_demographic_table||1.922||
-ward_demographic_table_a4943f7c4c1135e5|branch|51c6e163c15696d8|54b6b9a79f389ffd|f64240acee9fb059|-1423085568||t20801.7055901912s|s3300b|3300|qs|local|list|ward_demographic_table||1.937||
-ward_demographic_table_c0e2857b532309a9|branch|6188fb65419438c0|54b6b9a79f389ffd|f64240acee9fb059|910696505||t20801.7056126833s|s3294b|3294|qs|local|list|ward_demographic_table||1.734||
-ward_demographic_table_7def3a393ebbe061|branch|1c3be33154681a10|54b6b9a79f389ffd|f64240acee9fb059|1888629664||t20801.7056130629s|s3309b|3309|qs|local|list|ward_demographic_table||1.734||
-ward_demographic_table_a364bc4d68730f67|branch|8a03861257d7f072|54b6b9a79f389ffd|f64240acee9fb059|-939846253||t20801.7056277771s|s3292b|3292|qs|local|list|ward_demographic_table||1.234||
-ward_demographic_table_0ffeaf9a3bf65ceb|branch|e0412fb36e3153cc|54b6b9a79f389ffd|f64240acee9fb059|1008142382||t20801.7056279044s|s3302b|3302|qs|local|list|ward_demographic_table||1.219||
-ward_demographic_table_bfdfc03525ba53fb|branch|013c4657c3505ebd|54b6b9a79f389ffd|f64240acee9fb059|1024135498||t20801.7056445585s|s3318b|3318|qs|local|list|ward_demographic_table||1.297||
-ward_demographic_table_fad6325b89140e3d|branch|dc75beb09ee4046b|54b6b9a79f389ffd|f64240acee9fb059|-1253687555||t20801.7056447522s|s3312b|3312|qs|local|list|ward_demographic_table||1.297||
-ward_demographic_table_9d06c08b35b3012f|branch|4da7e3f15c4cd910|54b6b9a79f389ffd|f64240acee9fb059|-1126012002||t20801.7056590128s|s3300b|3300|qs|local|list|ward_demographic_table||18.985||
-ward_demographic_table_551f7e233c6348e5|branch|068cf191288b5d10|54b6b9a79f389ffd|f64240acee9fb059|-699773693||t20801.7056627671s|s3313b|3313|qs|local|list|ward_demographic_table||1.5||
-ward_demographic_table_a0809e9235c3fdc2|branch|78b45f68a05f55a2|54b6b9a79f389ffd|f64240acee9fb059|1701455356||t20801.7056627787s|s3290b|3290|qs|local|list|ward_demographic_table||1.469||
-ward_demographic_table_ecdf994ee1dc8b57|branch|5ad4cbc8a218fa90|54b6b9a79f389ffd|f64240acee9fb059|36830913||t20801.7056755347s|s3284b|3284|qs|local|list|ward_demographic_table||1.218||
-ward_demographic_table_962075445344cef2|branch|703c1315c2477b7d|54b6b9a79f389ffd|f64240acee9fb059|980414905||t20801.7056774725s|s3293b|3293|qs|local|list|ward_demographic_table||1.218||
-ward_demographic_table_596bee4b5b8c9353|branch|8d2c7146a59f8860|54b6b9a79f389ffd|f64240acee9fb059|-1264082645||t20801.705677659s|s3298b|3298|qs|local|list|ward_demographic_table||1.203||
-ward_demographic_table_ca095b8a72cbfeea|branch|d350df9cf2eb90ae|54b6b9a79f389ffd|f64240acee9fb059|897299805||t20801.7056885491s|s3300b|3300|qs|local|list|ward_demographic_table||1.062||
-ward_demographic_table_8079689a02063d7a|branch|2eaf04997ea29b0b|54b6b9a79f389ffd|f64240acee9fb059|1157699752||t20801.7056906859s|s3298b|3298|qs|local|list|ward_demographic_table||1.094||
-ward_demographic_table_402e42324c03ced4|branch|79a51a64f1d8a844|54b6b9a79f389ffd|f64240acee9fb059|-605453506||t20801.7056910372s|s3285b|3285|qs|local|list|ward_demographic_table||1.109||
-ward_demographic_table_095b747205789211|branch|86d327dd3074edce|54b6b9a79f389ffd|f64240acee9fb059|-216796593||t20801.7057029719s|s3288b|3288|qs|local|list|ward_demographic_table||1.187||
-ward_demographic_table_aed209b0caa452b0|branch|911f44c6eb2f23de|54b6b9a79f389ffd|f64240acee9fb059|-2135127042||t20801.7057058328s|s3309b|3309|qs|local|list|ward_demographic_table||1.25||
-ward_demographic_table_550d4d25c63216d5|branch|c6b9640da1e7a27a|54b6b9a79f389ffd|f64240acee9fb059|843808575||t20801.7057065187s|s3301b|3301|qs|local|list|ward_demographic_table||1.281||
-ward_demographic_table_22880798a0916fd2|branch|8c9baa6c63dfc981|54b6b9a79f389ffd|f64240acee9fb059|1310348246||t20801.7057450208s|s3292b|3292|qs|local|list|ward_demographic_table||17.25||
-ward_demographic_table|pattern|5a7d56058b6ad1c4|54b6b9a79f389ffd||-575778541||||75861|qs|local|list||ward_demographic_table_775abe4c654374c4*ward_demographic_table_bd7577d78f62d3a2*ward_demographic_table_9d06c08b35b3012f*ward_demographic_table_22880798a0916fd2*ward_demographic_table_50cf3edf752bdd86*ward_demographic_table_a4943f7c4c1135e5*ward_demographic_table_c0e2857b532309a9*ward_demographic_table_7def3a393ebbe061*ward_demographic_table_a364bc4d68730f67*ward_demographic_table_0ffeaf9a3bf65ceb*ward_demographic_table_bfdfc03525ba53fb*ward_demographic_table_fad6325b89140e3d*ward_demographic_table_551f7e233c6348e5*ward_demographic_table_a0809e9235c3fdc2*ward_demographic_table_ecdf994ee1dc8b57*ward_demographic_table_962075445344cef2*ward_demographic_table_596bee4b5b8c9353*ward_demographic_table_ca095b8a72cbfeea*ward_demographic_table_8079689a02063d7a*ward_demographic_table_402e42324c03ced4*ward_demographic_table_095b747205789211*ward_demographic_table_aed209b0caa452b0*ward_demographic_table_550d4d25c63216d5|83.808||
 ward_report_params|stem|f52b1d2d693fa798|09271e515be5d52a|9bdbbd18d2c259d6|-616038260||t20801.8145063753s|s748b|748|qs|local|group||ward_report_params_255de9690637cc00*ward_report_params_c28db7afd79f3810*ward_report_params_f213dc4ef86f1605*ward_report_params_2a89921eb32fdea1*ward_report_params_d14d4a491f966c20*ward_report_params_0ffaf526dcd9311c*ward_report_params_44a168da820d236d*ward_report_params_276600e1c4141459*ward_report_params_e7b0739634aa53e0*ward_report_params_3eff1cb3c863cb54*ward_report_params_05807f4b968bf02f*ward_report_params_d259a7e4b7eed6ca*ward_report_params_9dd12a440db48f75*ward_report_params_8b75b5f144707b58*ward_report_params_c29785a844f6fd79*ward_report_params_c9903a8fb8f38abe*ward_report_params_eabc887e78716861*ward_report_params_bf2e235dfb306581*ward_report_params_3e8b1eda0007e538*ward_report_params_fe7066d67d8ceb3f*ward_report_params_326c48c3d03696fb*ward_report_params_6090675be7612e2f*ward_report_params_ecbc0b0ab5a562cf|0.234||
 ward_level_populations|stem|8c46af57e10057c6|1a57fe4f298ea233|d22dc319af6797c5|1149478973||t20802.4271437678s|s668b|668|qs|local|vector|||0.047||
 ward_base_graphs_9d06c08b35b3012f|branch|6309522e44993580|e65406e7d4f76fc0|88ac2583545ba40a|-1847752498||t20802.4373797257s|s3544701b|3544701|qs|local|list|ward_base_graphs||14.671||
@@ -496,22 +385,6 @@ save_area_use_plots_png_b0a7c3fee4be5b51|branch|2cb86196f7470b3a|3e678944f8f712d
 save_area_use_plots_png_7ad24b1a27cc13d4|branch|ecbe39dd86d10cbd|3e678944f8f712da|779c7947aa0b2b03|214799685|graphs/png/drumchapelAnniesland_vdl_grn.png|t20802.444031943s|s1747254b|1747254|file|local|vector|save_area_use_plots_png||4.734||
 save_area_use_plots_png|pattern|0fd0702f7417fbe3|3e678944f8f712da||508743956||||39635008|file|local|vector||save_area_use_plots_png_7bb26b020af21fab*save_area_use_plots_png_3c4dc13c466f234d*save_area_use_plots_png_7f722aaf83e0e117*save_area_use_plots_png_66044c174300efb9*save_area_use_plots_png_edcaa360ac77d033*save_area_use_plots_png_fccd26a3f76bfdb1*save_area_use_plots_png_ee9041a1534a45c8*save_area_use_plots_png_33b0b83660cf64f8*save_area_use_plots_png_f7daab76fe5f4ccd*save_area_use_plots_png_2a9dab9d359bb1b2*save_area_use_plots_png_2466f80d1de90dce*save_area_use_plots_png_c39f58112bb109db*save_area_use_plots_png_e19ae16c0361895b*save_area_use_plots_png_fcc7bc8e1f4aaebb*save_area_use_plots_png_0aaff94eea0c6521*save_area_use_plots_png_a976f09b05abcba2*save_area_use_plots_png_2c23128c39d5e7e6*save_area_use_plots_png_505c86ae559c33ce*save_area_use_plots_png_77561840793b8158*save_area_use_plots_png_385c2e58ac504f45*save_area_use_plots_png_4241f402bfa5dd9a*save_area_use_plots_png_b0a7c3fee4be5b51*save_area_use_plots_png_7ad24b1a27cc13d4|192.626||
 references_bib|stem|9cde9a8ceafe74bf|13c762d874e18104|2c530c1562a7fbd1|-935400304|qmd/references.bib|t20802.4231400268s|s6402b|6402|file|local|vector|||14.532||
-data_sources|stem|ad3aefee8913f86d|b6778f9783c1132f|2c530c1562a7fbd1|1456474924|qmd/data_sources.docx*qmd/data_sources.qmd*qmd/references.bib|t20802.501168739s|s28732b|28732|file|local|vector|||21.718||
-print_perc|function|00a6fa438d164bb4
-add_flood|function|588b2083ef11c711
-health_life_expectancy_2011_stats|function|13644f1bcd56f042
-graph_ward_health_stats|function|b1c0e22a4a4ffdb5
-glasgow_wards_and_codes|object|2bf6be2c6355a132
-add_vacant_derelict_land|function|e665073588292bea
-collate_health_stats|function|7895610b768c0925
-ward_ahah_stats|function|c388b314050f574d
-add_greenspace|function|612fac2830274ea5
-add_heat|function|01e8d8d87ae03f5a
-map_vacant_derelict_land|function|74caa71806e30ea2
-census_lookup|object|0db53774e3928f5b
-summarise_census_data_by_ward|function|76e759284d124761
-map_ward_base|function|f2187372c5304104
-collated_health_stats|stem|a52cd8410c4398a7|1839d79603218eff|b4d9c0abbb22be15|2046573555||t20802.5798689217s|s5006b|5006|qs|local|vector|||0.171||
 health_outcomes_graph_775abe4c654374c4|branch|65e8d1aa6971afda|bd77d442e6fc17fe|763f8b772fdc1a42|-2088261191||t20802.5799011462s|s222139b|222139|qs|local|list|health_outcomes_graph||0.235||
 health_outcomes_graph_bd7577d78f62d3a2|branch|be8aec7f01a0e3cf|bd77d442e6fc17fe|763f8b772fdc1a42|-1729217602||t20802.5799073628s|s222563b|222563|qs|local|list|health_outcomes_graph||0.344||
 health_outcomes_graph_9d06c08b35b3012f|branch|a6476799b270685a|bd77d442e6fc17fe|763f8b772fdc1a42|-1836952139||t20802.5799136922s|s222447b|222447|qs|local|list|health_outcomes_graph||0.375||
@@ -560,27 +433,375 @@ save_health_plots_png_fd6fecbbca0948e0|branch|a05a3cb9c70c47e0|c6e4cc85dd0358d7|
 save_health_plots_png_911c66b6cc054d54|branch|dd5c39731a5c5e75|c6e4cc85dd0358d7|a4a3f3f33a8f7752|379228959|graphs/png/garscaddenScotstounhill_health.png|t20802.580304013s|s252317b|252317|file|local|vector|save_health_plots_png||1.5||
 save_health_plots_png_0d6044678adef708|branch|3c47162625d49d11|c6e4cc85dd0358d7|7571e55647b92449|1863440572|graphs/png/drumchapelAnniesland_health.png|t20802.5803128442s|s254069b|254069|file|local|vector|save_health_plots_png||1.437||
 save_health_plots_png|pattern|f7f97a1623c5d0bd|c6e4cc85dd0358d7||1453319803||||5734922|file|local|vector||save_health_plots_png_a1743dcb87cdacf1*save_health_plots_png_a93770d309b73d15*save_health_plots_png_506f9d91a8ee5a99*save_health_plots_png_d8415f0aa35eefab*save_health_plots_png_4a6e1a18bb8a9802*save_health_plots_png_234bf9ed8f2eed21*save_health_plots_png_5540c995d3c985cc*save_health_plots_png_71b0f6ccaf45b6ed*save_health_plots_png_3f384a4d60aed7ba*save_health_plots_png_5a3e56999c527a44*save_health_plots_png_825d2904219a6dd3*save_health_plots_png_47011b71773020ba*save_health_plots_png_60b29de6e43335a9*save_health_plots_png_5e27d1a119190ab7*save_health_plots_png_0efaf131baf2c546*save_health_plots_png_4a36fe96badc3a6a*save_health_plots_png_d2763450d2c4eb0b*save_health_plots_png_8ffd9d438844fc9b*save_health_plots_png_f364a6c93da95c6c*save_health_plots_png_bf717d1e6e5667b0*save_health_plots_png_fd6fecbbca0948e0*save_health_plots_png_911c66b6cc054d54*save_health_plots_png_0d6044678adef708|116.018||
-ward_report_5272593debfe9cfd|branch|a470390913dbc55e|c255245875a14bde|e244c049840631cd|1281160627|qmd/ward_reports/cardonald.docx*qmd/ward_template_static.qmd|t20802.5809318114s|s3813189b|3813189|file|local|vector|ward_report||52.656||
-ward_report_70f46956ba904f4f|branch|3057a563ff7b3d15|c255245875a14bde|e244c049840631cd|-360892619|qmd/ward_reports/govan.docx*qmd/ward_template_static.qmd|t20802.5809406444s|s5346388b|5346388|file|local|vector|ward_report||52.781||
-ward_report_96e23b95de786f9c|branch|bbf5daecc8c6089a|c255245875a14bde|e244c049840631cd|1980863269|qmd/ward_reports/pollokshields.docx*qmd/ward_template_static.qmd|t20802.5809415569s|s4356235b|4356235|file|local|vector|ward_report||52.297||
-ward_report_edd0483b114f3b5c|branch|382c9c5e6684934d|c255245875a14bde|e244c049840631cd|-131595949|qmd/ward_reports/newlands_auldburn.docx*qmd/ward_template_static.qmd|t20802.5809365182s|s3887451b|3887451|file|local|vector|ward_report||53.218||
-ward_report_21c2d1ee9d9f4884|branch|783cea778998fe64|c255245875a14bde|e244c049840631cd|1496883836|qmd/ward_reports/greater_pollok.docx*qmd/ward_template_static.qmd|t20802.5809330723s|s3075115b|3075115|file|local|vector|ward_report||53.297||
-ward_report_25e1808b2d160ae7|branch|b0b86a195f7590cf|c255245875a14bde|e244c049840631cd|13292832|qmd/ward_reports/southside_central.docx*qmd/ward_template_static.qmd|t20802.5809520741s|s3452101b|3452101|file|local|vector|ward_report||50.485||
-ward_report_4f4eb05687ec932d|branch|e87201adc4a9d7da|c255245875a14bde|e244c049840631cd|1180942881|qmd/ward_reports/linn.docx*qmd/ward_template_static.qmd|t20802.5814681785s|s3116155b|3116155|file|local|vector|ward_report||44.953||
-ward_report_71406e785f981801|branch|b65661f227f7472e|c255245875a14bde|e244c049840631cd|-2088879402|qmd/ward_reports/calton.docx*qmd/ward_template_static.qmd|t20802.5814933826s|s3755794b|3755794|file|local|vector|ward_report||46.891||
-ward_report_bcb0140fceb6f8b6|branch|912780fbd6270992|c255245875a14bde|e244c049840631cd|1633479360|qmd/ward_reports/shettleston.docx*qmd/ward_template_static.qmd|t20802.5815247532s|s3460853b|3460853|file|local|vector|ward_report||49.328||
-ward_report_00e432500701376f|branch|6e33f77bf9a2fe44|c255245875a14bde|e244c049840631cd|-407351092|qmd/ward_reports/langside.docx*qmd/ward_template_static.qmd|t20802.5815298484s|s3631172b|3631172|file|local|vector|ward_report||50.953||
-ward_report_7c6b41e5aacbe018|branch|0a8120a382dfd2be|c255245875a14bde|e244c049840631cd|1939016434|qmd/ward_reports/baillieston.docx*qmd/ward_template_static.qmd|t20802.5815541833s|s3446419b|3446419|file|local|vector|ward_report||51.313||
-ward_report_80946101173cc906|branch|3c20fae5c30dcc09|c255245875a14bde|e244c049840631cd|-1559950196|qmd/ward_reports/north_east.docx*qmd/ward_template_static.qmd|t20802.5815574476s|s4470188b|4470188|file|local|vector|ward_report||50.547||
-ward_report_1d87b5fd7239bf40|branch|7ccf7945423c8284|c255245875a14bde|e244c049840631cd|-1829961076|qmd/ward_reports/east_centre.docx*qmd/ward_template_static.qmd|t20802.582024118s|s4117257b|4117257|file|local|vector|ward_report||47.093||
-ward_report_c18c1539ac2c2cf8|branch|76ad7492506236aa|c255245875a14bde|e244c049840631cd|1233771358|qmd/ward_reports/springburn_robroyston.docx*qmd/ward_template_static.qmd|t20802.5820782992s|s3418791b|3418791|file|local|vector|ward_report||48.563||
-ward_report_48064b03de01e0bb|branch|d2793f8c0ceae090|c255245875a14bde|e244c049840631cd|-494843380|qmd/ward_reports/dennistoun.docx*qmd/ward_template_static.qmd|t20802.5821187314s|s2951271b|2951271|file|local|vector|ward_report||48.922||
-ward_report_283a832db31d4f5e|branch|d48a843a85fa08ea|c255245875a14bde|e244c049840631cd|124109660|qmd/ward_reports/canal.docx*qmd/ward_template_static.qmd|t20802.5821341122s|s2590114b|2590114|file|local|vector|ward_report||51.328||
-ward_report_a75cd9a29c2979ee|branch|542efda1a793773c|c255245875a14bde|e244c049840631cd|757551269|qmd/ward_reports/hillhead.docx*qmd/ward_template_static.qmd|t20802.5821380399s|s3196821b|3196821|file|local|vector|ward_report||48.078||
-ward_report_d8eaa08ee81d22a9|branch|96a913848f255097|c255245875a14bde|e244c049840631cd|-445762139|qmd/ward_reports/anderston_city_yorkhill.docx*qmd/ward_template_static.qmd|t20802.5822157013s|s5116441b|5116441|file|local|vector|ward_report||56.219||
-ward_report_39ce3ffde3fdc155|branch|7b498015a79bb8da|c255245875a14bde|e244c049840631cd|-598035090|qmd/ward_reports/maryhill.docx*qmd/ward_template_static.qmd|t20802.5858009266s|s2648519b|2648519|file|local|vector|ward_report||327.985||
-ward_report_16dba2d706affafc|branch|47c6ba18d94a34c5|c255245875a14bde|e244c049840631cd|-2122238281|qmd/ward_reports/partick_east_kelvindale.docx*qmd/ward_template_static.qmd|t20802.5858761966s|s2671524b|2671524|file|local|vector|ward_report||327||
-ward_report_03d1d2242f4a08f9|branch|c928b5723374ea89|c255245875a14bde|e244c049840631cd|21627129|qmd/ward_reports/garscadden_scotstounhill.docx*qmd/ward_template_static.qmd|t20802.5859427182s|s3399137b|3399137|file|local|vector|ward_report||328.156||
-ward_report_1c76239f1d06461f|branch|c92581c3e8d0c961|c255245875a14bde|e244c049840631cd|1913395582|qmd/ward_reports/victoria_park.docx*qmd/ward_template_static.qmd|t20802.5859482501s|s2836250b|2836250|file|local|vector|ward_report||329.375||
-ward_report_2aacc547ace0089d|branch|fd8ba5097e4b672d|c255245875a14bde|e244c049840631cd|-916591320|qmd/ward_reports/drumchapel_anniesland.docx*qmd/ward_template_static.qmd|t20802.5859524534s|s3555876b|3555876|file|local|vector|ward_report||328.047||
-ward_report|pattern|cb10e10b43371196|c255245875a14bde||-845573663||||82313061|file|local|vector||ward_report_21c2d1ee9d9f4884*ward_report_edd0483b114f3b5c*ward_report_5272593debfe9cfd*ward_report_70f46956ba904f4f*ward_report_96e23b95de786f9c*ward_report_25e1808b2d160ae7*ward_report_00e432500701376f*ward_report_4f4eb05687ec932d*ward_report_71406e785f981801*ward_report_bcb0140fceb6f8b6*ward_report_7c6b41e5aacbe018*ward_report_80946101173cc906*ward_report_1d87b5fd7239bf40*ward_report_c18c1539ac2c2cf8*ward_report_283a832db31d4f5e*ward_report_48064b03de01e0bb*ward_report_d8eaa08ee81d22a9*ward_report_a75cd9a29c2979ee*ward_report_39ce3ffde3fdc155*ward_report_16dba2d706affafc*ward_report_1c76239f1d06461f*ward_report_03d1d2242f4a08f9*ward_report_2aacc547ace0089d|2549.485||
+poi_counts_file|stem|cb43d72c50e3a91c|b3de57a7f94f42f3|2c530c1562a7fbd1|-1666989343|data_import/POIsinWardRawCounts.csv|t20804.4692564421s|s698b|698|file|local|vector|||25.047||
+broadband_file|stem|24357e0592c45e36|4b2c540d7b221266|2c530c1562a7fbd1|767188043|data_import/202607_fixed_oa_coverage_r1.csv|t20804.4692707492s|s27142031b|27142031|file|local|vector|||0||
+oa_lookup_file|stem|57ea84d0e3bfc91a|dd9a309c0ff0faf4|2c530c1562a7fbd1|1597701425|data_import/OA22_DZ22_IZ22.csv|t20804.4692716882s|s1437269b|1437269|file|local|vector|||0||
+poi_counts_data|stem|a0cac61dca58b7ba|ab43b1c516ab22b0|d9bc71b729c3f035|719048742||t20805.472166717s|s662b|662|qs|local|vector|||0.031||
+broadband_data|stem|2a2adcafebd29ac7|796da8e5cad84d5e|5892b45712d9a507|1088308796||t20805.4725079895s|s4989083b|4989083|qs|local|vector|||28.5||
+oa_lookup|stem|cd2c2b2d932f8fcf|746dfa797e19614a|d794b00d7542f1b0|277278472||t20805.4725165224s|s141091b|141091|qs|local|vector|||0.422||
+data_sources|stem|7d5c76be24729c76|b6778f9783c1132f|2c530c1562a7fbd1|1456474924|qmd/data_sources.docx*qmd/data_sources.qmd*qmd/references.bib|t20805.4725380094s|s30558b|30558|file|local|vector|||55.218||
+ward_profile_references|stem|fdf6a051203871cb|d494b944c5a42047|2c530c1562a7fbd1|227555022|qmd/ward_profile_references.docx*qmd/ward_profile_references.qmd*qmd/references.bib|t20805.4727015828s|s28870b|28870|file|local|vector|||45.297||
+broadband_stats|stem|d7fa784578ab6c2b|b3cca7ccb0d6fb63|ff9638b748572aa4|-304907878||t20805.4729049095s|s1008b|1008|qs|local|vector|||0.563||
+health_profile_graph_775abe4c654374c4|branch|27a837c06ce8b44d|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|1689071013||t20805.47306937s|s226730b|226730|qs|local|list|health_profile_graph||1.25||
+access_healthy_hazards_table_bd7577d78f62d3a2|branch|4f1019dc60fb38c6|86a3749efef063c5|6a281d94cec04584|-851655345||t20805.4732237621s|s4101b|4101|qs|local|list|access_healthy_hazards_table||13.078||
+access_healthy_hazards_table_22880798a0916fd2|branch|e039a7b886b2fd0b|86a3749efef063c5|6a281d94cec04584|-2112631693||t20805.4732256424s|s4092b|4092|qs|local|list|access_healthy_hazards_table||42.438||
+access_healthy_hazards_table_775abe4c654374c4|branch|1bef53bf29a8686a|86a3749efef063c5|6a281d94cec04584|812286834||t20805.4732257339s|s4073b|4073|qs|local|list|access_healthy_hazards_table||44.953||
+ward_broadband_table_775abe4c654374c4|branch|5e603f48be7b4df2|213a654a6bf8a4fd|5ea4d208ef5f42b1|-796952613||t20805.4732277855s|s2777b|2777|qs|local|list|ward_broadband_table||27.5||
+access_healthy_hazards_table_9d06c08b35b3012f|branch|25fb2db03a0144a1|86a3749efef063c5|6a281d94cec04584|-1832587572||t20805.4732302676s|s4095b|4095|qs|local|list|access_healthy_hazards_table||42.515||
+access_healthy_hazards_table_50cf3edf752bdd86|branch|ed1ca48137a926fd|86a3749efef063c5|6a281d94cec04584|-680511673||t20805.4732382642s|s4087b|4087|qs|local|list|access_healthy_hazards_table||0.828||
+access_healthy_hazards_table_c0e2857b532309a9|branch|6e98b0d478ffc690|86a3749efef063c5|6a281d94cec04584|-1201827154||t20805.4732422168s|s4093b|4093|qs|local|list|access_healthy_hazards_table||0.64||
+access_healthy_hazards_table_7def3a393ebbe061|branch|26a44eaee534dbad|86a3749efef063c5|6a281d94cec04584|2126536546||t20805.4732449024s|s4094b|4094|qs|local|list|access_healthy_hazards_table||0.5||
+access_healthy_hazards_table_a4943f7c4c1135e5|branch|2849dcea3cf4661e|86a3749efef063c5|6a281d94cec04584|2043773240||t20805.4732463623s|s4095b|4095|qs|local|list|access_healthy_hazards_table||1.391||
+access_healthy_hazards_table_bfdfc03525ba53fb|branch|ddec19cca26c2351|86a3749efef063c5|6a281d94cec04584|570062617||t20805.4732666665s|s4103b|4103|qs|local|list|access_healthy_hazards_table||0.688||
+access_healthy_hazards_table_a364bc4d68730f67|branch|2104e07a44ea0b73|86a3749efef063c5|6a281d94cec04584|1445395778||t20805.4732688469s|s4099b|4099|qs|local|list|access_healthy_hazards_table||2.125||
+access_healthy_hazards_table_0ffeaf9a3bf65ceb|branch|4777ece12ebb6db4|86a3749efef063c5|6a281d94cec04584|-1017748092||t20805.4732760402s|s4095b|4095|qs|local|list|access_healthy_hazards_table||2.25||
+access_healthy_hazards_table_fad6325b89140e3d|branch|eb23a961b333433d|86a3749efef063c5|6a281d94cec04584|-543440807||t20805.4732780358s|s4099b|4099|qs|local|list|access_healthy_hazards_table||1.047||
+access_healthy_hazards_table_551f7e233c6348e5|branch|981dcc2c5cab85c8|86a3749efef063c5|6a281d94cec04584|-629706891||t20805.4732801133s|s4075b|4075|qs|local|list|access_healthy_hazards_table||0.89||
+access_healthy_hazards_table_a0809e9235c3fdc2|branch|293abe0696aebfd6|86a3749efef063c5|6a281d94cec04584|1188565809||t20805.4732831425s|s4104b|4104|qs|local|list|access_healthy_hazards_table||0.844||
+access_healthy_hazards_table_ecdf994ee1dc8b57|branch|fadfb720627a4fb4|86a3749efef063c5|6a281d94cec04584|-322785739||t20805.4732850017s|s4090b|4090|qs|local|list|access_healthy_hazards_table||0.766||
+access_healthy_hazards_table_962075445344cef2|branch|256411706f897492|86a3749efef063c5|6a281d94cec04584|-382976084||t20805.4732885267s|s4091b|4091|qs|local|list|access_healthy_hazards_table||0.547||
+access_healthy_hazards_table_596bee4b5b8c9353|branch|5e82494466ad463b|86a3749efef063c5|6a281d94cec04584|1021914426||t20805.4732937086s|s4082b|4082|qs|local|list|access_healthy_hazards_table||0.781||
+access_healthy_hazards_table_ca095b8a72cbfeea|branch|b5b9bf2a92a4d48e|86a3749efef063c5|6a281d94cec04584|-969939090||t20805.4732958774s|s4076b|4076|qs|local|list|access_healthy_hazards_table||0.828||
+access_healthy_hazards_table_402e42324c03ced4|branch|9da4c510720d044c|86a3749efef063c5|6a281d94cec04584|352847352||t20805.4732992959s|s4085b|4085|qs|local|list|access_healthy_hazards_table||0.562||
+access_healthy_hazards_table_aed209b0caa452b0|branch|b7f0c998a074cdbe|86a3749efef063c5|6a281d94cec04584|-1375464312||t20805.4733060711s|s4094b|4094|qs|local|list|access_healthy_hazards_table||0.641||
+access_healthy_hazards_table_8079689a02063d7a|branch|d36c09dbf7390342|86a3749efef063c5|6a281d94cec04584|690257071||t20805.473301623s|s4111b|4111|qs|local|list|access_healthy_hazards_table||0.906||
+access_healthy_hazards_table_095b747205789211|branch|404331d42ee9b66f|86a3749efef063c5|6a281d94cec04584|1713025329||t20805.4733059105s|s4094b|4094|qs|local|list|access_healthy_hazards_table||0.703||
+access_healthy_hazards_table_550d4d25c63216d5|branch|f2f389ad4dc39603|86a3749efef063c5|6a281d94cec04584|-320323674||t20805.4733071295s|s4109b|4109|qs|local|list|access_healthy_hazards_table||0.531||
+ward_map_layout_aa8e29ab560c006e|branch|519a7ee3332af94b|d84c6410a10a5ef8|1a1d0779bb5ca523|2051692026||t20805.473465486s|s186b|186|qs|local|list|ward_map_layout||0.359||
+ward_map_layout_ad3de9fb69d6db1a|branch|0041d582092b5284|d84c6410a10a5ef8|c65c40454ad483c7|579324376||t20805.473500236s|s184b|184|qs|local|list|ward_map_layout||0.063||
+ward_map_layout_8ae74605c40a5e9e|branch|093a2e86dbeacd49|d84c6410a10a5ef8|17bd9f4cbb2ff010|-46735477||t20805.4735091059s|s181b|181|qs|local|list|ward_map_layout||0.062||
+ward_map_layout_359381dc707c3ccd|branch|ce5724e71ce3dc0d|d84c6410a10a5ef8|d9dae6284e68d20d|1008758282||t20805.4734937922s|s183b|183|qs|local|list|ward_map_layout||0.031||
+save_health_profile_png_390d5720b19cd1a7|branch|ca6751665084bd0e|1ca1955ec5a8c33f|d7aef1509eb2bc41|-2132323088|graphs/png/greaterPollok_health_profile.png|t20805.4737220645s|s258562b|258562|file|local|vector|save_health_profile_png||47.453||
+save_profile_maps_png_aa17ed885538d23e|branch|06480f8d7a31ab7e|1175e215de9c8e3e|33db4cb145a9f593|16225341|graphs/png/govan_vdl_grn_profile.png*graphs/png/govan_heat_flood_profile.png|t20805.4744685098s|s3347360b|3347360|file|local|list|save_profile_maps_png||31.235|'x' is NULL so the result will be NULL|
+ward_map_layout_4f717a8386c610de|branch|d8032c89f59d943f|d84c6410a10a5ef8|06b49c199dd05f3d|-142652784||t20805.4744912687s|s185b|185|qs|local|list|ward_map_layout||0.047||
+save_profile_maps_png_fa4ed9c95167bf44|branch|e4745f0b268bb7c8|1175e215de9c8e3e|12e8f56f577d74b3|-756409732|graphs/png/greaterPollok_maps_profile.png|t20805.4748447215s|s2709835b|2709835|file|local|list|save_profile_maps_png||31.859|'x' is NULL so the result will be NULL|
+ward_map_layout_70b339e55813aa26|branch|d15bf2022d8da2d2|d84c6410a10a5ef8|ab18129a41fc6b89|-58965710||t20805.4748881536s|s186b|186|qs|local|list|ward_map_layout||0.047||
+save_profile_maps_png_53974faf14291a11|branch|811b187b40217e7e|1175e215de9c8e3e|3fb3f76d049b6182|-986467819|graphs/png/pollokshields_maps_profile.png|t20805.4757619389s|s1675963b|1675963|file|local|list|save_profile_maps_png||28.422||
+ward_map_layout_eef6743c61766a2d|branch|5581ffbf06f1529d|d84c6410a10a5ef8|7ed3cbd4a837e9a6|142425300||t20805.475794275s|s184b|184|qs|local|list|ward_map_layout||0.047||
+ward_map_layout_81ce4334ecf89290|branch|7c41201a11340446|d84c6410a10a5ef8|c1156da7efcf936f|1615631391||t20805.4758488107s|s182b|182|qs|local|list|ward_map_layout||0.078||
+save_profile_maps_png_ec0e3e33f61d446f|branch|8cc8c2b1d4a01041|1175e215de9c8e3e|c322703937914376|683644024|graphs/png/linn_maps_profile.png|t20805.4761665021s|s1841230b|1841230|file|local|list|save_profile_maps_png||12.156||
+save_profile_maps_png_0b3fa61aedc6a2c1|branch|c04e42be20fe6886|1175e215de9c8e3e|39041d87e7c31981|375147871|graphs/png/cardonald_maps_profile.png|t20805.4764176232s|s1859211b|1859211|file|local|list|save_profile_maps_png||12.734||
+ward_map_layout_4a56be1eace6c30a|branch|d3eb98fb8b9d9aa1|d84c6410a10a5ef8|f3ac3be5d7ce395b|143580432||t20805.47644008s|s183b|183|qs|local|list|ward_map_layout||0.031||
+save_profile_maps_png_2b995e1275c6dc4c|branch|f1eb2cf0919e011b|1175e215de9c8e3e|f1fe66d49a1949f0|-1860662202|graphs/png/southsideCentral_maps_profile.png|t20805.476640725s|s2202145b|2202145|file|local|list|save_profile_maps_png||13.844||
+ward_map_layout_b7291a40bb569bd4|branch|4ded6f4a9c567dee|d84c6410a10a5ef8|d1fc710a80e6e367|1370481759||t20805.4766585536s|s184b|184|qs|local|list|ward_map_layout||0.047||
+save_profile_maps_png_b9ce8c786e2c8170|branch|20d864bf96996d7b|1175e215de9c8e3e|7107fac8e0de7ff7|-1716575790|graphs/png/newlandsAuldburn_maps_profile.png|t20805.4767984932s|s2174530b|2174530|file|local|list|save_profile_maps_png||7.219||
+ward_map_layout_49009eff70d85ec5|branch|74f72e7d40929363|d84c6410a10a5ef8|e6da7de41d672719|-1334834136||t20805.4768440381s|s181b|181|qs|local|list|ward_map_layout||0.062||
+save_profile_maps_png_d631cd5dd6a9bc8a|branch|a10f353c5343396c|1175e215de9c8e3e|48ce403fbf37927c|-1949427969|graphs/png/calton_maps_profile.png|t20805.4771330943s|s1986956b|1986956|file|local|list|save_profile_maps_png||24.265||
+save_profile_maps_png_dea7fff6eb01c114|branch|8e945b2375b1d8bf|1175e215de9c8e3e|cdd072ae614aff20|2142834239|graphs/png/langside_maps_profile.png|t20805.4772630466s|s1544206b|1544206|file|local|list|save_profile_maps_png||8.438||
+ward_map_layout_10889a5567cbf01b|branch|c8358b2cbfd1ae3d|d84c6410a10a5ef8|81b5399fec553761|-626936460||t20805.477291234s|s185b|185|qs|local|list|ward_map_layout||0.063||
+ward_map_layout_e382eeb4ff99cb97|branch|fd2663c96a6c0d88|d84c6410a10a5ef8|a4299c66c6341d23|1256886608||t20805.477307981s|s183b|183|qs|local|list|ward_map_layout||0.047||
+ward_map_layout_466c4cbae3ed0be4|branch|bd9f28aaacc173ca|d84c6410a10a5ef8|df76596ee79cc0b6|749179763||t20805.47729511s|s179b|179|qs|local|list|ward_map_layout||0.047||
+save_profile_maps_png_1a2f1b41ec06b037|branch|afd2bfde07e2c67d|1175e215de9c8e3e|9407e5b065521d4c|-1503308939|graphs/png/northEast_vdl_grn_profile.png*graphs/png/northEast_heat_flood_profile.png|t20805.4773339335s|s3101258b|3101258|file|local|list|save_profile_maps_png||17.844||
+save_profile_maps_png_2936619acf6caf8e|branch|7fcb0b40bb4e9e69|1175e215de9c8e3e|88665af45339e6d5|-1261684132|graphs/png/springburnRobroyston_maps_profile.png|t20805.4775145027s|s1308893b|1308893|file|local|list|save_profile_maps_png||8.407||
+save_profile_maps_png_1aff0d1f203baeb4|branch|e40ebf4095c6257d|1175e215de9c8e3e|c6ac2cec4217e09c|-861449916|graphs/png/shettleston_maps_profile.png|t20805.4779119807s|s1743806b|1743806|file|local|list|save_profile_maps_png||29.781|'x' is NULL so the result will be NULL|
+ward_map_layout_2e5418214dc9c7e9|branch|1361f376fd51e8a0|d84c6410a10a5ef8|041e79762d3ae4c8|1775379920||t20805.4779378657s|s179b|179|qs|local|list|ward_map_layout||0.125||
+ward_map_layout_0fbec47f3410ca5a|branch|072ddd3d37f9434e|d84c6410a10a5ef8|c41f214d86ab72a8|419559633||t20805.4779542236s|s184b|184|qs|local|list|ward_map_layout||0.078||
+ward_map_layout_85b1158f537760dd|branch|68b2e1da60b4fb19|d84c6410a10a5ef8|aaa1363dea8a6fb3|254834082||t20805.4779826229s|s186b|186|qs|local|list|ward_map_layout||0.078||
+save_profile_maps_png_fe233b1d3b188d10|branch|0cd6531ba95e5afb|1175e215de9c8e3e|b834a9b92842800b|-705233151|graphs/png/eastCentre_vdl_grn_profile.png*graphs/png/eastCentre_heat_flood_profile.png|t20805.4784800875s|s2553581b|2553581|file|local|list|save_profile_maps_png||13.89||
+save_profile_maps_png_4f074fb0ca3ecef2|branch|07f1e96c8dbbe065|1175e215de9c8e3e|9da58622842037f9|735534066|graphs/png/canal_maps_profile.png|t20805.4786545497s|s2437957b|2437957|file|local|list|save_profile_maps_png||17.625||
+ward_map_layout_52d4f86716d16044|branch|3a0f0c8536be7d84|d84c6410a10a5ef8|cfd957f8fc028de3|-1392942266||t20805.4786690726s|s184b|184|qs|local|list|ward_map_layout||0.063||
+save_profile_maps_png_8d8a3ac9f1a2fcb3|branch|8122e2bf2251a771|1175e215de9c8e3e|9f1ced5bfea3dbf0|902676907|graphs/png/anderstonCityYorkhill_vdl_grn_profile.png*graphs/png/anderstonCityYorkhill_heat_flood_profile.png|t20805.4786764321s|s3192131b|3192131|file|local|list|save_profile_maps_png||17.812||
+save_profile_maps_png_aad11d42f437a904|branch|055acbdbfac7b61a|1175e215de9c8e3e|ccb9592660aee80c|-1668004179|graphs/png/dennistoun_maps_profile.png|t20805.4786957565s|s1666477b|1666477|file|local|list|save_profile_maps_png||15.766||
+ward_map_layout_9fe1ac072ac2839c|branch|d1d6f3f620ef29f0|d84c6410a10a5ef8|fe7f92d002ca317e|-717053142||t20805.4786715011s|s184b|184|qs|local|list|ward_map_layout||0.063||
+ward_map_layout_93336b9651cb404d|branch|f58d51e895eea9c7|d84c6410a10a5ef8|a51f969dcc4d2287|-1689662692||t20805.4787187139s|s184b|184|qs|local|list|ward_map_layout||0.031||
+ward_map_layout_fc18cb6bb8172b16|branch|95514f543b9569f2|d84c6410a10a5ef8|42e02e4c00942135|1500193361||t20805.4787313258s|s184b|184|qs|local|list|ward_map_layout||0.047||
+save_profile_maps_png_b81fbd85dca9d8a4|branch|e3cd3523596453df|1175e215de9c8e3e|b0a0b24c183d31ea|1310460551|graphs/png/baillieston_maps_profile.png|t20805.4790436839s|s1839858b|1839858|file|local|list|save_profile_maps_png||14||
+save_profile_maps_png_963b3ec402998069|branch|ee386ff77b68bd52|1175e215de9c8e3e|08d64ad1047ca46c|-514935801|graphs/png/hillhead_maps_profile.png|t20805.4791568831s|s1714364b|1714364|file|local|list|save_profile_maps_png||7.75||
+ward_map_layout_cddb26aea05835cf|branch|9666e36cb40233ec|d84c6410a10a5ef8|20e2e713f348bedf|816240852||t20805.4791783169s|s182b|182|qs|local|list|ward_map_layout||0.047||
+ward_map_layout_dce6c628874aca72|branch|766b70090ec690ae|d84c6410a10a5ef8|75801550d12caf46|253003463||t20805.4792502713s|s184b|184|qs|local|list|ward_map_layout||0.078||
+save_profile_maps_png_097e9446bf8042cb|branch|19a1a8781e375966|1175e215de9c8e3e|693744c2e85468a6|1456065857|graphs/png/maryhill_maps_profile.png|t20805.4792187432s|s1899060b|1899060|file|local|list|save_profile_maps_png||18.172||
+ward_map_layout|pattern|a91a036b01232286|d84c6410a10a5ef8||1955927739||||4217|qs|local|list||ward_map_layout_aa8e29ab560c006e*ward_map_layout_359381dc707c3ccd*ward_map_layout_ad3de9fb69d6db1a*ward_map_layout_8ae74605c40a5e9e*ward_map_layout_4f717a8386c610de*ward_map_layout_70b339e55813aa26*ward_map_layout_81ce4334ecf89290*ward_map_layout_eef6743c61766a2d*ward_map_layout_b7291a40bb569bd4*ward_map_layout_4a56be1eace6c30a*ward_map_layout_e382eeb4ff99cb97*ward_map_layout_49009eff70d85ec5*ward_map_layout_466c4cbae3ed0be4*ward_map_layout_10889a5567cbf01b*ward_map_layout_85b1158f537760dd*ward_map_layout_0fbec47f3410ca5a*ward_map_layout_2e5418214dc9c7e9*ward_map_layout_52d4f86716d16044*ward_map_layout_9fe1ac072ac2839c*ward_map_layout_93336b9651cb404d*ward_map_layout_fc18cb6bb8172b16*ward_map_layout_dce6c628874aca72*ward_map_layout_cddb26aea05835cf|1.641||
+ward_broadband_table_bd7577d78f62d3a2|branch|68542dba5a165c31|213a654a6bf8a4fd|5ea4d208ef5f42b1|-1917035739||t20805.4921879633s|s2783b|2783|qs|local|list|ward_broadband_table||25.844||
+ward_broadband_table_22880798a0916fd2|branch|8ab4143dae0ee0dd|213a654a6bf8a4fd|5ea4d208ef5f42b1|881462914||t20805.4921922587s|s2784b|2784|qs|local|list|ward_broadband_table||25.907||
+ward_broadband_table_9d06c08b35b3012f|branch|bad94e5c5f1cf287|213a654a6bf8a4fd|5ea4d208ef5f42b1|-2138644662||t20805.4921944372s|s2832b|2832|qs|local|list|ward_broadband_table||26.375||
+ward_broadband_table_50cf3edf752bdd86|branch|8f86083fff9b41ac|213a654a6bf8a4fd|5ea4d208ef5f42b1|-2071972854||t20805.4921934716s|s2783b|2783|qs|local|list|ward_broadband_table||25.875||
+ward_broadband_table_a4943f7c4c1135e5|branch|4a1d18991e290e2b|213a654a6bf8a4fd|5ea4d208ef5f42b1|1922921344||t20805.4921929843s|s2780b|2780|qs|local|list|ward_broadband_table||25.485||
+ward_broadband_table_c0e2857b532309a9|branch|62a9dcb12bd3be7a|213a654a6bf8a4fd|5ea4d208ef5f42b1|1456845790||t20805.4921926569s|s2781b|2781|qs|local|list|ward_broadband_table||25.219||
+ward_broadband_table_7def3a393ebbe061|branch|275574fe51ac282b|213a654a6bf8a4fd|5ea4d208ef5f42b1|-744853362||t20805.4921980077s|s2785b|2785|qs|local|list|ward_broadband_table||0.532||
+ward_broadband_table_0ffeaf9a3bf65ceb|branch|ab50e4eb0f3b4369|213a654a6bf8a4fd|5ea4d208ef5f42b1|-646893141||t20805.4922037281s|s2782b|2782|qs|local|list|ward_broadband_table||0.547||
+ward_broadband_table_551f7e233c6348e5|branch|c4df54641614a4fc|213a654a6bf8a4fd|5ea4d208ef5f42b1|1620980296||t20805.4922077359s|s2781b|2781|qs|local|list|ward_broadband_table||0.64||
+ward_broadband_table_a364bc4d68730f67|branch|a9bec1850b546dca|213a654a6bf8a4fd|5ea4d208ef5f42b1|-1830604872||t20805.4922081693s|s2783b|2783|qs|local|list|ward_broadband_table||1||
+ward_broadband_table_bfdfc03525ba53fb|branch|c6476e6910bc7643|213a654a6bf8a4fd|5ea4d208ef5f42b1|1702930667||t20805.4922084318s|s2783b|2783|qs|local|list|ward_broadband_table||0.89||
+ward_broadband_table_fad6325b89140e3d|branch|dfb75f83ad4818aa|213a654a6bf8a4fd|5ea4d208ef5f42b1|-6166018||t20805.492209807s|s2783b|2783|qs|local|list|ward_broadband_table||0.922||
+ward_broadband_table_a0809e9235c3fdc2|branch|8336b1cf63485e7d|213a654a6bf8a4fd|5ea4d208ef5f42b1|44876071||t20805.4922112578s|s2784b|2784|qs|local|list|ward_broadband_table||0.781||
+ward_broadband_table_ecdf994ee1dc8b57|branch|e96a98cb406cac46|213a654a6bf8a4fd|5ea4d208ef5f42b1|-349317969||t20805.492216063s|s2784b|2784|qs|local|list|ward_broadband_table||0.844||
+ward_broadband_table_962075445344cef2|branch|55d5e03fbf8bcf2e|213a654a6bf8a4fd|5ea4d208ef5f42b1|-361075506||t20805.4922168005s|s2779b|2779|qs|local|list|ward_broadband_table||0.61||
+ward_broadband_table_596bee4b5b8c9353|branch|7c408756d00c986f|213a654a6bf8a4fd|5ea4d208ef5f42b1|-1799896876||t20805.4922204505s|s2779b|2779|qs|local|list|ward_broadband_table||0.844||
+ward_broadband_table_ca095b8a72cbfeea|branch|8c9bcd036abfd888|213a654a6bf8a4fd|5ea4d208ef5f42b1|-818498563||t20805.4922218576s|s2784b|2784|qs|local|list|ward_broadband_table||0.891||
+ward_broadband_table_8079689a02063d7a|branch|0b5ec0c69ad39a8d|213a654a6bf8a4fd|5ea4d208ef5f42b1|-611198254||t20805.4922248215s|s2783b|2783|qs|local|list|ward_broadband_table||1||
+ward_broadband_table_402e42324c03ced4|branch|1de57e4e4ea210e5|213a654a6bf8a4fd|5ea4d208ef5f42b1|-1197884901||t20805.4922262961s|s2780b|2780|qs|local|list|ward_broadband_table||1.016||
+ward_broadband_table_095b747205789211|branch|7d92096bf656c7b8|213a654a6bf8a4fd|5ea4d208ef5f42b1|-1076706067||t20805.4922266065s|s2833b|2833|qs|local|list|ward_broadband_table||0.703||
+ward_broadband_table_aed209b0caa452b0|branch|0b9b43c9a1cbe981|213a654a6bf8a4fd|5ea4d208ef5f42b1|1766929277||t20805.4922266482s|s2784b|2784|qs|local|list|ward_broadband_table||0.531||
+ward_broadband_table_550d4d25c63216d5|branch|18c512ecf9ae9beb|213a654a6bf8a4fd|5ea4d208ef5f42b1|788421932||t20805.4922303282s|s2775b|2775|qs|local|list|ward_broadband_table||0.671||
+ward_broadband_table|pattern|9482b79c77ca7eb7|213a654a6bf8a4fd||1415360183||||61305|qs|local|list||ward_broadband_table_775abe4c654374c4*ward_broadband_table_bd7577d78f62d3a2*ward_broadband_table_9d06c08b35b3012f*ward_broadband_table_22880798a0916fd2*ward_broadband_table_50cf3edf752bdd86*ward_broadband_table_a4943f7c4c1135e5*ward_broadband_table_c0e2857b532309a9*ward_broadband_table_7def3a393ebbe061*ward_broadband_table_a364bc4d68730f67*ward_broadband_table_0ffeaf9a3bf65ceb*ward_broadband_table_bfdfc03525ba53fb*ward_broadband_table_fad6325b89140e3d*ward_broadband_table_551f7e233c6348e5*ward_broadband_table_a0809e9235c3fdc2*ward_broadband_table_ecdf994ee1dc8b57*ward_broadband_table_962075445344cef2*ward_broadband_table_596bee4b5b8c9353*ward_broadband_table_ca095b8a72cbfeea*ward_broadband_table_8079689a02063d7a*ward_broadband_table_402e42324c03ced4*ward_broadband_table_095b747205789211*ward_broadband_table_aed209b0caa452b0*ward_broadband_table_550d4d25c63216d5|167.127||
+save_profile_maps_png_f8ea38cabd42a3e4|branch|2732ab1b0d07e432|1175e215de9c8e3e|aa14fb21a41bfc5e|-1149154680|graphs/png/victoriaPark_maps_profile.png|t20805.492782029s|s1650902b|1650902|file|local|list|save_profile_maps_png||24.594||
+save_profile_maps_png_b381e858725dd1c2|branch|ee6b887c209feb2c|1175e215de9c8e3e|a162b35a563526ab|939737567|graphs/png/partickEastKelvindale_maps_profile.png|t20805.4927992794s|s2153976b|2153976|file|local|list|save_profile_maps_png||33.703||
+health_profile_graph_22880798a0916fd2|branch|504c61890a731085|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|767098025||t20805.4928119459s|s226756b|226756|qs|local|list|health_profile_graph||1.718||
+health_profile_graph_50cf3edf752bdd86|branch|5500e8f48aca20c5|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-2140531497||t20805.4928363535s|s226898b|226898|qs|local|list|health_profile_graph||1.766||
+health_profile_graph_bd7577d78f62d3a2|branch|5c6cc3f0a872b446|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-1655482170||t20805.49285255s|s226514b|226514|qs|local|list|health_profile_graph||1||
+save_health_profile_png_fb9b9ae9f5bd29fb|branch|d6fefc270dd1130e|1ca1955ec5a8c33f|d34c40f78cf71668|579868210|graphs/png/govan_health_profile.png|t20805.4928750937s|s256651b|256651|file|local|vector|save_health_profile_png||3.891||
+save_health_profile_png_bd2dd8c7741bc3bd|branch|56eaf33f6bfcf6e1|1ca1955ec5a8c33f|6b30e0158b705afc|297678323|graphs/png/pollokshields_health_profile.png|t20805.4928967549s|s258740b|258740|file|local|vector|save_health_profile_png||3.531||
+save_health_profile_png_264c2def91385814|branch|2482cccdfa2b7dcb|1ca1955ec5a8c33f|a64f262eebd00dae|-398084885|graphs/png/newlandsAuldburn_health_profile.png|t20805.4929186946s|s261605b|261605|file|local|vector|save_health_profile_png||3.422||
+health_profile_graph_a4943f7c4c1135e5|branch|220951e18130408a|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|634579803||t20805.4929204297s|s226490b|226490|qs|local|list|health_profile_graph||1.485||
+health_profile_graph_c0e2857b532309a9|branch|4f5bd2012cc2d601|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|1086245980||t20805.492931124s|s228306b|228306|qs|local|list|health_profile_graph||0.672||
+health_profile_graph_7def3a393ebbe061|branch|de2844e13a4bc54c|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-1244131381||t20805.4929407876s|s226813b|226813|qs|local|list|health_profile_graph||1.281||
+save_health_profile_png_a83ba8bdf28ae259|branch|a8f0fdbb79183a27|1ca1955ec5a8c33f|5e93e4cd9d8d0a31|-1916109556|graphs/png/southsideCentral_health_profile.png|t20805.492970759s|s260356b|260356|file|local|vector|save_health_profile_png||3.046||
+save_health_profile_png_79a9d8f4648f808b|branch|b5abc37e47fb07a9|1ca1955ec5a8c33f|d3d9a2a8385a1a2f|1537042972|graphs/png/langside_health_profile.png|t20805.4929789732s|s257123b|257123|file|local|vector|save_health_profile_png||2.922||
+health_profile_graph_9d06c08b35b3012f|branch|73eef14823f0abcd|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|572903411||t20805.4929835294s|s226769b|226769|qs|local|list|health_profile_graph||16.641||
+health_profile_graph_a364bc4d68730f67|branch|f256cb08e7fae7e7|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|577614195||t20805.4930109437s|s226826b|226826|qs|local|list|health_profile_graph||0.594||
+save_profile_maps_png_36cf840dd37f3921|branch|1f418ccbe08d2f6f|1175e215de9c8e3e|aabc895eab83ff7c|1203051782|graphs/png/drumchapelAnniesland_maps_profile.png|t20805.4932406024s|s1651147b|1651147|file|local|list|save_profile_maps_png||26.578|'x' is NULL so the result will be NULL|
+health_profile_graph_bfdfc03525ba53fb|branch|5d808da1e3611dde|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|1366670366||t20805.4932589496s|s226538b|226538|qs|local|list|health_profile_graph||0.828||
+save_profile_maps_png_17cab92761962675|branch|3a7373c19500ddb8|1175e215de9c8e3e|79b0c9eae75baff2|-1552666593|graphs/png/garscaddenScotstounhill_maps_profile.png|t20805.4932895155s|s1641194b|1641194|file|local|list|save_profile_maps_png||14.609||
+save_profile_maps_png|pattern|a7de4b85e1e9dee5|1175e215de9c8e3e||990405617||||7097219|file|local|list||save_profile_maps_png_fa4ed9c95167bf44*save_profile_maps_png_b9ce8c786e2c8170*save_profile_maps_png_0b3fa61aedc6a2c1*save_profile_maps_png_aa17ed885538d23e*save_profile_maps_png_53974faf14291a11*save_profile_maps_png_2b995e1275c6dc4c*save_profile_maps_png_dea7fff6eb01c114*save_profile_maps_png_ec0e3e33f61d446f*save_profile_maps_png_d631cd5dd6a9bc8a*save_profile_maps_png_1aff0d1f203baeb4*save_profile_maps_png_b81fbd85dca9d8a4*save_profile_maps_png_1a2f1b41ec06b037*save_profile_maps_png_fe233b1d3b188d10*save_profile_maps_png_2936619acf6caf8e*save_profile_maps_png_4f074fb0ca3ecef2*save_profile_maps_png_aad11d42f437a904*save_profile_maps_png_8d8a3ac9f1a2fcb3*save_profile_maps_png_963b3ec402998069*save_profile_maps_png_097e9446bf8042cb*save_profile_maps_png_b381e858725dd1c2*save_profile_maps_png_f8ea38cabd42a3e4*save_profile_maps_png_17cab92761962675*save_profile_maps_png_36cf840dd37f3921|99.484||
+save_health_profile_png_1b7a630377054019|branch|4f5c5b14c1476c2f|1ca1955ec5a8c33f|2fa7c4f3663a236a|1962952728|graphs/png/baillieston_health_profile.png|t20805.4933221284s|s258227b|258227|file|local|vector|save_health_profile_png||4.39||
+save_health_profile_png_c169a778b561add3|branch|a256e9be2a28d1f7|1ca1955ec5a8c33f|e1d39aba273e204e|976577214|graphs/png/cardonald_health_profile.png|t20805.4933382793s|s258662b|258662|file|local|vector|save_health_profile_png||3.828||
+health_profile_graph_fad6325b89140e3d|branch|c73823ade8bd3e88|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-1741556166||t20805.4933610245s|s226321b|226321|qs|local|list|health_profile_graph||1.031||
+save_health_profile_png_aa41dd10ff57f600|branch|c3b1218dbeda6f2d|1ca1955ec5a8c33f|1218547f59617b3a|1741418534|graphs/png/linn_health_profile.png|t20805.4933653642s|s256905b|256905|file|local|vector|save_health_profile_png||3.406||
+health_profile_graph_551f7e233c6348e5|branch|4863b6c0f10c0537|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|810167211||t20805.4933843754s|s226516b|226516|qs|local|list|health_profile_graph||1.265||
+health_profile_graph_0ffeaf9a3bf65ceb|branch|5879127d3b67b3ce|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-70226239||t20805.4933850355s|s226562b|226562|qs|local|list|health_profile_graph||15.906||
+health_profile_graph_a0809e9235c3fdc2|branch|ef27b6b95991aebb|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-104177501||t20805.4933870591s|s228603b|228603|qs|local|list|health_profile_graph||1.14||
+health_profile_graph_ecdf994ee1dc8b57|branch|6e283a6314d10f16|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|307105745||t20805.4934129555s|s226736b|226736|qs|local|list|health_profile_graph||1.344||
+save_health_profile_png_d22b610a43e0f188|branch|3827f2a815d8ce1d|1ca1955ec5a8c33f|2fe9f6c8c4eb8121|-1711630589|graphs/png/northEast_health_profile.png|t20805.4934314259s|s257830b|257830|file|local|vector|save_health_profile_png||3.593||
+save_health_profile_png_3140e64b213da850|branch|456b68eb5df008bb|1ca1955ec5a8c33f|9a06cf3d5dc45d20|-1377209105|graphs/png/eastCentre_health_profile.png|t20805.4934415038s|s258551b|258551|file|local|vector|save_health_profile_png||3.718||
+health_profile_graph_962075445344cef2|branch|3f601cf2c53cbd74|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-1194068264||t20805.4934634322s|s228282b|228282|qs|local|list|health_profile_graph||1.032||
+save_health_profile_png_9b75e8ff042f8454|branch|4d450e43aa21abdb|1ca1955ec5a8c33f|a2995037999cb933|-1850774369|graphs/png/springburnRobroyston_health_profile.png|t20805.4934963013s|s263071b|263071|file|local|vector|save_health_profile_png||5.313||
+health_profile_graph_ca095b8a72cbfeea|branch|1424fabd7f524ec5|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-1832232990||t20805.4935221147s|s228319b|228319|qs|local|list|health_profile_graph||1.437||
+save_health_profile_png_aa3f16985fffc011|branch|636e5d5963dabfea|1ca1955ec5a8c33f|5bea0e83b17209fc|1764935695|graphs/png/shettleston_health_profile.png|t20805.4935243369s|s258388b|258388|file|local|vector|save_health_profile_png||9.047||
+save_health_profile_png_1712f91844470af1|branch|3dc0cfed2e9e6fcf|1ca1955ec5a8c33f|f29d33cb621bbd40|-542155319|graphs/png/dennistoun_health_profile.png|t20805.4935441454s|s258044b|258044|file|local|vector|save_health_profile_png||5.203||
+health_profile_graph_8079689a02063d7a|branch|c9ec7ddc9b2d4582|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|-633166353||t20805.4935652565s|s226600b|226600|qs|local|list|health_profile_graph||1.766||
+health_profile_graph_402e42324c03ced4|branch|06a52b02219af53c|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|908828424||t20805.4935746991s|s228355b|228355|qs|local|list|health_profile_graph||1.172||
+save_health_profile_png_6f4a112e86b5f8f1|branch|56e7a445e293f4cd|1ca1955ec5a8c33f|e75dba619109487d|836081688|graphs/png/calton_health_profile.png|t20805.4935839904s|s258120b|258120|file|local|vector|save_health_profile_png||25.906||
+save_health_profile_png_0699baa4ae23b0fd|branch|95c7fdb6c54d403d|1ca1955ec5a8c33f|2dffa7067da2d942|-1359248345|graphs/png/hillhead_health_profile.png|t20805.4936077643s|s256831b|256831|file|local|vector|save_health_profile_png||6.093||
+save_health_profile_png_c0f05c84a6ed4a39|branch|bf8541c63640d088|1ca1955ec5a8c33f|2955c88541abafdc|-430069452|graphs/png/maryhill_health_profile.png|t20805.4936208485s|s259363b|259363|file|local|vector|save_health_profile_png||3.469||
+health_profile_graph_095b747205789211|branch|9955e5a4612f1db0|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|1188846909||t20805.4936228239s|s226907b|226907|qs|local|list|health_profile_graph||1.703||
+save_health_profile_png_7b5c3972620bd188|branch|162e3ca80139b7a2|1ca1955ec5a8c33f|a88ccc880ec50160|-1904014172|graphs/png/partickEastKelvindale_health_profile.png|t20805.493623527s|s261002b|261002|file|local|vector|save_health_profile_png||3.078||
+health_profile_graph_aed209b0caa452b0|branch|8148b8870d54a20f|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|1640554402||t20805.4936334789s|s228572b|228572|qs|local|list|health_profile_graph||1.375||
+health_profile_graph_550d4d25c63216d5|branch|736dc3dbe2cd62c2|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|29178644||t20805.4936439566s|s228571b|228571|qs|local|list|health_profile_graph||1.266||
+save_health_profile_png_18d7440765502866|branch|e17a03c7cb309c8d|1ca1955ec5a8c33f|d42a579a58ca4fba|-608513224|graphs/png/victoriaPark_health_profile.png|t20805.4936843882s|s260014b|260014|file|local|vector|save_health_profile_png||3.907||
+save_health_profile_png_7d4b0c2b9c695a85|branch|06d0fb686ea2062f|1ca1955ec5a8c33f|ce7f35639c87d029|-1845445346|graphs/png/canal_health_profile.png|t20805.4936981555s|s258190b|258190|file|local|vector|save_health_profile_png||4.375||
+save_health_profile_png_d05c8cbe9b873d8e|branch|30a11a1cbb2f6b7b|1ca1955ec5a8c33f|ee0a2844265293ae|89960619|graphs/png/garscaddenScotstounhill_health_profile.png|t20805.4937095004s|s260441b|260441|file|local|vector|save_health_profile_png||4.547||
+save_health_profile_png_595cdcda8f055285|branch|77be8ac5aae1148b|1ca1955ec5a8c33f|7bfa3231bffdc68c|508232601|graphs/png/drumchapelAnniesland_health_profile.png|t20805.4937275047s|s261464b|261464|file|local|vector|save_health_profile_png||3.343||
+health_profile_graph_596bee4b5b8c9353|branch|11b162ed18656827|babb8c0ac74e2a0e|eaf2d896a1bf6bfb|107846956||t20805.4937634248s|s226522b|226522|qs|local|list|health_profile_graph||22.609||
+health_profile_graph|pattern|82b8bfa2d1ae47f7|babb8c0ac74e2a0e||-1259220096||||4998776|qs|local|list||health_profile_graph_775abe4c654374c4*health_profile_graph_bd7577d78f62d3a2*health_profile_graph_9d06c08b35b3012f*health_profile_graph_22880798a0916fd2*health_profile_graph_50cf3edf752bdd86*health_profile_graph_a4943f7c4c1135e5*health_profile_graph_c0e2857b532309a9*health_profile_graph_7def3a393ebbe061*health_profile_graph_a364bc4d68730f67*health_profile_graph_0ffeaf9a3bf65ceb*health_profile_graph_bfdfc03525ba53fb*health_profile_graph_fad6325b89140e3d*health_profile_graph_551f7e233c6348e5*health_profile_graph_a0809e9235c3fdc2*health_profile_graph_ecdf994ee1dc8b57*health_profile_graph_962075445344cef2*health_profile_graph_596bee4b5b8c9353*health_profile_graph_ca095b8a72cbfeea*health_profile_graph_8079689a02063d7a*health_profile_graph_402e42324c03ced4*health_profile_graph_095b747205789211*health_profile_graph_aed209b0caa452b0*health_profile_graph_550d4d25c63216d5|79.031||
+save_health_profile_png_3e3469e60635666f|branch|2132c90d60dd0f96|1ca1955ec5a8c33f|7261ee6818553efb|891544308|graphs/png/anderstonCityYorkhill_health_profile.png|t20805.4938419805s|s263398b|263398|file|local|vector|save_health_profile_png||5.922||
+save_health_profile_png|pattern|e5bad19305b6bc65|1ca1955ec5a8c33f||-1724438769||||5702976|file|local|vector||save_health_profile_png_390d5720b19cd1a7*save_health_profile_png_264c2def91385814*save_health_profile_png_c169a778b561add3*save_health_profile_png_fb9b9ae9f5bd29fb*save_health_profile_png_bd2dd8c7741bc3bd*save_health_profile_png_a83ba8bdf28ae259*save_health_profile_png_79a9d8f4648f808b*save_health_profile_png_aa41dd10ff57f600*save_health_profile_png_6f4a112e86b5f8f1*save_health_profile_png_aa3f16985fffc011*save_health_profile_png_1b7a630377054019*save_health_profile_png_d22b610a43e0f188*save_health_profile_png_3140e64b213da850*save_health_profile_png_9b75e8ff042f8454*save_health_profile_png_7d4b0c2b9c695a85*save_health_profile_png_1712f91844470af1*save_health_profile_png_3e3469e60635666f*save_health_profile_png_0699baa4ae23b0fd*save_health_profile_png_c0f05c84a6ed4a39*save_health_profile_png_7b5c3972620bd188*save_health_profile_png_18d7440765502866*save_health_profile_png_d05c8cbe9b873d8e*save_health_profile_png_595cdcda8f055285|115.95||
+dem_perc_disabled|stem|d43b77aab07a7309|77fb44038495e5c5|ffb3c035d6c7663f|1255323429||t20805.5207434582s|s1021b|1021|qs|local|vector|||0.187||
+dem_perc_non_white_ethn|stem|d20c2853ee939e51|db06ef18b62f41fe|c9abef7f873866f3|-2013197480||t20805.5207470976s|s1037b|1037|qs|local|vector|||0.125||
+dem_perc_limited_english|stem|ac3d9e8cefb37e91|422de7a9c8a8d952|4e39db2b67e57a14|62772278||t20805.5207509664s|s1026b|1026|qs|local|vector|||0.093||
+dem_perc_unemployed|stem|2e5b4fac14fbd4ca|88fc159b668ec07d|dd40987eb181ca16|819759363||t20805.5207549759s|s1019b|1019|qs|local|vector|||0.125||
+dem_perc_u16lone_family|stem|1a625498894fcf77|da56ca539f9bb392|852091f406159efb|2012131733||t20805.523829244s|s1072b|1072|qs|local|vector|||0.015||
+census_file_usual_resident_population_by_sex_by_age_6|object|71f464c789db3209
+census_country_of_birth_14_by_sex_by_age_6|object|948fe0edcf8cd16b
+census_provision_of_unpaid_care_by_age_6|object|e4d8c5f07c191f20
+census_uk_armed_forces_veterans_households|object|82983caedebd1fc2
+census_economic_activity_full_time_students_by_age_5|object|742b91e44e8d5332
+census_file_distance_travelled_to_place_of_study_7_by_age_4|object|c0e4ca1590227da3
+census_file_general_health_by_age_6|object|31faca909415e3a3
+census_ethnic_group_19_by_age_6|object|a40305cc8803c75f
+census_disability_by_age_6|object|c9ae2fb586e227d7
+census_file_marital_and_civil_partnership_status_5_by_age_5|object|e8ddf009cbfbccf2
+census_religion_12_by_sex_by_age_6|object|62ee6599f963221e
+census_file_national_identity_8_by_sex_by_age_6|object|29ac09f36bdb605f
+census_file_method_of_travel_to_work_by_age_5|object|5db61620de9db057
+census_file_highest_level_of_qualification_by_age_5|object|05efa56c85b2d541
+census_main_language_5_by_age_6|object|df5745e6834f98b8
+census_file_disability_by_age_6|object|90c117a264b710a7
+census_file_gaelic_language_skills_2_by_age_6|object|757f2708962c7241
+census_file_uk_armed_forces_veterans_households|object|1fee756d85177da9
+census_passports_held_9_by_sex_by_age_6|object|317a7b8ea66d94e1
+census_distance_travelled_to_place_of_study_7_by_age_4|object|def3d5121b3afcd4
+census_file_main_language_5_by_age_6|object|ac9fcbee8e5ed558
+census_scots_language_skills_7_by_age|object|41c18e026e425929
+census_file_age_20_by_sex|object|25c8bc096bca390f
+census_english_language_skills_6_by_age_6|object|8130818282206555
+census_method_of_travel_to_work_by_age_5|object|e49a7fd28b849144
+census_distance_travelled_to_work_by_age_5|object|97287f6eb3d21501
+census_file_british_sign_language_bsl_skills_by_sex_by_age_6|object|e590a661d26cde19
+census_british_sign_language_bsl_skills_by_age_6|object|b2801611a41eb1fd
+census_file_living_arrangements_7_by_age_5|object|8c35eda8a9bef350
+census_file_british_sign_language_bsl_skills_by_age_6|object|b8043c4f16de19c6
+census_age_20_by_sex|object|31594b3fbf5ea833
+census_file_religion_12_by_sex_by_age_6|object|97ad477b7b5559a5
+census_file_scots_language_skills_7_by_age|object|12215bd144c763a3
+census_living_arrangements_7_by_age_5|object|251356630e64fec4
+census_file_country_of_birth_14_by_sex_by_age_6|object|64c7bebf8d2e9e3c
+census_file_english_language_skills_6_by_age_6|object|c76041990c3741ab
+census_usual_resident_population_by_sex_by_age_6|object|d2e27d1d19c3bf7d
+census_highest_level_of_qualification_by_age_5|object|0e3b33b762ad12d4
+census_file_provision_of_unpaid_care_by_age_6|object|86e1d3b6b3084982
+census_file_economic_activity_full_time_students_by_age_5|object|997291ed3966ca24
+census_file_ethnic_group_19_by_age_6|object|0a03757ee9c626f4
+census_ethnicity_file|object|f282da3cdffa5865
+census_age_file|object|a55f7b42d3c36071
+census_national_identity_8_by_sex_by_age_6|object|0348da956c2e639e
+census_file_passports_held_9_by_sex_by_age_6|object|032eb961ac85abd7
+census_file_dual_passport_9_by_age_20|object|3620e5eeae2c55b0
+census_gaelic_language_skills_2_by_age_6|object|4ee710a909fd9b93
+census_hours_worked_by_age_5|object|9a08af98f36de8a2
+census_file_hours_worked_by_age_5|object|42cb8d0286a83d59
+census_marital_and_civil_partnership_status_5_by_age_5|object|630c3bb0c8792d4c
+census_british_sign_language_bsl_skills_by_sex_by_age_6|object|d5cf31d72422ce9e
+census_general_health_by_age_6|object|8cdafc379be2a05e
+census_dual_passport_9_by_age_20|object|1dbe85d08c8d3bb2
+census_uk_armed_forces_veterans|object|87b4733f51777724
+census_file_distance_travelled_to_work_by_age_5|object|3a41ee5108a54347
+census_file_uk_armed_forces_veterans|object|1cffbdc1a2a1801b
+dem_perc_low_income|stem|dbfc56d9ee1e5e96|ca3e46c6e033cdd0|852091f406159efb|1135120348||t20805.5363856348s|s1151b|1151|qs|local|vector|||0||
+app|object|fccb4cb1eb2da08e
+.Random.seed|object|3e462dba36c12fc0
+demographic_stats|stem|06e5d31035e30a54|6901c12c630c8774|486b52ac876a11a0|2106793843||t20805.547688263s|s3525b|3525|qs|local|vector|||0.453||
+ward_demographic_profile_table_775abe4c654374c4|branch|aec0748944b32375|ee7f724924618830|263fa3b963a8f9c4|-98539108||t20805.5477394274s|s4010b|4010|qs|local|list|ward_demographic_profile_table||0.938||
+ward_demographic_profile_table_bd7577d78f62d3a2|branch|586ac5a7961b33d1|ee7f724924618830|263fa3b963a8f9c4|1033752687||t20805.5477447128s|s3997b|3997|qs|local|list|ward_demographic_profile_table||0.391||
+ward_demographic_profile_table_9d06c08b35b3012f|branch|0a7fa43d51c59de5|ee7f724924618830|263fa3b963a8f9c4|1702508510||t20805.5477504276s|s4008b|4008|qs|local|list|ward_demographic_profile_table||0.437||
+ward_demographic_profile_table_22880798a0916fd2|branch|3cf1495bb8125b41|ee7f724924618830|263fa3b963a8f9c4|247892199||t20805.5477559512s|s4011b|4011|qs|local|list|ward_demographic_profile_table||0.406||
+ward_demographic_profile_table_50cf3edf752bdd86|branch|3e3aa628fe4a0581|ee7f724924618830|263fa3b963a8f9c4|-1510798341||t20805.5477591938s|s4026b|4026|qs|local|list|ward_demographic_profile_table||0.234||
+ward_demographic_profile_table_a4943f7c4c1135e5|branch|ef6b26b3102bfaec|ee7f724924618830|263fa3b963a8f9c4|-74188844||t20805.5477621622s|s4021b|4021|qs|local|list|ward_demographic_profile_table||0.219||
+ward_demographic_profile_table_c0e2857b532309a9|branch|a3bc097c216e4db2|ee7f724924618830|263fa3b963a8f9c4|-1874143346||t20805.547765636s|s3974b|3974|qs|local|list|ward_demographic_profile_table||0.266||
+ward_demographic_profile_table_7def3a393ebbe061|branch|9a7c72ae978bff47|ee7f724924618830|263fa3b963a8f9c4|259665831||t20805.5477686761s|s4095b|4095|qs|local|list|ward_demographic_profile_table||0.234||
+ward_demographic_profile_table_0ffeaf9a3bf65ceb|branch|be662ddd193892fe|ee7f724924618830|263fa3b963a8f9c4|-1583807144||t20805.5477719631s|s4103b|4103|qs|local|list|ward_demographic_profile_table||0.25||
+ward_demographic_profile_table_bfdfc03525ba53fb|branch|23657cddf1d6ef60|ee7f724924618830|263fa3b963a8f9c4|-102316967||t20805.5477750757s|s3965b|3965|qs|local|list|ward_demographic_profile_table||0.234||
+ward_demographic_profile_table_fad6325b89140e3d|branch|c878eb9540be3a12|ee7f724924618830|263fa3b963a8f9c4|1272069747||t20805.5477785297s|s4017b|4017|qs|local|list|ward_demographic_profile_table||0.25||
+ward_demographic_profile_table_551f7e233c6348e5|branch|eb062a24cc46ebb5|ee7f724924618830|263fa3b963a8f9c4|571569601||t20805.5477817549s|s4000b|4000|qs|local|list|ward_demographic_profile_table||0.234||
+ward_demographic_profile_table_a0809e9235c3fdc2|branch|af343696229040ff|ee7f724924618830|263fa3b963a8f9c4|1574845796||t20805.5477846436s|s4003b|4003|qs|local|list|ward_demographic_profile_table||0.219||
+ward_demographic_profile_table_ecdf994ee1dc8b57|branch|6bd67dea3f2b365a|ee7f724924618830|263fa3b963a8f9c4|244741791||t20805.547787331s|s4000b|4000|qs|local|list|ward_demographic_profile_table||0.204||
+ward_demographic_profile_table_962075445344cef2|branch|6c501cec2ab65fe1|ee7f724924618830|263fa3b963a8f9c4|61096644||t20805.547789936s|s4017b|4017|qs|local|list|ward_demographic_profile_table||0.187||
+ward_demographic_profile_table_596bee4b5b8c9353|branch|eaae3c1e2600ed02|ee7f724924618830|263fa3b963a8f9c4|-272521773||t20805.5477937505s|s4057b|4057|qs|local|list|ward_demographic_profile_table||0.281||
+ward_demographic_profile_table_ca095b8a72cbfeea|branch|cdd68fa57f4ba49d|ee7f724924618830|263fa3b963a8f9c4|-397347760||t20805.547796871s|s4005b|4005|qs|local|list|ward_demographic_profile_table||0.235||
+ward_demographic_profile_table_8079689a02063d7a|branch|4d6d1fe0ff8b84a5|ee7f724924618830|263fa3b963a8f9c4|-1118975008||t20805.5478005209s|s3992b|3992|qs|local|list|ward_demographic_profile_table||0.281||
+ward_demographic_profile_table_402e42324c03ced4|branch|b6d327ead3d7063b|ee7f724924618830|263fa3b963a8f9c4|-186985881||t20805.5478057008s|s4027b|4027|qs|local|list|ward_demographic_profile_table||0.375||
+ward_demographic_profile_table_095b747205789211|branch|d48baef25a1843bf|ee7f724924618830|263fa3b963a8f9c4|-54200995||t20805.5478161494s|s3961b|3961|qs|local|list|ward_demographic_profile_table||0.844||
+ward_demographic_profile_table_aed209b0caa452b0|branch|98e2fc9120534c9f|ee7f724924618830|263fa3b963a8f9c4|1261462950||t20805.5478252124s|s4004b|4004|qs|local|list|ward_demographic_profile_table||0.703||
+ward_demographic_profile_table_a364bc4d68730f67|branch|0d3e99aeaea58d33|ee7f724924618830|263fa3b963a8f9c4|-919389991||t20805.5478627729s|s4003b|4003|qs|local|list|ward_demographic_profile_table||7.828||
+ward_demographic_profile_table_550d4d25c63216d5|branch|588834aa32004f17|ee7f724924618830|263fa3b963a8f9c4|482105615||t20805.5480042666s|s4011b|4011|qs|local|list|ward_demographic_profile_table||14.859||
+ward_demographic_profile_table|pattern|c01360ae73213f53|ee7f724924618830||-1828119816||||92307|qs|local|list||ward_demographic_profile_table_775abe4c654374c4*ward_demographic_profile_table_bd7577d78f62d3a2*ward_demographic_profile_table_9d06c08b35b3012f*ward_demographic_profile_table_22880798a0916fd2*ward_demographic_profile_table_50cf3edf752bdd86*ward_demographic_profile_table_a4943f7c4c1135e5*ward_demographic_profile_table_c0e2857b532309a9*ward_demographic_profile_table_7def3a393ebbe061*ward_demographic_profile_table_a364bc4d68730f67*ward_demographic_profile_table_0ffeaf9a3bf65ceb*ward_demographic_profile_table_bfdfc03525ba53fb*ward_demographic_profile_table_fad6325b89140e3d*ward_demographic_profile_table_551f7e233c6348e5*ward_demographic_profile_table_a0809e9235c3fdc2*ward_demographic_profile_table_ecdf994ee1dc8b57*ward_demographic_profile_table_962075445344cef2*ward_demographic_profile_table_596bee4b5b8c9353*ward_demographic_profile_table_ca095b8a72cbfeea*ward_demographic_profile_table_8079689a02063d7a*ward_demographic_profile_table_402e42324c03ced4*ward_demographic_profile_table_095b747205789211*ward_demographic_profile_table_aed209b0caa452b0*ward_demographic_profile_table_550d4d25c63216d5|30.109||
+service_stats|stem|22d71a0ad1a26e36|9680a966860590f9|2f3f336125607fef|2132723371||t20805.553047936s|s2160b|2160|qs|local|vector|||0.109||
+ward_services_table_775abe4c654374c4|branch|e888eb42236b9711|497fefb00f137480|b26e7cd1e7a60d34|-1439325657||t20805.5531723242s|s4138b|4138|qs|local|list|ward_services_table||8.438||
+ward_services_table_a4943f7c4c1135e5|branch|b4a6770685740d99|497fefb00f137480|b26e7cd1e7a60d34|1720955327||t20805.5531816207s|s4338b|4338|qs|local|list|ward_services_table||0.718||
+ward_services_table_c0e2857b532309a9|branch|301d63290ac328c7|497fefb00f137480|b26e7cd1e7a60d34|1050320175||t20805.5531899305s|s4143b|4143|qs|local|list|ward_services_table||0.609||
+ward_services_table_7def3a393ebbe061|branch|8cef39690fed5274|497fefb00f137480|b26e7cd1e7a60d34|-1203373569||t20805.5531981083s|s4302b|4302|qs|local|list|ward_services_table||0.547||
+ward_services_table_a364bc4d68730f67|branch|57dc427957607214|497fefb00f137480|b26e7cd1e7a60d34|-1744124766||t20805.5532064384s|s4229b|4229|qs|local|list|ward_services_table||0.641||
+ward_services_table_0ffeaf9a3bf65ceb|branch|31c426f3d80e836e|497fefb00f137480|b26e7cd1e7a60d34|1853736168||t20805.5532141238s|s4249b|4249|qs|local|list|ward_services_table||0.578||
+ward_services_table_fad6325b89140e3d|branch|ea9d30320cb69205|497fefb00f137480|b26e7cd1e7a60d34|1769181334||t20805.5532247464s|s4197b|4197|qs|local|list|ward_services_table||0.688||
+ward_services_table_551f7e233c6348e5|branch|4fd93ead6ecc40d4|497fefb00f137480|b26e7cd1e7a60d34|-1108561372||t20805.5532339892s|s4200b|4200|qs|local|list|ward_services_table||0.641||
+ward_services_table_a0809e9235c3fdc2|branch|f13f89b075265949|497fefb00f137480|b26e7cd1e7a60d34|545388913||t20805.5532435263s|s4194b|4194|qs|local|list|ward_services_table||0.641||
+ward_services_table_ecdf994ee1dc8b57|branch|28c3d048c461ec52|497fefb00f137480|b26e7cd1e7a60d34|1993765841||t20805.5532529883s|s4259b|4259|qs|local|list|ward_services_table||0.64||
+ward_services_table_962075445344cef2|branch|e6d039e41796fbea|497fefb00f137480|b26e7cd1e7a60d34|382635377||t20805.553264358s|s4215b|4215|qs|local|list|ward_services_table||0.797||
+ward_services_table_596bee4b5b8c9353|branch|187133689478f835|497fefb00f137480|b26e7cd1e7a60d34|1638611608||t20805.5532720051s|s4215b|4215|qs|local|list|ward_services_table||0.5||
+ward_services_table_ca095b8a72cbfeea|branch|456048ea6a73f760|497fefb00f137480|b26e7cd1e7a60d34|1748440093||t20805.5532789337s|s4166b|4166|qs|local|list|ward_services_table||0.468||
+ward_services_table_8079689a02063d7a|branch|b055574310bb01e8|497fefb00f137480|b26e7cd1e7a60d34|-1431874581||t20805.553287622s|s4310b|4310|qs|local|list|ward_services_table||0.531||
+ward_services_table_bd7577d78f62d3a2|branch|db3a5a5de4843cff|497fefb00f137480|b26e7cd1e7a60d34|472753039||t20805.5532954092s|s4302b|4302|qs|local|list|ward_services_table||11.875||
+ward_services_table_9d06c08b35b3012f|branch|6b743ebd30007f0a|497fefb00f137480|b26e7cd1e7a60d34|-455581311||t20805.5532965514s|s4291b|4291|qs|local|list|ward_services_table||11.906||
+ward_services_table_402e42324c03ced4|branch|612a261c1ddf0a8c|497fefb00f137480|b26e7cd1e7a60d34|147035651||t20805.5533014406s|s4209b|4209|qs|local|list|ward_services_table||0.782||
+ward_services_table_22880798a0916fd2|branch|c2c0546f72330452|497fefb00f137480|b26e7cd1e7a60d34|-459901786||t20805.5533046629s|s4140b|4140|qs|local|list|ward_services_table||12.25||
+ward_services_table_50cf3edf752bdd86|branch|facce4f123e09c38|497fefb00f137480|b26e7cd1e7a60d34|1320372648||t20805.5533073655s|s4205b|4205|qs|local|list|ward_services_table||12.5||
+ward_services_table_aed209b0caa452b0|branch|630d6d55bcd7fdfe|497fefb00f137480|b26e7cd1e7a60d34|665172187||t20805.5533091405s|s4200b|4200|qs|local|list|ward_services_table||0.782||
+ward_services_table_095b747205789211|branch|5d3295f81e3cf6d5|497fefb00f137480|b26e7cd1e7a60d34|1015689977||t20805.5533092264s|s4131b|4131|qs|local|list|ward_services_table||0.938||
+ward_services_table_550d4d25c63216d5|branch|8b5b38c13abe6e97|497fefb00f137480|b26e7cd1e7a60d34|-583665546||t20805.5533123939s|s4298b|4298|qs|local|list|ward_services_table||0.734||
+ward_services_table_bfdfc03525ba53fb|branch|5132fd5177d6e8ba|497fefb00f137480|b26e7cd1e7a60d34|1323932936||t20805.5533524562s|s4189b|4189|qs|local|list|ward_services_table||10.219||
+ward_services_table|pattern|4aa3efbbf3be1883|497fefb00f137480||-238878562||||97120|qs|local|list||ward_services_table_775abe4c654374c4*ward_services_table_bd7577d78f62d3a2*ward_services_table_9d06c08b35b3012f*ward_services_table_22880798a0916fd2*ward_services_table_50cf3edf752bdd86*ward_services_table_a4943f7c4c1135e5*ward_services_table_c0e2857b532309a9*ward_services_table_7def3a393ebbe061*ward_services_table_a364bc4d68730f67*ward_services_table_0ffeaf9a3bf65ceb*ward_services_table_bfdfc03525ba53fb*ward_services_table_fad6325b89140e3d*ward_services_table_551f7e233c6348e5*ward_services_table_a0809e9235c3fdc2*ward_services_table_ecdf994ee1dc8b57*ward_services_table_962075445344cef2*ward_services_table_596bee4b5b8c9353*ward_services_table_ca095b8a72cbfeea*ward_services_table_8079689a02063d7a*ward_services_table_402e42324c03ced4*ward_services_table_095b747205789211*ward_services_table_aed209b0caa452b0*ward_services_table_550d4d25c63216d5|78.423||
+health_bad_health|stem|63976b1b539c9c34|ef704657b5e5d179|624ff907910246d7|447699771||t20805.5568565208s|s1035b|1035|qs|local|vector|||0.125||
+collated_health_stats|stem|a52cd8410c4398a7|1839d79603218eff|4f60e546ed0a81e1|2046573555||t20805.5568600629s|s5006b|5006|qs|local|vector|||0.157||
+summary_matrix|stem|8939e1edb6869593|18c3ae9003a2fe52|e2086de02d2cb721|985380321||t20805.5569399203s|s16151b|16151|qs|local|vector|||6.734||
+summary_report|stem|28c5e5aaf23e9483|ca1c6c95409bea22|1a10917449e502c3|-1506660101|qmd/summary_matrix.docx*qmd/_intro.qmd*qmd/summary_matrix.qmd|t20805.557335711s|s116954b|116954|file|local|vector|||34.266||
+gallant_green_light|object|662e8975643577e3
+map_aspect|function|2d9f4236d7db02e3
+profile_map_space|object|6f4a20c8579f3d03
+health_section|object|3548f601f0a60932
+gallant_green|object|3f1cdc8816fa8f4c
+glasgow_wards_and_codes|object|2bf6be2c6355a132
+service_columns|object|dfc348cb243ec451
+add_greenspace|function|612fac2830274ea5
+fmt_count|function|b95815269245d097
+fmt_score|function|5815f478e8860372
+rank_text_colour|function|b2621537ae37a136
+print_perc|function|00a6fa438d164bb4
+float_logo_docx|function|393ec38d0fd62020
+census_lookup|object|0db53774e3928f5b
+summary_matrix_refs|object|f7235778b367a0cc
+ward_profile_refs|object|64b9b93737e6ada3
+census_ward_total|function|2915a2f975b88a9e
+ward_ahah_stats|function|c388b314050f574d
+rank_palette_colours|object|97a4871176324801
+rank_header|object|471ace0b2b89d258
+save_profile_maps|function|8039bd2a44478d83
+graph_ward_health_stats|function|b1c0e22a4a4ffdb5
+add_sup|function|e4785740dfc56d80
+rank_label|function|039e26b2063b9527
+n_wards|object|3b2d9cb2d01df9a0
+map_vacant_derelict_land|function|74caa71806e30ea2
+add_flood|function|588b2083ef11c711
+health_profile_directions|object|99ac5dceda5611f5
+health_life_expectancy_2011_stats|function|13644f1bcd56f042
+score_fill|function|30e4c85f852f7029
+add_vacant_derelict_land|function|e665073588292bea
+format_health_value|function|c7dc8a7667442fe4
+collate_health_stats|function|7895610b768c0925
+add_heat|function|01e8d8d87ae03f5a
+profile_map_layout|function|bde5c78a0c5f6d31
+with_ward_names|function|a4222ac481c615af
+build_demographic_stats|function|b7bfa4bcfbff8e4b
+map_ward_base|function|f2187372c5304104
+canonical_ward_names|function|221ed1f79a5ff11d
+ward_population|function|8351136b64259386
+summarise_census_data_by_ward|function|4e8edd7aee02063d
+matrix_row_refs|function|c4acbef9fb6b58c9
+rank_fill|function|f1647c7dea2e82d7
+tie_footnote|function|ef8e7cec1091f528
+graph_ward_health_profile|function|cf27fafa064611d9
+summarise_broadband_by_ward|function|d32dec4d6604a7a2
+summarise_services_by_ward|function|d1fa9a07f4fd6fc3
+summary_matrix_data|function|44df12fea10f188c
+style_ward_table|function|4e2f81fb003f710f
+make_summary_matrix|function|9b3ab5520c023795
+make_demographics_table|function|35c87091998fd0bb
+make_services_table|function|a58d432f82448e61
+make_broadband_table|function|c9638383513111fd
+ward_demographic_table_775abe4c654374c4|branch|041001cae273dbb4|54b6b9a79f389ffd|0585c6e966a3f649|833147428||t20805.5591635398s|s3291b|3291|qs|local|list|ward_demographic_table||7.5||
+ward_demographic_table_bd7577d78f62d3a2|branch|595dec88c4537620|54b6b9a79f389ffd|0585c6e966a3f649|512324058||t20805.5591665842s|s3289b|3289|qs|local|list|ward_demographic_table||7.656||
+ward_demographic_table_9d06c08b35b3012f|branch|ef5d9a389dc3d14d|54b6b9a79f389ffd|0585c6e966a3f649|-1126012002||t20805.5591667009s|s3292b|3292|qs|local|list|ward_demographic_table||7.656||
+ward_demographic_table_22880798a0916fd2|branch|329a92a769fac904|54b6b9a79f389ffd|0585c6e966a3f649|1310348246||t20805.5591689692s|s3288b|3288|qs|local|list|ward_demographic_table||7.704||
+ward_demographic_table_c0e2857b532309a9|branch|adb3c866ef277301|54b6b9a79f389ffd|0585c6e966a3f649|910696505||t20805.5591733705s|s3301b|3301|qs|local|list|ward_demographic_table||0.703||
+ward_demographic_table_7def3a393ebbe061|branch|8f97c02fae7f7ed3|54b6b9a79f389ffd|0585c6e966a3f649|1888629664||t20805.5591781753s|s3298b|3298|qs|local|list|ward_demographic_table||0.735||
+ward_demographic_table_a364bc4d68730f67|branch|99ba9fb69ffa25a0|54b6b9a79f389ffd|0585c6e966a3f649|-939846253||t20805.5591783823s|s3290b|3290|qs|local|list|ward_demographic_table||0.703||
+ward_demographic_table_0ffeaf9a3bf65ceb|branch|cc7cca0de91e3532|54b6b9a79f389ffd|0585c6e966a3f649|1008142382||t20805.5591794414s|s3290b|3290|qs|local|list|ward_demographic_table||0.719||
+ward_demographic_table_bfdfc03525ba53fb|branch|b5a64b62684f9554|54b6b9a79f389ffd|0585c6e966a3f649|1024135498||t20805.5591825163s|s3288b|3288|qs|local|list|ward_demographic_table||0.656||
+ward_demographic_table_fad6325b89140e3d|branch|32818a4d6be62780|54b6b9a79f389ffd|0585c6e966a3f649|-1253687555||t20805.5591876926s|s3311b|3311|qs|local|list|ward_demographic_table||0.687||
+ward_demographic_table_551f7e233c6348e5|branch|525c001dc65105a9|54b6b9a79f389ffd|0585c6e966a3f649|-699773693||t20805.5591883577s|s3291b|3291|qs|local|list|ward_demographic_table||0.703||
+ward_demographic_table_a0809e9235c3fdc2|branch|0cb22ea5bf9fe646|54b6b9a79f389ffd|0585c6e966a3f649|1701455356||t20805.5591889006s|s3285b|3285|qs|local|list|ward_demographic_table||0.672||
+ward_demographic_table_ecdf994ee1dc8b57|branch|e0fde9f83cb6b172|54b6b9a79f389ffd|0585c6e966a3f649|36830913||t20805.559191189s|s3283b|3283|qs|local|list|ward_demographic_table||0.641||
+ward_demographic_table_962075445344cef2|branch|77d4b2e6f14f2e2a|54b6b9a79f389ffd|0585c6e966a3f649|980414905||t20805.5591970243s|s3309b|3309|qs|local|list|ward_demographic_table||0.688||
+ward_demographic_table_596bee4b5b8c9353|branch|bcfc213068039af8|54b6b9a79f389ffd|0585c6e966a3f649|-1264082645||t20805.5591976642s|s3306b|3306|qs|local|list|ward_demographic_table||0.703||
+ward_demographic_table_ca095b8a72cbfeea|branch|6282304777b51961|54b6b9a79f389ffd|0585c6e966a3f649|897299805||t20805.5591979355s|s3315b|3315|qs|local|list|ward_demographic_table||0.672||
+ward_demographic_table_8079689a02063d7a|branch|b30293f21ef5d8bf|54b6b9a79f389ffd|0585c6e966a3f649|1157699752||t20805.5592009589s|s3281b|3281|qs|local|list|ward_demographic_table||0.719||
+ward_demographic_table_402e42324c03ced4|branch|8c2d1dfe5ea46304|54b6b9a79f389ffd|0585c6e966a3f649|-605453506||t20805.5592067739s|s3304b|3304|qs|local|list|ward_demographic_table||0.735||
+ward_demographic_table_550d4d25c63216d5|branch|baab32709fddf41a|54b6b9a79f389ffd|0585c6e966a3f649|843808575||t20805.5592109082s|s3308b|3308|qs|local|list|ward_demographic_table||0.75||
+ward_demographic_table_095b747205789211|branch|885f6957bfb434c8|54b6b9a79f389ffd|0585c6e966a3f649|-216796593||t20805.559206981s|s3302b|3302|qs|local|list|ward_demographic_table||0.703||
+ward_demographic_table_aed209b0caa452b0|branch|7c688f7d202b23ed|54b6b9a79f389ffd|0585c6e966a3f649|-2135127042||t20805.5592076227s|s3288b|3288|qs|local|list|ward_demographic_table||0.703||
+ward_demographic_table_50cf3edf752bdd86|branch|3dc16a963f3dddf4|54b6b9a79f389ffd|0585c6e966a3f649|503465193||t20805.5592276256s|s3306b|3306|qs|local|list|ward_demographic_table||7.641||
+ward_demographic_table_a4943f7c4c1135e5|branch|cb4b9acb840b16a8|54b6b9a79f389ffd|0585c6e966a3f649|-1423085568||t20805.5592272817s|s3293b|3293|qs|local|list|ward_demographic_table||7.531||
+ward_demographic_table|pattern|7c4d8ec22dbac533|54b6b9a79f389ffd||-575778541||||75809|qs|local|list||ward_demographic_table_775abe4c654374c4*ward_demographic_table_bd7577d78f62d3a2*ward_demographic_table_9d06c08b35b3012f*ward_demographic_table_22880798a0916fd2*ward_demographic_table_50cf3edf752bdd86*ward_demographic_table_a4943f7c4c1135e5*ward_demographic_table_c0e2857b532309a9*ward_demographic_table_7def3a393ebbe061*ward_demographic_table_a364bc4d68730f67*ward_demographic_table_0ffeaf9a3bf65ceb*ward_demographic_table_bfdfc03525ba53fb*ward_demographic_table_fad6325b89140e3d*ward_demographic_table_551f7e233c6348e5*ward_demographic_table_a0809e9235c3fdc2*ward_demographic_table_ecdf994ee1dc8b57*ward_demographic_table_962075445344cef2*ward_demographic_table_596bee4b5b8c9353*ward_demographic_table_ca095b8a72cbfeea*ward_demographic_table_8079689a02063d7a*ward_demographic_table_402e42324c03ced4*ward_demographic_table_095b747205789211*ward_demographic_table_aed209b0caa452b0*ward_demographic_table_550d4d25c63216d5|57.58||
+ward_report_21c2d1ee9d9f4884|branch|8b93bdad12b1e756|2204a32d48b7c093|13c8d219dc64c4b9|1496883836|qmd/ward_reports/greater_pollok.docx*qmd/ward_template_static.qmd|t20805.5597425828s|s2990694b|2990694|file|local|vector|ward_report||44.235||
+ward_report_5272593debfe9cfd|branch|73d06be043b002aa|2204a32d48b7c093|13c8d219dc64c4b9|1281160627|qmd/ward_reports/cardonald.docx*qmd/ward_template_static.qmd|t20805.5597621674s|s2156211b|2156211|file|local|vector|ward_report||44.891||
+ward_report_edd0483b114f3b5c|branch|dcde830f189c2ec9|2204a32d48b7c093|13c8d219dc64c4b9|-131595949|qmd/ward_reports/newlands_auldburn.docx*qmd/ward_template_static.qmd|t20805.5597837329s|s2471415b|2471415|file|local|vector|ward_report||47.281||
+ward_report_70f46956ba904f4f|branch|2e7db7807845aae2|2204a32d48b7c093|13c8d219dc64c4b9|-360892619|qmd/ward_reports/govan.docx*qmd/ward_template_static.qmd|t20805.5597898497s|s3620548b|3620548|file|local|vector|ward_report||46.25||
+ward_report_96e23b95de786f9c|branch|07342c14e5ecf991|2204a32d48b7c093|13c8d219dc64c4b9|1980863269|qmd/ward_reports/pollokshields.docx*qmd/ward_template_static.qmd|t20805.5598094382s|s1973007b|1973007|file|local|vector|ward_report||46.922||
+ward_report_25e1808b2d160ae7|branch|7210558213c83b69|2204a32d48b7c093|13c8d219dc64c4b9|13292832|qmd/ward_reports/southside_central.docx*qmd/ward_template_static.qmd|t20805.5598201426s|s2506607b|2506607|file|local|vector|ward_report||47.218||
+ward_report_4f4eb05687ec932d|branch|30021f4882f56b24|2204a32d48b7c093|13c8d219dc64c4b9|1180942881|qmd/ward_reports/linn.docx*qmd/ward_template_static.qmd|t20805.5605352532s|s2131181b|2131181|file|local|vector|ward_report||63.922||
+ward_report_00e432500701376f|branch|6efa69eedf8e6ac4|2204a32d48b7c093|13c8d219dc64c4b9|-407351092|qmd/ward_reports/langside.docx*qmd/ward_template_static.qmd|t20805.5605496899s|s1845799b|1845799|file|local|vector|ward_report||66.953||
+ward_report_71406e785f981801|branch|03896f598b9882fb|2204a32d48b7c093|13c8d219dc64c4b9|-2088879402|qmd/ward_reports/calton.docx*qmd/ward_template_static.qmd|t20805.5607197375s|s2296557b|2296557|file|local|vector|ward_report||77.89||
+ward_report_7c6b41e5aacbe018|branch|c2d58ced74f4ec36|2204a32d48b7c093|13c8d219dc64c4b9|1939016434|qmd/ward_reports/baillieston.docx*qmd/ward_template_static.qmd|t20805.5607581615s|s2133030b|2133030|file|local|vector|ward_report||77.594||
+ward_report_bcb0140fceb6f8b6|branch|d7098e57f036b0cd|2204a32d48b7c093|13c8d219dc64c4b9|1633479360|qmd/ward_reports/shettleston.docx*qmd/ward_template_static.qmd|t20805.560767068s|s2049900b|2049900|file|local|vector|ward_report||80.062||
+ward_report_80946101173cc906|branch|3bdda2593436dff4|2204a32d48b7c093|13c8d219dc64c4b9|-1559950196|qmd/ward_reports/north_east.docx*qmd/ward_template_static.qmd|t20805.5608354814s|s3390006b|3390006|file|local|vector|ward_report||82.454||
+ward_report_1d87b5fd7239bf40|branch|5bd5d9f9fcedaad3|2204a32d48b7c093|13c8d219dc64c4b9|-1829961076|qmd/ward_reports/east_centre.docx*qmd/ward_template_static.qmd|t20805.5614898231s|s2835055b|2835055|file|local|vector|ward_report||78.844||
+ward_report_c18c1539ac2c2cf8|branch|05ea2da2450d22df|2204a32d48b7c093|13c8d219dc64c4b9|1233771358|qmd/ward_reports/springburn_robroyston.docx*qmd/ward_template_static.qmd|t20805.5615192568s|s1618161b|1618161|file|local|vector|ward_report||78.625||
+ward_report_48064b03de01e0bb|branch|3d8b2822f215f7a8|2204a32d48b7c093|13c8d219dc64c4b9|-494843380|qmd/ward_reports/dennistoun.docx*qmd/ward_template_static.qmd|t20805.5617139627s|s1975514b|1975514|file|local|vector|ward_report||79.281||
+ward_report_283a832db31d4f5e|branch|d88618bd39265a10|2204a32d48b7c093|13c8d219dc64c4b9|124109660|qmd/ward_reports/canal.docx*qmd/ward_template_static.qmd|t20805.5617348167s|s2723601b|2723601|file|local|vector|ward_report||84.422||
+ward_report_a75cd9a29c2979ee|branch|675cf0c41301c86f|2204a32d48b7c093|13c8d219dc64c4b9|757551269|qmd/ward_reports/hillhead.docx*qmd/ward_template_static.qmd|t20805.5617518081s|s2012863b|2012863|file|local|vector|ward_report||72.547||
+ward_report_d8eaa08ee81d22a9|branch|51da04e1c0767939|2204a32d48b7c093|13c8d219dc64c4b9|-445762139|qmd/ward_reports/anderston_city_yorkhill.docx*qmd/ward_template_static.qmd|t20805.561822902s|s3480368b|3480368|file|local|vector|ward_report||86.406||
+ward_report_39ce3ffde3fdc155|branch|f47457224fc63ca6|2204a32d48b7c093|13c8d219dc64c4b9|-598035090|qmd/ward_reports/maryhill.docx*qmd/ward_template_static.qmd|t20805.5622618253s|s2197578b|2197578|file|local|vector|ward_report||62.906||
+ward_report_16dba2d706affafc|branch|9a4fc2bfe27411a9|2204a32d48b7c093|13c8d219dc64c4b9|-2122238281|qmd/ward_reports/partick_east_kelvindale.docx*qmd/ward_template_static.qmd|t20805.5623153492s|s2446784b|2446784|file|local|vector|ward_report||64.453||
+ward_report_1c76239f1d06461f|branch|d2a2be9c3da6147e|2204a32d48b7c093|13c8d219dc64c4b9|1913395582|qmd/ward_reports/victoria_park.docx*qmd/ward_template_static.qmd|t20805.5623752601s|s1952173b|1952173|file|local|vector|ward_report||53.532||
+ward_report_03d1d2242f4a08f9|branch|672b7dbd0087376d|2204a32d48b7c093|13c8d219dc64c4b9|21627129|qmd/ward_reports/garscadden_scotstounhill.docx*qmd/ward_template_static.qmd|t20805.5624042462s|s1943608b|1943608|file|local|vector|ward_report||53.594||
+ward_report_2aacc547ace0089d|branch|8b11b88efa541835|2204a32d48b7c093|13c8d219dc64c4b9|-916591320|qmd/ward_reports/drumchapel_anniesland.docx*qmd/ward_template_static.qmd|t20805.5624042229s|s1952386b|1952386|file|local|vector|ward_report||50.485||
+ward_report|pattern|b3ef2a545e6e49bc|2204a32d48b7c093||-845573663||||54703046|file|local|vector||ward_report_21c2d1ee9d9f4884*ward_report_edd0483b114f3b5c*ward_report_5272593debfe9cfd*ward_report_70f46956ba904f4f*ward_report_96e23b95de786f9c*ward_report_25e1808b2d160ae7*ward_report_00e432500701376f*ward_report_4f4eb05687ec932d*ward_report_71406e785f981801*ward_report_bcb0140fceb6f8b6*ward_report_7c6b41e5aacbe018*ward_report_80946101173cc906*ward_report_1d87b5fd7239bf40*ward_report_c18c1539ac2c2cf8*ward_report_283a832db31d4f5e*ward_report_48064b03de01e0bb*ward_report_d8eaa08ee81d22a9*ward_report_a75cd9a29c2979ee*ward_report_39ce3ffde3fdc155*ward_report_16dba2d706affafc*ward_report_1c76239f1d06461f*ward_report_03d1d2242f4a08f9*ward_report_2aacc547ace0089d|1490.767||
+ward_profiles|stem|deec87c2dfc4efca|1430922f855ad9d1|cbd1c6312fa933a5|873048257|qmd/ward_reports/greater_pollok.docx*qmd/ward_reports/newlands_auldburn.docx*qmd/ward_reports/cardonald.docx*qmd/ward_reports/govan.docx*qmd/ward_reports/pollokshields.docx*qmd/ward_reports/southside_central.docx*qmd/ward_reports/langside.docx*qmd/ward_reports/linn.docx*qmd/ward_reports/calton.docx*qmd/ward_reports/shettleston.docx*qmd/ward_reports/baillieston.docx*qmd/ward_reports/north_east.docx*qmd/ward_reports/east_centre.docx*qmd/ward_reports/springburn_robroyston.docx*qmd/ward_reports/canal.docx*qmd/ward_reports/dennistoun.docx*qmd/ward_reports/anderston_city_yorkhill.docx*qmd/ward_reports/hillhead.docx*qmd/ward_reports/maryhill.docx*qmd/ward_reports/partick_east_kelvindale.docx*qmd/ward_reports/victoria_park.docx*qmd/ward_reports/garscadden_scotstounhill.docx*qmd/ward_reports/drumchapel_anniesland.docx|t20805.5625845946s|s54371365b|54371365|file|local|vector|||15.063||
