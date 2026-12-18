@@ -38,12 +38,14 @@ build_demographic_stats <- function(dem_tables, denominators,
                                     child_poverty_data = NULL,
                                     child_count_columns = list()) {
   out <- purrr::map(dem_tables, \(d) {
+    N_col <- grep("_N$", names(d), value = TRUE)
     p_col <- grep("_p$", names(d), value = TRUE)
     label <- sub("_p$", "", p_col)
     tibble::tibble(
       MMWard_Code = d$MMWard_Code,
       indicator = label,
       p = d[[p_col]],
+      n = d[[N_col]],
       pct_text = d[[paste0(label, "_(%)")]]
     )
   }) |>
@@ -58,7 +60,10 @@ build_demographic_stats <- function(dem_tables, denominators,
     ) |>
     mutate(
       # p is a proportion for the census indicators
-      n = if_else(is.na(N), NA_real_, round(p * N)),
+      n = case_when(
+        !is.na(n) ~ n,
+        is.na(N) ~ NA_real_, 
+        .default = round(p * N)),
       # dplyr::min_rank(): tied wards share the lowest rank of their group and
       # the next rank(s) are skipped (1, 2, 2, 4), as for services and
       # broadband; `tied` flags them and `max_rank` is the highest rank given

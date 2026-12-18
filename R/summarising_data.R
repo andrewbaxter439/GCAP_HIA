@@ -3,7 +3,8 @@
 #' @param census_table A table from the census data with datazone code, value and n counts
 #' @param data_zone_lookup Lookup table of datazone by ward
 #' @param variable_label Label to include in title of output
-#' @param variable_sum Equation for calculating proportion (summed numerators over denominators)
+#' @param variable_numerator Equation for calculating N (summed numerators)
+#' @param variable_denominator Equation for calculating denominator
 #' @param .sum_function Function to combine aggregations by ward
 #' @param dz_level_populations If not null will add populations (for weighting)
 #'
@@ -36,13 +37,15 @@
 #'   summarise_census_data_by_ward(
 #'     dz_lookup,
 #'     "Wears footwear",
-#'     (`Wears shoes` + `Wears trainers`) / `All people`
+#'     (`Wears shoes` + `Wears trainers`),
+#'     `All people`
 #'   )
 #' 
 summarise_census_data_by_ward <- function(census_table,
                                           data_zone_lookup,
                                           variable_label,
-                                          variable_sum,
+                                          variable_numerator,
+                                          variable_denominator,
                                           .sum_function = \(x) sum(x, na.rm = TRUE),
                                           dz_level_populations = NULL) {
   
@@ -61,7 +64,8 @@ summarise_census_data_by_ward <- function(census_table,
     mutate(
       MMWard_Code = MMWard_Code,
       MMWard_Name = MMWard_Name,
-      "{variable_label}_p" := {{variable_sum}},
+      "{variable_label}_N" := {{variable_numerator}},
+      "{variable_label}_p" := .data[[glue::glue("{variable_label}_N")]] / {{variable_denominator}},
       "{variable_label}_rank" := min_rank(.data[[glue::glue("{variable_label}_p")]]),
       "{variable_label}_(%)" := print_perc(.data[[glue::glue("{variable_label}_p")]]),
       .keep = "none"

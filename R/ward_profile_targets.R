@@ -49,8 +49,8 @@ ward_profile_targets <- list(
       # spreadsheet's column names here (n = number of children, N = total)
       child_poverty_data = child_poverty_data,
       child_count_columns = list(
-        "Children living in low income households" = c(n = NA, N = NA),
-        "Under 16s living in lone parent families" = c(n = NA, N = NA)
+        # "Children living in low income households" = c(n = NA, N = NA)
+        # "Under 16s living in lone parent families" = c(n = NA, N = NA)
       )
     )
   ),

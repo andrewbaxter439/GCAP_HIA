@@ -14,7 +14,7 @@ tar_option_set(
   packages = c("tidyverse", "dplyr", "ggmap", "sf", "vroom"), # Packages that your targets need for their tasks.
   format = "qs", # Optionally set the default storage format. qs is fast.
   error = "trim",
-  # debug = "save_area_hazards_plots_png_61d67700a90473af",
+  # debug = "demographic_stats",
   # cue = tar_cue(mode = "never"),
   controller = crew::crew_controller_local(workers = 6, seconds_idle = 60)
 )
@@ -321,7 +321,8 @@ list(
         "Disabled",
         (
           `Day-to-day activities limited a lot` + `Day-to-day activities limited a little`
-        ) / `All people`,
+        ), 
+        `All people`,
       ),
     deployment = "main"
   ), 
@@ -335,7 +336,8 @@ list(
            `Economically inactive - Long term sick or disabled` +
            `Economically inactive - Looking after home/ family` +
            `Economically inactive - Other`
-        ) / `All people aged 16 and over`
+        ), 
+        `All people aged 16 and over`
       ),
     deployment = "main"
   ), 
@@ -345,7 +347,8 @@ list(
       summarise_census_data_by_ward(
         data_zone_lookup, 
         "Non-white ethnicity",
-        (`All People` - `White: Total`) / `All People`
+        (`All People` - `White: Total`), 
+        `All People`
       ),
     deployment = "main"
   ), 
@@ -355,7 +358,8 @@ list(
       summarise_census_data_by_ward(
         data_zone_lookup,
         "Limited or no English language skills",
-        (`Limited English skills` + `No skills in English`) / `All people aged 3 and over`
+        (`Limited English skills` + `No skills in English`), 
+        `All people aged 3 and over`
       ),
     deployment = "main"
   ), 
@@ -364,9 +368,10 @@ list(
     dem_perc_low_income,
     child_poverty_data |> 
       mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
+             `Children living in low income households_N` = `Rel low income 2022` * all_16y,
              `Children living in low income households_p` = `Rel low income 2022`,
              `Children living in low income households_rank` = min_rank(`Children living in low income households_p`),
-             `Children living in low income households_(%)` = sprintf("%.1f%%", `Rel low income 2022`),
+             `Children living in low income households_(%)` = sprintf("%.1f%%", `Rel low income 2022` * 100),
              .keep = "none"),
     deployment = "main"
   ),
@@ -374,6 +379,7 @@ list(
     dem_perc_u16lone_family,
     child_poverty_data |> 
       mutate(MMWard_Code = WD24CD, MMWard_Name = WardNameCENSUSData, 
+             `Under 16s living in lone parent families_N` = Lone_child16_N,
              `Under 16s living in lone parent families_p` = Lone_child16_Per / 100,
              `Under 16s living in lone parent families_rank` = min_rank(Lone_child16_Per),
              `Under 16s living in lone parent families_(%)` = sprintf("%.1f%%", Lone_child16_Per),
